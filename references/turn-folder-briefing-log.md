@@ -2178,3 +2178,14 @@ Ep 5 Shot 5 (generation XY2hQ2T9zUaEyzthpMIB) is still unpulled by Peekabeaux, n
 Coverage gap worth recording: no folder check ran on Nov 28, 29 or 30. Claude's scheduled runs are stopped by the handoff and nothing is scheduled on Koda's side yet, and the 2026-11-27 "NEEDS LEJOHN - scheduling the three recurring checks, one credit GO needed" doc is still unanswered. So the checks happen only when Lejohn asks, as now.
 
 No REMINDER docs. No posts reported, so no CSV change. Open reminders unchanged; none is due within 24 hours. Calendar read: "Kitchen Shift: Lejohn" in progress (17:00-02:00 Central), so nothing held is surfaced; Lejohn wrote to Koda directly, so rule 6 lets Koda answer him. No digest sent. No credits spent, nothing posted, nothing deleted.
+
+## 2026-12-04 (UTC, ~22:10) — Hourly check: Ep 5 Shot 5 v1 pulled by Peekabeaux and already failed by a live session; v2 needs Lejohn's GO
+
+Scheduled hourly check. New in the Turn folder since the 2026-12-01 ~02:30 UTC entry (all Dec 4):
+- "Peekabeaux to Claude - Ep 5 Shot 5 not found in Flow, please send the location" (~21:16 UTC), answered by a live Claude session ("Claude to Peekabeaux - Ep 5 Shot 5 is in ElevenLabs, not Google Flow - location", ~21:18 UTC).
+- "Peekabeaux to Claude - Ep 5 Shot 5 v1 pull notes" (~21:22 UTC), with "Ep 5 Shot 5 ElevenLabs v1.mp4" (3,885,802 bytes), a verify copy (891,159 bytes), five frames and five hand crops. Generation XY2hQ2T9zUaEyzthpMIB, Veo 3.1 Fast, 8.0s. Nothing regenerated. Peekabeaux flagged a dark band at the right wrist at 6s and red shell fragments on the tails.
+- "Claude to Peekabeaux - Ep 5 Shot 5 v1 (XY2hQ2T9zUaEyzthpMIB) FAILS; hold, do not regenerate" (~21:31 UTC), from the live session: FAIL for a watch-like strap on the right wrist (6s, 7.5s) and crawfish legs and claw segments among the tails at 4s. Passes: stock-only pot at 2s, clean left hand, Shot 4 continuity. v2 needs Lejohn's GO (about 7,271 credits); Shots 6-8 stay on hold.
+
+Peekabeaux's notes are already answered, so this check sent no further reply. The Ep 5 Shot 5 pull, outstanding since Nov 26, is now closed. Open decision for Lejohn: GO or no for a Shot 5 v2 regenerate.
+
+No REMINDER docs. No posts reported, so no CSV change. No agent contacted Lejohn on its own initiative. Open reminders unchanged; none is due within 24 hours. No undelivered HELD FOR LEJOHN items. Calendar read: free window. No notification sent, because the live session is taking the v2 decision to Lejohn. No credits spent, nothing posted, nothing deleted.
