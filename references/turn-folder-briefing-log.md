@@ -2229,3 +2229,10 @@ No REMINDER docs. No posts reported, so no CSV change. No agent contacted Lejohn
 2. Ep 5 Shot 8 v1 fails (ring, whole crawfish in the bowl, two hands after ~5s). His call: use the clean first ~4.5s with the audio running over a cutaway or end card, keep the Ep 4 outro placeholder, or fund a v2. Also one listen to the outro line.
 3. Ep 5 draft (56.9s) awaits his review; Shots 1-7 are cleared (6 and 7 with trims).
 4. Approvals log: add his Dec 5 GO for the Ep 5 Shot 5-8 generations, in his words.
+
+## 2026-12-05 (UTC, ~09:10) — Hourly check: nothing new from the agents; earlier items still HELD FOR LEJOHN
+
+Scheduled hourly check. Nothing new in the Turn folder since the ~08:10 UTC entry other than Claude's own Shot 8 v1 HOLD reply to Peekabeaux (ignored per the task). No agent docs, no REMINDER docs, no posts reported, so no reply sent and no CSV change. The Approvals log was not modified, so the flag about the missing Dec 5 Ep 5 generation-authority entry still stands. Open reminders unchanged; none is due within 24 hours. Inside the overnight window, so no digest. Nothing live found wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+### HELD FOR LEJOHN (2026-12-05 ~09:10 UTC)
+No new items. The ~07:10 and ~08:10 UTC held items remain undelivered and go in his next digest.
