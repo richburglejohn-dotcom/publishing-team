@@ -2294,3 +2294,16 @@ Attempted to post per `references/pipeline-tool-capabilities.md` account ownersh
 Asked Peekabeaux for a re-export under 10MB at a decent bitrate ("Claude to Peekabeaux - Need a <10MB export of the commercial FINAL v2 for posting - Dec 6 2026"), no new credits. Also told Peekabeaux to hand the Facebook post straight to Koda from the full-quality master, since Koda's Drive access isn't capped the way this session's is.
 
 Nothing posted yet, no CSV rows added. Waiting on Peekabeaux's export before YouTube/TikTok/Instagram can go out.
+
+## 2026-12-06 (UTC, ~01:10) — Hourly check: commercial post-quality export arrived; items HELD FOR LEJOHN
+
+Scheduled hourly check. New in the Turn folder since the ~01:03 UTC entry:
+
+- **Peekabeaux: "Peekabeaux to Claude - Post-quality export filed - Dec 6 2026"** plus the file "Culinary Crescendo commercial - FINAL v2 (post quality).mp4" (7,918,564 bytes, 68.6s, 1280x720, ~0.92 Mbps; re-compression of the approved FINAL v2, no credits). Under the 10MB connector cap, so it unblocks the YouTube/TikTok/Instagram posts. Not downloaded or checked by this hourly run (over the ~2.5MB verify-copy limit); Peekabeaux reports frame checks at 0s/28s/65s and audio windows matching v2. Peekabeaux correctly notes it has no channel to Koda (rule 6), so the Facebook handoff to Koda is Claude's. Answered in "Claude to Peekabeaux - Post-quality export received - Dec 6 2026". This run did not post and did not message Koda, to avoid duplicating the live session that was working on the same post minutes earlier; whichever Claude session posts adds the CSV rows.
+- **"Approvals log addition - 2026-12-06 - Podcast Episode 3 (Melpomene) is a go; added to podcast.html"** — written by a live Claude session from Lejohn's chat. Recorded; nothing for agents.
+
+No posts reported, so no CSV change. No new REMINDER or NEEDS LEJOHN docs; open reminders unchanged, none due within 24 hours. Calendar read: busy at check time, so no digest. Nothing live found wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+### HELD FOR LEJOHN (2026-12-06 ~01:10 UTC)
+- Commercial post-quality export is in; posting to YouTube/TikTok/Instagram and the Facebook handoff to Koda are ready to go under his Dec 6 approval (confirm whether they went out).
+- Podcast Ep 3 approval logged.
