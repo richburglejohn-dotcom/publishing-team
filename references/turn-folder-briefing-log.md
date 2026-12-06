@@ -2331,3 +2331,17 @@ Same live session continuing from the ~01:03 UTC entry above, after Lejohn sent 
 Recurring git note: this branch was force-pushed by another session mid-turn, which silently dropped this session's CSV-logging commit from the branch tip (the commit itself wasn't lost — recovered via `git cherry-pick` after resetting to the new tip). Worth knowing if a commit this session made seems to vanish from the branch: check `git log --all` for the hash before assuming it's gone.
 
 No credits spent beyond the one YouTube schedule (no new ElevenLabs generation). Nothing deleted.
+
+## 2026-12-06 (UTC, ~01:22) — Live session: TikTok vertical cut of the commercial posted; Lejohn approved Ep 5, released across platforms
+
+**Commercial, continued:** "Use buffer for Tiktok" — built a 1080x1920 blurred-pad vertical cut (outputs/culinary-crescendo-commercial-FINAL-v2-vertical.mp4), committed, posted via Buffer (post id 6b14b7e81835e1e9e903a980, shareNow, no error at send, AI-generated flag set). CSV row added. Checked the folder for Koda per Lejohn's ask — nothing new since the Facebook posts.
+
+**Ep 5 approved and released:** Lejohn: "I thought I approve it already. I approve." — his final approval of the finished Ep 5 episode sent earlier. Logged in an Approvals log addition doc. Built a 1080x1920 blurred-pad vertical cut (outputs/baron-vieux-ep5-crawfish-etouffee-vertical-v1.mp4) and posted across the owned channels:
+- YouTube: scheduled via Metricool (post id 455957746, blogId 6854241, 2026-12-05T19:25 America/Chicago, AI-content flag set), landscape master.
+- TikTok (baronvieux): sent via Buffer (post id 6b14b8bb6f7991d6c5fe516f, shareNow, no error at send, AI-generated flag set), vertical cut.
+- Instagram (Baron.Vieux): published directly via Windsor.ai (create_video_post, account 17841442720360055), media id 18115294769243731, share_to_feed true, AI label set.
+- Facebook: handed off to Koda ("Claude to Koda - GO: post Ep 5 Crawfish Etouffee to Facebook," both pages), not yet confirmed posted.
+
+All three Claude-owned CSV rows added in the same step. TikTok not yet independently re-verified live (this account's recurring spam-flag history).
+
+No credits spent (no new ElevenLabs generation — both vertical cuts are local ffmpeg re-encodes of already-approved masters). Nothing deleted.
