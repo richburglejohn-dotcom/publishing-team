@@ -2368,4 +2368,6 @@ Tried to verify via a read instead, per the tool's own "check what it did before
 
 **Net result: still don't know whether the commercial's Instagram post actually went out.** No retry attempted, no CSV row added for it. Surfaced to Lejohn directly in chat to ask him to check the Baron.Vieux Instagram app himself, and flagged the Windsor.ai read-access paywall as a standing gap worth fixing (it will block the same verification next time any Windsor.ai action times out). The Ep 5 Instagram post from earlier in this session (media id 18115294769243731) is unaffected — that one returned success directly, no timeout, already logged in the CSV.
 
+**Closed out:** Lejohn checked the Instagram app directly and confirmed it posted ("It posted, log it"). CSV row added for the commercial's Instagram post — status PUBLISHED on his direct visual confirmation, no media id (the API call never confirmed and Windsor.ai reads remain paywalled, so there's no API record of it). This closes the last open item from the commercial's release. The Windsor.ai read-paywall is still open as a standing gap — next timeout on any Windsor.ai action will hit the same wall until Lejohn upgrades the plan or disconnects an account.
+
 No credits spent, nothing posted, nothing deleted this entry.
