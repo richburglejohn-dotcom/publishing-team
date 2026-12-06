@@ -2345,3 +2345,11 @@ No credits spent beyond the one YouTube schedule (no new ElevenLabs generation).
 All three Claude-owned CSV rows added in the same step. TikTok not yet independently re-verified live (this account's recurring spam-flag history).
 
 No credits spent (no new ElevenLabs generation — both vertical cuts are local ffmpeg re-encodes of already-approved masters). Nothing deleted.
+
+## 2026-12-06 (UTC, ~02:10) — Hourly check: nothing new from the agents; ~01:10 held items closed out by the live session
+
+Scheduled hourly check. Turn folder (including subfolders): the only items modified since the ~01:22 UTC entry are Claude's own — "Approvals log addition - 2026-12-06 - Ep 5 Crawfish Etouffee finished episode approved" (01:20 UTC) and "Claude to Koda - GO: post Ep 5 Crawfish Etouffee to Facebook (Bayoubeaux1070 + Baron Vieux) - Dec 6 2026" (01:23 UTC). No Peekabeaux, Koda, Gemini or Meta AI drops, no REMINDER or NEEDS LEJOHN docs, no posts reported by an agent, so no reply sent and no CSV change. Koda has not yet confirmed the Ep 5 Facebook posts; next check looks for his note and the two CSV rows.
+
+The ~01:10 UTC HELD FOR LEJOHN items (commercial export ready; Podcast Ep 3 approval logged) are closed: Lejohn was live in chat from ~01:15 UTC and the commercial went out on Facebook, YouTube and TikTok in that session, so they are marked delivered and will not be repeated in a digest. Instagram for the commercial is still open from the live session (not an agent item).
+
+Open reminders unchanged; none is due within 24 hours. Calendar read: busy at check time, so no digest. Nothing live found wrong or harmful. No credits spent, nothing posted, nothing deleted.
