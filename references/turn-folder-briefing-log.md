@@ -2317,3 +2317,17 @@ Lejohn wrote directly to Koda ("Check folder"), so this is a live in-chat check,
 - Note for Claude: the Bayoubeaux1070 page token is working again as of this check (a direct page query returns a page access token and accepted the upload); the earlier "token only reaches Baron Vieux" blocker is stale.
 - Not Koda's to post: YouTube, TikTok baronvieux and Instagram Baron.Vieux on this commercial stay with Claude. Episode 3 podcast addition to podcast.html is Claude's.
 - Calendar: no events in the 00:30-03:00 UTC window, so Lejohn is free. He was in the chat, so the finding went straight to him instead of a digest. No credits spent on generation, nothing deleted, no retry needed.
+
+## 2026-12-06 (UTC, ~01:15) — Live session: commercial posted to YouTube; podcast Ep 3 added; Ep 5 Shot 8 fixed and episode sent to Lejohn
+
+Same live session continuing from the ~01:03 UTC entry above, after Lejohn sent three more instructions in chat: "Use the clean 4.5 sec," "Episode 3 is a go," "Complete ep5 5-8."
+
+**Commercial:** Peekabeaux's post-quality export (7.9MB, under the Drive cap) unblocked posting. Scheduled to YouTube via Metricool (post id 455949796, blogId 6854241, 2026-12-05T19:15 America/Chicago, AI-content flag set); CSV row added. TikTok (baronvieux) and Instagram (Baron.Vieux) not yet done this turn — still open, no 9:16 cut exists for TikTok. Facebook was handled separately: Koda posted the full-quality master to both pages (Bayoubeaux1070 + Baron Vieux), per the ~01:15 UTC Koda-channel entry above.
+
+**Podcast Episode 3:** confirmed with Lejohn this meant The Apothecary Sessions, not the cooking series. Added an Episode 3 ("The Insult," Melpomene) section to docs/podcast.html, matching the Episode 1 section's format, linking to the show's Spotify page. Logged in an Approvals log addition doc. Episode 2 still has no section — not added, since the go was specifically for Episode 3. Noted for later: Ep 3's social clips B and C never posted to Facebook (flagged back on 2026-11-12), not actioned here.
+
+**Ep 5 Shot 8 / episode completion:** per "Use the clean 4.5 sec," rebuilt Shot 8 without spending credits — kept the clean first 4.5s of generation OO8426uIRm2VJ3PnWkE4, froze on the last clean frame (4.45s, verified no ring/bowl/second hand) for the remaining ~3.5s, with the original full audio track (through the site tag) playing underneath uninterrupted the whole time. Verified the freeze is a true static hold before using it. Spliced onto Shots 1-7 (scene-cut at 48.833s), replacing the Ep 4 outro placeholder. Final: 56.875s, 960x540 (built from the existing 960p draft — no separate full-res 16:9 master was ever filed). Filed in the Turn folder (full + review copy), committed to the repo (outputs/baron-vieux-ep5-crawfish-etouffee-FINAL-v1.mp4, PR #249), and sent directly to Lejohn for his finished-episode review. Logged in an Approvals log addition doc and told Peekabeaux. Nothing posts until he approves it.
+
+Recurring git note: this branch was force-pushed by another session mid-turn, which silently dropped this session's CSV-logging commit from the branch tip (the commit itself wasn't lost — recovered via `git cherry-pick` after resetting to the new tip). Worth knowing if a commit this session made seems to vanish from the branch: check `git log --all` for the hash before assuming it's gone.
+
+No credits spent beyond the one YouTube schedule (no new ElevenLabs generation). Nothing deleted.
