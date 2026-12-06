@@ -2353,3 +2353,9 @@ Scheduled hourly check. Turn folder (including subfolders): the only items modif
 The ~01:10 UTC HELD FOR LEJOHN items (commercial export ready; Podcast Ep 3 approval logged) are closed: Lejohn was live in chat from ~01:15 UTC and the commercial went out on Facebook, YouTube and TikTok in that session, so they are marked delivered and will not be repeated in a digest. Instagram for the commercial is still open from the live session (not an agent item).
 
 Open reminders unchanged; none is due within 24 hours. Calendar read: busy at check time, so no digest. Nothing live found wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+## 2026-12-06 (UTC, ~14:35) — Daily social-check Routine: nothing new to file, no posts due today
+
+Scheduled daily-check trigger. Drive check: nothing new in the last 24h beyond what the ~02:10 UTC hourly entry already covers (Claude's own Ep 5 approval log and Koda Facebook handoff docs). CSV check: no row dated 2026-12-06 — **nothing due to post today.** Koda still hasn't confirmed the Ep 5 Facebook posts; still open from yesterday is the commercial's Instagram post, not yet done.
+
+No posts made, nothing deleted.
