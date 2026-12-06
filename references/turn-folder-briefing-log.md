@@ -2284,3 +2284,13 @@ No new items. The ~07:10 and ~08:10 UTC held items remain undelivered and go in 
 Scheduled hourly check. Turn folder (including subfolders): nothing modified since the ~15:10 UTC entry. No agent docs, no REMINDER or NEEDS LEJOHN docs, no posts reported, so no reply sent and no CSV change. The Approvals log was not modified and no "Approvals log addition" doc exists for Dec 5, so the flag about the missing Dec 5 Ep 5 generation-authority entry still stands. Open reminders unchanged; none is due within 24 hours. Calendar read: free window, so the ~07:10 and ~08:10 UTC HELD FOR LEJOHN items (and the empty ~09:10 to ~15:10 holds) were delivered in one digest and are marked delivered. Nothing live found wrong or harmful. No credits spent, nothing posted, nothing deleted.
 
 **Delivered to Lejohn 2026-12-05 ~16:10 UTC** (digest notification): all HELD FOR LEJOHN items from 2026-12-05 ~07:10 through ~15:10 UTC.
+
+## 2026-12-06 (UTC, ~01:03) — Live session: Lejohn approved the commercial; logged, posting blocked on a file-size snag
+
+Lejohn, in Claude's chat: "Commercial has my go." Logged in "Approvals log addition - 2026-12-06 - Culinary Crescendo commercial FINAL v2 approved for posting", covering the one remaining open flag (the spoken site tag at ~60-66s) as well as the final approval itself, since he gave the go without asking for anything further on it.
+
+Attempted to post per `references/pipeline-tool-capabilities.md` account ownership (YouTube/Metricool, TikTok baronvieux/Buffer, Instagram Baron.Vieux/Windsor.ai, all Claude-owned) and hit a mechanical blocker: the master file "Culinary Crescendo commercial - FINAL v2.mp4" is 24,083,483 bytes, over the Google Drive connector's 10MB download cap, so it can't be pulled into this session to commit to the repo (the step every prior post has needed, for a `raw.githubusercontent.com` URL). The only smaller file in the folder is the "review copy" (2,290,023 bytes, ~267 kbps combined) — too compressed for a final broadcast post.
+
+Asked Peekabeaux for a re-export under 10MB at a decent bitrate ("Claude to Peekabeaux - Need a <10MB export of the commercial FINAL v2 for posting - Dec 6 2026"), no new credits. Also told Peekabeaux to hand the Facebook post straight to Koda from the full-quality master, since Koda's Drive access isn't capped the way this session's is.
+
+Nothing posted yet, no CSV rows added. Waiting on Peekabeaux's export before YouTube/TikTok/Instagram can go out.
