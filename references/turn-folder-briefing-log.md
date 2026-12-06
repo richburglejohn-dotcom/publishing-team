@@ -2359,3 +2359,13 @@ Open reminders unchanged; none is due within 24 hours. Calendar read: busy at ch
 Scheduled daily-check trigger. Drive check: nothing new in the last 24h beyond what the ~02:10 UTC hourly entry already covers (Claude's own Ep 5 approval log and Koda Facebook handoff docs). CSV check: no row dated 2026-12-06 — **nothing due to post today.** Koda still hasn't confirmed the Ep 5 Facebook posts; still open from yesterday is the commercial's Instagram post, not yet done.
 
 No posts made, nothing deleted.
+
+## 2026-12-06 (UTC, ~14:50) — Live session: commercial's Instagram post status unresolved; Windsor.ai read access found paywalled
+
+Continuing from Lejohn's "Go ahead with it" (commercial to Instagram, Baron.Vieux). The `create_video_post` call via Windsor.ai (instagram connector, account 17841442720360055, vertical cut, caption with AI-disclosure line) timed out client-side after 60s — exact echo of the documented 2026-09-12 Instagram duplicate-post incident (`references/pipeline-tool-capabilities.md`). Per that lesson, did **not** retry blindly.
+
+Tried to verify via a read instead, per the tool's own "check what it did before you repeat it": `get_data` and `show_data_report` on the `instagram` connector both refused with the same error — Windsor.ai reads are paused account-wide ("Free plan includes 1 account" but 3 are connected: facebook, instagram, tiktok_organic). This is a billing/plan block, not a transient one; only Lejohn can clear it (upgrade or disconnect accounts). Tried the Meta Ads connector's `ads_get_ig_accounts` as an alternate read path — the only ad account visible (142417789) has unrelated IG accounts linked (bayouboujeellc, mreverythingcafenola), not Baron.Vieux — dead end.
+
+**Net result: still don't know whether the commercial's Instagram post actually went out.** No retry attempted, no CSV row added for it. Surfaced to Lejohn directly in chat to ask him to check the Baron.Vieux Instagram app himself, and flagged the Windsor.ai read-access paywall as a standing gap worth fixing (it will block the same verification next time any Windsor.ai action times out). The Ep 5 Instagram post from earlier in this session (media id 18115294769243731) is unaffected — that one returned success directly, no timeout, already logged in the CSV.
+
+No credits spent, nothing posted, nothing deleted this entry.
