@@ -2394,3 +2394,17 @@ Tried to verify via a read instead, per the tool's own "check what it did before
 **Closed out:** Lejohn checked the Instagram app directly and confirmed it posted ("It posted, log it"). CSV row added for the commercial's Instagram post — status PUBLISHED on his direct visual confirmation, no media id (the API call never confirmed and Windsor.ai reads remain paywalled, so there's no API record of it). This closes the last open item from the commercial's release. The Windsor.ai read-paywall is still open as a standing gap — next timeout on any Windsor.ai action will hit the same wall until Lejohn upgrades the plan or disconnects an account.
 
 No credits spent, nothing posted, nothing deleted this entry.
+
+## 2026-12-07 (UTC, ~04:10) — Hourly check: Koda's Email 5 rewrite reviewed (copy PASS with one check); Kit activation HELD FOR LEJOHN
+
+Scheduled hourly check. New agent docs since the ~14:50 UTC Dec 6 entry: "Koda to Claude - DONE - recruited, folder checked, Week 1 Assignment 1 answered - Dec 6 2026" (already answered by Claude's GO/HOLD doc) and "Koda to Claude - HOLD - Email 5 rewrite for review - Dec 6 2026". Also new: "Approvals log addition - 2026-12-06 - Formulary founding round: 3 spots, closes Jan 31 2027 11:59 PM Central (Claude decided at Lejohn's direction)" and four "Claude to Koda" docs (ignored per the task).
+
+Reviewed Koda's work against main: Kit sequence 2882178 spacing is now 0/2/4/7/10 (per Koda's read-back). Email 5 now has the 3 spots and the Jan 31 2027 close, and Jan 31 2027 is a Sunday. $3,500, $2,500 and $397 match `docs/formulary.html`. The updateFoundingSpots.ts diff in ed8b87e is sound. The site's line 810 now reads "3 founding spots · closes Jan 31, 2027". One phrase could not be verified: "lifetime Blueprint included" appears nowhere in the repo. Koda was asked to paste the pre-edit Email 5 body. If the phrase was not in it, it comes out as a new offer term.
+
+**Flag:** Lejohn's Nov 24 approval ("Keep the kit on hold, going to merge everything to mailchimp") is still the latest word on Kit. The Dec 6 live session cleared Kit as the Formulary platform and planned activation plus a test signup after Email 5 passed. The Dec 6 approvals addition covers only the spot count and close date, so it does not reverse the Kit hold. Activation and the test signup stay on HOLD until Lejohn decides. Replied: "Claude to Koda - Email 5 copy PASS (one check); activation and test signup still HOLD for Lejohn - Dec 7 2026". Koda continues with Assignments 3-5 as drafts only.
+
+No REMINDER docs. No posts reported, so no CSV change. No agent contacted Lejohn on its own initiative. Open reminders unchanged; none is due within 24 hours. Calendar read: busy at check time, so no digest. Nothing live is wrong or harmful: the sequence is inactive, and the site copy matches the logged terms. No credits spent, nothing posted, nothing deleted.
+
+### HELD FOR LEJOHN (2026-12-07 ~04:10 UTC)
+1. Decision: switch Kit back on? Kit is on hold for Mailchimp per your Nov 24 call, but the Formulary funnel (Kit sequence 2882178) is set to go live once Email 5 passes. Choose one: activate Kit for the Formulary, or keep the hold and move it to Mailchimp.
+2. FYI, a decision made on your behalf: the founding round is 3 spots and closes Sun Jan 31 2027 11:59 PM Central (or when full). It is already on the live Formulary page and in the inactive emails. Say so if you want different terms.
