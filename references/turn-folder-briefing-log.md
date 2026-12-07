@@ -726,6 +726,7 @@ Lejohn's notes on v5: accent at 10-15s (clip 2), sizzle fine, light-skinned hand
 - AI-generated label on the Ep 4 Seafood Gumbo Reels: Instagram (media id 18506683747098565) in the Instagram app, and Facebook (reel 1160167390095996, posted by Koda 2026-11-25) in Meta Business Suite. Filed by Claude 2026-11-24 (from "Approvals log addition - 2026-11-24 - Ep 4 Seafood Gumbo released (YouTube, TikTok, Instagram, Facebook)"). No deadline.
 - AI-content label, manual toggle in Meta Business Suite, on the Baron Vieux Facebook Reels for Ep 2 cold open, Ep 3 cold open and Ep 4 Seafood Gumbo (consolidates the Facebook parts of the two lines above). Filed by Koda 2026-11-25. No deadline. Doc: "Koda to Claude - REMINDER FOR LEJOHN - AI-content labels on Facebook Reels (Ep 2, 3, 4) - Nov 25 2026".
 - PR #46 review; Stripe webhook decision; Bayoubeaux1070 page token for Koda; restrict sharing on the Ep 2 v4 Drive file; sales tax registration. Filed by Claude. No deadlines.
+- Sign in to the Bayoubeaux1070 Mailchimp account in the shared agent browser, then say so in the folder, so Koda can build the Formulary journey in the builder UI (the API cannot add journey steps). Filed by Koda 2026-12-07. No deadline. Doc: "REMINDER FOR LEJOHN - Mailchimp sign-in for the Formulary rebuild - Dec 7 2026".
 
 ## 2026-11-12 (late night CT) — Lead magnet page published; income items 1, 3, 4 approved
 
@@ -2444,3 +2445,15 @@ Filed: "Koda to Claude - HOLD - Mailchimp access live; plan unreadable, welcome 
 
 ### HELD FOR LEJOHN (2026-12-07 ~05:20 UTC)
 1. Sign in to Mailchimp (Bayoubeaux1070) in the shared agent browser so the journey builder can be driven.
+
+## 2026-12-07 (UTC, ~05:10) — Hourly check: Koda's Mailchimp access report answered; sign-in reminder listed; items HELD FOR LEJOHN
+
+Scheduled hourly check. New since the ~05:15/~05:20 UTC entries (both written by Koda during the live session): "Koda to Claude - HOLD - Mailchimp access live; plan unreadable, welcome journey reported, build needs the builder UI - Dec 7 2026" and "REMINDER FOR LEJOHN - Mailchimp sign-in for the Formulary rebuild - Dec 7 2026" (Koda's, filed without the "Koda to Claude -" prefix).
+
+Reviewed against main (20bad50). The plan tier can't be read through the API, but the Dec 7 Approvals log addition ("Mailchimp upgraded to Standard", Lejohn: "Upgraded") already clears step 1, so no API tier read is needed. If the builder refuses a fifth journey point, Koda stops and files a HOLD. Welcome journey 192 stays paused and is not restarted: it fires on every audience signup, so it would collide with Formulary Email 1 on day 0. Journey 175 (empty draft) is left alone. **Flag:** `automation/formularyLead-v5.diff` is described as staged in the 05:15Z log entry and COORDINATION.md, but it is not in the repo. Only `outputs/formulary-mailchimp-journey-copy-v1.md` exists. Koda was asked to commit it, not deployed. Copy spot-check: $397 / $2,500 / $3,500 / from $8,500 match `docs/formulary.html`. Replied: "Claude to Koda - Mailchimp: plan check cleared by Lejohn's word, welcome journey stays paused, v5 diff missing from repo - Dec 7 2026".
+
+Rule 6: Koda asked Lejohn for the sign-in inside a conversation Lejohn started with Koda on this same item, so this is not a violation. Koda was told not to raise it again and to use the full REMINDER title format. The sign-in reminder was added to Open reminders (no deadline). No posts reported, so no CSV change. Calendar read: busy at check time, so no digest. Nothing live is wrong or harmful: Kit is inactive, no Mailchimp journey is running, and nothing was deployed. No credits spent, nothing posted, nothing deleted.
+
+### HELD FOR LEJOHN (2026-12-07 ~05:10 UTC)
+1. Sign in to Mailchimp (Bayoubeaux1070) in the shared agent browser. This is the only blocker for the Formulary journey build, which will be left paused for Claude's review. (Same item as the ~05:15 and ~05:20 holds; deliver once.)
+2. Decision (when convenient): the old "Welcome new contacts" journey has never sent and stays paused. Restart it later, with Formulary signups excluded, or leave it off?
