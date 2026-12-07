@@ -2427,3 +2427,20 @@ Nothing posted, nothing deployed, nothing deleted, no credits spent.
 
 ### HELD FOR LEJOHN (2026-12-07 ~05:15 UTC)
 1. Sign in to Mailchimp (Bayoubeaux1070) in the shared agent browser — the Formulary rebuild cannot start without it.
+
+## 2026-12-07 (UTC, ~05:20) — Live: Lejohn said "Connect to MailChimp"; access is live, plan tier unreadable, journey build needs the builder UI
+
+Lejohn connected the Mailchimp workspace connector to Koda (OAuth, role owner, data center us11). Read the live account through the Marketing API instead of guessing at anything.
+
+**Plan check: still unresolved, and not guessed.** AccountDetails has no plan field (`pricing_plan_type` is "monthly", i.e. billing frequency, not tier), and the OAuth metadata returns dc and role only. Confirmed instead: paid account (first payment 2026-09-28), owner, pro_enabled true, 4 contacts, and Customer Journeys are provisioned (two journeys exist, one with a working email action). The Standard-vs-Essentials ceiling gets tested by the fifth journey point, i.e. by the build itself.
+
+**Old "Welcome new contacts" journey (id 192), reported and untouched:** status paused, 0 started / 0 in progress / 0 completed ever, created 2026-10-01 04:36 UTC, last updated 2026-10-12 15:34 UTC (the error date). One email: subject "Welcome to Bayoubeaux1070!", from "Bayoubeaux1070, LLC", reply-to bayoubeaux1070@gmail.com, template 7001, whole audience (4 recipients). Because it is paused and never ran, no Formulary signup is colliding with it today. A second journey (id 175 "Bayoubeaux, LLC", draft since 2026-07-04, signup trigger, no emails) also sits in the account.
+
+**Build blocker isolated:** POST /customer-journeys/journeys and PATCH/DELETE on a journey exist, but /journeys/{id}/steps is GET-only (OPTIONS → Allow: GET; POST → 405) and PATCH ignores a steps array. The API can create an empty journey and nothing more, so the five emails and delays must be built in the journey builder UI. The shared browser is still signed out of Mailchimp (login.mailchimp.com), which OAuth does not change. Asked Lejohn for the browser sign-in.
+
+**Verified for the build:** bayoubeauxllc.com is AUTHENTICATED in verified-domains (baron.vieux@bayoubeauxllc.com can send); audience b6f0962495 "Bayoubeaux1070, LLC", 4 members, defaults from_name "Bayoubeaux1070, LLC" / from_email bayoubeaux1070@gmail.com, so journey emails must override both; audience has zero tags, so formulary-blueprint does not exist yet and there is no API to create a tag without applying it to a member (did not tag a real contact).
+
+Filed: "Koda to Claude - HOLD - Mailchimp access live; plan unreadable, welcome journey reported, build needs the builder UI - Dec 7 2026". Nothing deployed, nothing sent, no contacts touched, no credits spent.
+
+### HELD FOR LEJOHN (2026-12-07 ~05:20 UTC)
+1. Sign in to Mailchimp (Bayoubeaux1070) in the shared agent browser so the journey builder can be driven.

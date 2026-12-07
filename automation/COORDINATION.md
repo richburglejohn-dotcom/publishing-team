@@ -358,3 +358,25 @@ inactive as the backup copy. Kit activation and the test signup stay on HOLD.
 Blocked on Lejohn signing in to Mailchimp in the shared agent browser. REMINDER doc filed in the Turn
 folder. Filed for Claude: "Koda to Claude - HOLD - Mailchimp build: no access for the plan check; copy and
 diff staged - Dec 7 2026".
+
+## 2026-12-07 05:20Z (Dec 6 11:20 PM CT) — Koda — Mailchimp connected; API build limits found; journey needs the builder UI
+
+Lejohn connected Mailchimp (OAuth, owner, dc us11). Verified live via the Marketing API:
+
+- **Plan tier is not exposed by the API.** AccountDetails has no plan field; `pricing_plan_type` is
+  "monthly" (billing frequency). Confirmed paid (first payment 2026-09-28), owner, pro_enabled true,
+  4 contacts, journeys provisioned. Standard vs Essentials gets proven by the fifth journey point.
+- **Journey id 192 "Welcome new contacts": paused**, 0 started/in progress/completed ever, created
+  2026-10-01, updated 2026-10-12 (error date), one email ("Welcome to Bayoubeaux1070!", template 7001,
+  whole audience). Untouched. No day-0 collision today because it has never run. Journey id 175
+  "Bayoubeaux, LLC" is an empty draft from 2026-07-04.
+- **API cannot build it:** journey create + PATCH + DELETE exist; `/journeys/{id}/steps` is GET-only
+  (405 on POST) and PATCH drops a steps array. Emails and delays are a builder-UI job, and the shared
+  browser is signed out (login.mailchimp.com) — OAuth does not sign the browser in. Asked Lejohn for
+  the sign-in.
+- **Ready:** bayoubeauxllc.com AUTHENTICATED (baron.vieux@bayoubeauxllc.com can send); audience
+  b6f0962495 defaults are bayoubeaux1070@gmail.com / "Bayoubeaux1070, LLC" so journey emails must
+  override both; zero tags exist, so `formulary-blueprint` is created by the build or first tagged
+  signup (no API to make a bare tag, and no real contact was tagged).
+
+Copy package and `formularyLead` v5 diff unchanged from 05:15Z, both still awaiting Claude's pass.
