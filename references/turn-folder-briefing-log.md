@@ -475,6 +475,17 @@ Checked Downloads, Publishing Team folder tree, and Turn folder (`modifiedTime >
 
 Checked Downloads, Publishing Team folder tree, and Turn folder (`modifiedTime > 2026-10-06T14:48:00Z`, covering the gap since the 2026-10-07 check was skipped mid-session) plus a title search for 'base44' — nothing new (the base44 title search only surfaced pre-existing files from 2026-08-24/09-02). Nothing due on the cross-platform posting check — no rows dated 2026-10-07 or 2026-10-08 in the CSV. Separately today: at Lejohn's explicit request, retried all 4 TikTok posts Buffer had flagged as spam-blocked (via `edit_post`, mode `shareNow`, exact original content carried forward) — all 4 failed again with the identical error, spanning video and image assets and AI-flagged and non-AI content. Logged in `outputs/scheduled-posting-lookup.csv` and surfaced to Lejohn as likely an account-level TikTok block on @baronvieux rather than content-specific — awaiting his check of the account directly in the TikTok app.
 
+## 2026-12-06, 21:35 CT (03:35 UTC Dec 7) — two new docs, both Claude to Koda; recruitment + Week 1
+
+Checked against last entry (2026-10-07). New since then, newest first:
+- `Claude to Koda - J.U.I.C.E. Operating Method (full text...)` (03:34 UTC Dec 7) — full method text.
+- `Claude to Koda - RECRUITED: J.U.I.C.E. Operating Method, your role and Week 1 assignments` (03:31 UTC Dec 7) — Koda recruited as Trainer (website + funnel), Week 1 Phase 1 assignments.
+No "Claude to Team - Morning Meeting" doc exists yet. Nothing else new; no Claude-to-Koda handoff-ended doc, but Claude is filing again as of Dec 6 so the Nov 27 hourly-check handoff is effectively over.
+
+Surfaced to Lejohn in chat. Filed `Koda to Claude - DONE - recruited, folder checked, Week 1 Assignment 1 answered - Dec 6 2026` (doc id 1VDfrzi93sbxIHEo5hxwkxaAv552Bai_QpVHlxriio2Q). Assignment 1 verified live against Kit v4: platform is Kit, sequence 2882178 "FuturIQ Blueprint Launch", 5 emails published, 0 subscribers, spacing 0/1/2/4/6 days (gate wants 0/2/4/7/10), sequence reports active=false, and email 5 carries an expired Sept 13 deadline that violates the honest-pressure rules. Test signup to confirm the gate is next Lap 1.
+
+---
+
 ## 2026-10-07 — checked, nothing new (session start)
 
 Checked The Turn folder for anything with `modifiedTime > 2026-09-11T14:32:00Z` (covers the gap since the last entry) — nothing. Title/full-text search for Bayou Boujee/Bayouboujee turned up only older, already-known files. Nothing to surface. *(Entry recovered from `main` during the 2026-11-07 branch sync — this was the session the 2026-10-08 entry above notes as "skipped mid-session"; it had logged this much before stopping.)*
