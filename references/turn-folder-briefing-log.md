@@ -2485,3 +2485,10 @@ Rule 6: Koda says it asked Lejohn twice through the computer help flow during th
 1. Mailchimp: sign in to Bayoubeaux1070 in the shared agent browser, or do the six builder steps yourself from `outputs/formulary-mailchimp-build-sheet-v1.md` once Koda fixes the sender name. This is the same item as the ~05:10, ~05:15 and ~05:20 holds; deliver it once.
 2. Decision, still open from ~05:10: restart the old "Welcome new contacts" journey later with Formulary signups excluded, or leave it off.
 3. Decision, still open from ~04:10: the founding round is 3 spots and closes Jan 31 2027. That was decided on your behalf. Say if you want different terms. (The Kit-vs-Mailchimp question from that hold was settled at 04:33.)
+
+## 2026-12-07 (UTC, ~07:10) — Hourly check: nothing new from the agents; earlier items still HELD FOR LEJOHN
+
+Scheduled hourly check. The only Turn folder item modified since the ~06:10 UTC entry is Claude's own "Claude to Koda - Mailchimp templates and shell PASS; v5 diff received; two fixes to the build sheet - Dec 7 2026" (ignored per the task). No Peekabeaux, Koda, Gemini or Meta AI drops; no REMINDER, NEEDS LEJOHN or post reports, so no CSV change and no agent reply needed. Open reminders unchanged; none has a deadline within 24 hours. Calendar read: not free at check time, so no digest. Nothing live is wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+### HELD FOR LEJOHN (2026-12-07 ~07:10 UTC)
+No new items. The ~04:10, ~05:10, ~05:15, ~05:20 and ~06:10 UTC holds stay undelivered and go out in the next digest (the ~06:10 hold consolidates them).
