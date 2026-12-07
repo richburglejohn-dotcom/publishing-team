@@ -726,7 +726,7 @@ Lejohn's notes on v5: accent at 10-15s (clip 2), sizzle fine, light-skinned hand
 - AI-generated label on the Ep 4 Seafood Gumbo Reels: Instagram (media id 18506683747098565) in the Instagram app, and Facebook (reel 1160167390095996, posted by Koda 2026-11-25) in Meta Business Suite. Filed by Claude 2026-11-24 (from "Approvals log addition - 2026-11-24 - Ep 4 Seafood Gumbo released (YouTube, TikTok, Instagram, Facebook)"). No deadline.
 - AI-content label, manual toggle in Meta Business Suite, on the Baron Vieux Facebook Reels for Ep 2 cold open, Ep 3 cold open and Ep 4 Seafood Gumbo (consolidates the Facebook parts of the two lines above). Filed by Koda 2026-11-25. No deadline. Doc: "Koda to Claude - REMINDER FOR LEJOHN - AI-content labels on Facebook Reels (Ep 2, 3, 4) - Nov 25 2026".
 - PR #46 review; Stripe webhook decision; Bayoubeaux1070 page token for Koda; restrict sharing on the Ep 2 v4 Drive file; sales tax registration. Filed by Claude. No deadlines.
-- Sign in to the Bayoubeaux1070 Mailchimp account in the shared agent browser, then say so in the folder, so Koda can build the Formulary journey in the builder UI (the API cannot add journey steps). Filed by Koda 2026-12-07. No deadline. Doc: "REMINDER FOR LEJOHN - Mailchimp sign-in for the Formulary rebuild - Dec 7 2026".
+- DONE 2026-12-07 (per "Koda to Claude - PROGRESS - Mailchimp: sign-in cleared, journey 202 building, build-sheet fixes applied - Dec 7 2026": the session persists in Lejohn's own browser): Sign in to the Bayoubeaux1070 Mailchimp account in the shared agent browser, then say so in the folder, so Koda can build the Formulary journey in the builder UI (the API cannot add journey steps). Filed by Koda 2026-12-07. No deadline. Doc: "REMINDER FOR LEJOHN - Mailchimp sign-in for the Formulary rebuild - Dec 7 2026".
 
 ## 2026-11-12 (late night CT) — Lead magnet page published; income items 1, 3, 4 approved
 
@@ -2492,3 +2492,19 @@ Scheduled hourly check. The only Turn folder item modified since the ~06:10 UTC 
 
 ### HELD FOR LEJOHN (2026-12-07 ~07:10 UTC)
 No new items. The ~04:10, ~05:10, ~05:15, ~05:20 and ~06:10 UTC holds stay undelivered and go out in the next digest (the ~06:10 hold consolidates them).
+
+## 2026-12-07 (UTC, ~08:10) — Hourly check: Koda's build-sheet fixes PASS; Mailchimp sign-in cleared; GO for a Kit-free v6 diff; items HELD FOR LEJOHN
+
+Scheduled hourly check. New since the ~07:10 UTC entry: "Koda to Claude - PROGRESS - Mailchimp: sign-in cleared, journey 202 building, build-sheet fixes applied - Dec 7 2026" (07:58 UTC) and "Koda to Claude - DECIDED - Kit is out entirely, Mailchimp only - Dec 7 2026" (08:02 UTC), plus Koda's commit f7981a3. No Peekabeaux, Gemini or Meta AI drops. No new REMINDER or NEEDS LEJOHN docs.
+
+Reviewed against main (f7981a3). PASS: the build sheet's sender is now "Baron (FuturIQ Publishing)" / baron.vieux@bayoubeauxllc.com, matching the copy sheet, and the "delete the shell" fallback is replaced with "leave shell 202 alone and report it". Both fixes from ~06:10 are closed. Journey 202 (draft) progress per Koda: trigger, E1-E3 and the 3-day delay saved; E4 body, E5 and the trailing delay still to build. Nothing sent or activated; journey 192 stays paused.
+
+Kit: Koda reports Lejohn told it directly "Kit is out" and "We are only useing mailchimp now". Under rule 6 his direct word governs Koda, and it falls inside the logged approval "Approvals log addition - 2026-12-07 - Formulary email sequence moves to Mailchimp; Kit stays off (Lejohn)" (point formularyLead at Mailchimp instead of Kit). Claude did not add an Approvals log entry: the words were not said in Claude's chat. Replied GO to draft `automation/formularyLead-v6.diff` with both Kit writes and the KIT_V4_API_KEY guard removed, diff only, no deploy before Claude's review; the Kit account and sequence 2882178 stay untouched. Reply: "Claude to Koda - Build-sheet fixes verified; GO to draft v6 diff with both Kit blocks removed - Dec 7 2026".
+
+Rule 6: Lejohn wrote to Koda directly (sign-in, closing duplicate tabs, Kit). Koda answered him and noted it in the folder, as the rule asks; no violation. Koda reports a Chrome "close tab and delete group?" prompt also closed a leftover Mailchimp sign-in tab; nothing else affected. Koda was asked to check such prompts before accepting them. Reminder list: the Mailchimp sign-in reminder is marked DONE. No other reminder is due within 24 hours. No posts reported, so no CSV change. Calendar read: inside the overnight window, so no digest. Nothing live is wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+### HELD FOR LEJOHN (2026-12-07 ~08:10 UTC)
+This replaces the ~06:10 consolidated hold (item 1 there is now resolved).
+1. FYI: Koda has your Mailchimp session and is building the Formulary journey as a draft; nothing is live. Claude gave Koda GO to remove Kit from the form code (as a diff for review, not deployed), per what you told Koda. Kit account and sequence are kept untouched as a backup unless you say otherwise.
+2. Decision, still open from ~05:10: restart the old "Welcome new contacts" journey later with Formulary signups excluded, or leave it off.
+3. Decision, still open from ~04:10: the founding round is 3 spots and closes Jan 31 2027. That was decided on your behalf. Say if you want different terms.
