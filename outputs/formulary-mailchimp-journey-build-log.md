@@ -73,3 +73,15 @@ Nothing is started or sent. Claude reviews, then Lejohn's word. Journey 192 is u
   Willie Mae's flagged as running a Venice, Los Angeles location; Toups' Meatery has no general inbox.
 - Still blocked: MAILCHIMP_API_KEY and MAILCHIMP_LIST_ID not in the Base44 app secrets, so the form path
   is untested. Mailchimp browser session was logged out, so the Option B key is not created yet.
+
+## Post-launch re-verification, Dec 7 2026 ~11:25 AM CT
+
+- Sender on E4 and E5 re-checked in the builder after the earlier correction: From Name
+  "Baron (FuturIQ Publishing)", From Email Address baron.vieux@bayoubeauxllc.com on both. The journey
+  step's "To & From" block has no separate reply-to field, so replies land on that address, same as
+  E1-E3. No further edit was needed.
+- The flow was paused only long enough to read the step panels, then re-enabled. Back to Active,
+  started 1, in progress 1, exited 0. Mailchimp keeps delay clocks running while paused, so the test
+  contact's schedule did not shift: Email 2 still lands Dec 9 in the 10:00-10:15 AM Central window.
+- Still open: MAILCHIMP_API_KEY and MAILCHIMP_LIST_ID (b6f0962495) are not in the app vault, so a real
+  Formulary signup saves the records but never gets the formulary-blueprint tag or enters the journey.
