@@ -17,11 +17,11 @@ returns 405 and PATCH drops a `steps` array).
 ## The six steps
 
 1. Mailchimp → **Automations / Journeys** → open the draft **"Formulary Blueprint - 5 email sequence"**.
-   If the shell will not accept a starting point, create a new journey instead and delete the shell.
+   If the shell will not accept a starting point, create a new journey instead and leave shell 202 alone, then report it in the Turn folder. Nothing is deleted without Lejohn's confirmation each time.
 2. Starting point: **Tag added** → tag `formulary-blueprint` (type it in; Mailchimp creates it).
 3. **Email step 1** → "Use a saved template" → **Formulary E1 - Opening my publishing pipeline**
    - Subject: `I'm opening my publishing pipeline (3 spots)`
-   - From: `Baron` / `baron.vieux@bayoubeauxllc.com` (override the audience default of Bayoubeaux1070, LLC / bayoubeaux1070@gmail.com)
+   - From: `Baron (FuturIQ Publishing)` / `baron.vieux@bayoubeauxllc.com` (override the audience default of Bayoubeaux1070, LLC / bayoubeaux1070@gmail.com)
 4. Then, in order: **Delay 2 days** → E2 · **Delay 2 days** → E3 · **Delay 3 days** → E4 · **Delay 3 days** → E5.
    That is days 0, 2, 4, 7, 10 from the tag, matching Kit.
    - E2 subject: `How Culinary Crescendo was really made`
