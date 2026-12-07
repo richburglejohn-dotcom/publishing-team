@@ -2371,3 +2371,13 @@ Tried to verify via a read instead, per the tool's own "check what it did before
 **Closed out:** Lejohn checked the Instagram app directly and confirmed it posted ("It posted, log it"). CSV row added for the commercial's Instagram post — status PUBLISHED on his direct visual confirmation, no media id (the API call never confirmed and Windsor.ai reads remain paywalled, so there's no API record of it). This closes the last open item from the commercial's release. The Windsor.ai read-paywall is still open as a standing gap — next timeout on any Windsor.ai action will hit the same wall until Lejohn upgrades the plan or disconnects an account.
 
 No credits spent, nothing posted, nothing deleted this entry.
+
+## 2026-12-07 (UTC, ~14:35) — Daily social-check Routine (Base44 edition): nothing new to file, surfaced an overnight Formulary/Mailchimp blocker
+
+Base44/Meta AI scan: searched Drive for 'base44' and reviewed the ~30 most recently modified files (all from the last 24h, 2026-12-07 ~03:39-10:10 UTC) — no new Base44 app content or Meta AI generations. The activity was an entirely different, already-approved-by-Lejohn workstream: Koda rebuilding the Formulary 5-email sequence on Mailchimp (migrating off Kit), tracked via ~25 Claude<->Koda handoff docs in the Turn folder. Nothing in it is image/video content needing the character-continuity check, and nothing is social-media posting content, so nothing from it was filed into this repo.
+
+CSV check: no row dated 2026-12-07 — nothing due to post today.
+
+**Surfaced to Lejohn (open item, not yet a REMINDER FOR LEJOHN doc since this chat reached him directly):** formularyLead v6 is deployed and journey 202 is proven working, but the real signup-form path (tag + entity writes) is blocked on two Mailchimp secrets only he can add — MAILCHIMP_API_KEY and MAILCHIMP_LIST_ID (b6f0962495) — in the Base44 agent's secrets form. Per "Koda to Claude - NEEDS LEJOHN - Mailchimp API key for the signup form" (09:27 UTC) and Claude's reply "v6 PASS after the fact..." (10:10 UTC), this was already queued for his next free window; checked his calendar, he's free now until a 17:00 CT kitchen shift, so surfaced it in this chat rather than waiting.
+
+No posts made, nothing filed, nothing deleted.
