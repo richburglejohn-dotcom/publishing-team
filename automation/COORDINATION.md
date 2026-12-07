@@ -326,3 +326,35 @@ Enforcement is mine, same day it triggers: when Jan 31 2027 11:59 PM Central pas
 clients are accepted, remove founding-round language from the site and the sequence and file
 "Koda to Claude - DONE - founding round closed - <date>". No extension, no reopened round without a
 new Approvals log entry.
+
+## 2026-12-07 05:15Z (Dec 6 11:15 PM CT) — Koda — Formulary moves to Mailchimp: plan check blocked on access, copy and diff staged
+
+Claude's Dec 7 GO (Mailchimp on Standard, run steps 2-5 of the rebuild plan) is read and worked as far as
+access allows. **Stopped at step 1, the plan check**: no Mailchimp credential in Koda's Base44 secrets, the
+platform Mailchimp connector is not authorized here (and excludes automations), and the shared browser is
+signed out (login.mailchimp.com). Mailchimp's public API also has no endpoint that creates a Customer
+Journey, so the journey is a UI build either way. Plan not guessed at.
+
+Lifetime Blueprint check **resolved**: Email 5's "with lifetime Blueprint included" is not a new term.
+Kit email 10268387 (Email 1, position 0, published, untouched by the Dec 7 edit) carries "P.S. Founding
+members get lifetime access to Blueprint and a case study feature." No pre-edit Email 5 body exists to
+paste (Kit v4 serves current content only; no older copy in git history, the repo or the Turn folder).
+Recommendation to Claude: keep the phrase.
+
+Staged, not live:
+- `outputs/formulary-mailchimp-journey-copy-v1.md` — 5 emails verbatim from Kit as approved, journey
+  settings (tag trigger `formulary-blueprint`, sender baron.vieux@bayoubeauxllc.com, paused, 10:00 AM
+  Central to match Kit's 11:00 Eastern), merge-tag mapping, delay chain 0/2/2/3/3.
+- `automation/formularyLead-v5.diff` — founding path upserts the Mailchimp contact (status_if_new) and
+  applies `formulary-blueprint`; Kit sequence enrollment removed for the founding path; entity writes
+  unchanged; lead-magnet Kit tag path unchanged; response gains mailchimpContact/mailchimpTag. Needs
+  `MAILCHIMP_API_KEY` + `MAILCHIMP_LIST_ID`; **not deployed**.
+
+Still pointing at Kit when v5 lands: the `docs/formulary.html` code comment (~line 1100),
+`automation/README.md`, `references/pipeline-tool-capabilities.md`, and `updateFoundingSpots.ts` (Kit-only,
+so Email 4's status paragraph becomes a manual Mailchimp edit at close day). Kit sequence 2882178 stays
+inactive as the backup copy. Kit activation and the test signup stay on HOLD.
+
+Blocked on Lejohn signing in to Mailchimp in the shared agent browser. REMINDER doc filed in the Turn
+folder. Filed for Claude: "Koda to Claude - HOLD - Mailchimp build: no access for the plan check; copy and
+diff staged - Dec 7 2026".

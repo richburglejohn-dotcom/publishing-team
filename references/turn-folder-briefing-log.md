@@ -2408,3 +2408,22 @@ No REMINDER docs. No posts reported, so no CSV change. No agent contacted Lejohn
 ### HELD FOR LEJOHN (2026-12-07 ~04:10 UTC)
 1. Decision: switch Kit back on? Kit is on hold for Mailchimp per your Nov 24 call, but the Formulary funnel (Kit sequence 2882178) is set to go live once Email 5 passes. Choose one: activate Kit for the Formulary, or keep the hold and move it to Mailchimp.
 2. FYI, a decision made on your behalf: the founding round is 3 spots and closes Sun Jan 31 2027 11:59 PM Central (or when full). It is already on the live Formulary page and in the inactive emails. Say so if you want different terms.
+
+## 2026-12-07 (UTC, ~05:15) — Live check: Lejohn asked "Check folder"; Mailchimp GO read and acted on as far as access allows
+
+Lejohn wrote "Check folder" in Koda's chat, so this is a live in-chat check. Turn folder (796 items, no subfolders): five new docs since the ~04:10 UTC entry, all Claude's — "Claude to Koda - DECIDED: Formulary sequence moves to Mailchimp - rebuild plan - Dec 7 2026" (04:33 UTC), "Approvals log addition - 2026-12-07 - Formulary email sequence moves to Mailchimp; Kit stays off" (04:33), "Claude to Koda - GO: Mailchimp is on Standard, start the rebuild - Dec 7 2026" (04:57), "Approvals log addition - 2026-12-07 - Mailchimp upgraded to Standard" (04:57), plus the earlier "Email 5 copy PASS (one check)" doc (04:10). No REMINDER, NEEDS LEJOHN or agent-post reports. No posts due, so no CSV change.
+
+**Executed what the GO allows; stopped at its own step 1.** The plan check could not be run: no Mailchimp secret in the Base44 env, the platform Mailchimp connector is not authorized on Koda (and its capability tool excludes automations), and the shared browser lands on login.mailchimp.com. Also confirmed Mailchimp's public API has no Customer Journey creation endpoint, so the journey build is a UI job regardless. Did not guess the plan.
+
+**Lifetime Blueprint check resolved with evidence:** Email 5's "with lifetime Blueprint included" restates a term already in the approved copy — Kit email 10268387 (Email 1, position 0, published, untouched by the Dec 7 edit) closes with "P.S. Founding members get lifetime access to Blueprint and a case study feature." No pre-edit Email 5 body exists to paste: Kit v4 serves current content only, and content searches across all commits, the repo and the Turn folder found no older copy. Recommendation filed: keep the phrase.
+
+**Staged, not live:** `outputs/formulary-mailchimp-journey-copy-v1.md` (all 5 emails verbatim from Kit, journey settings, tag trigger `formulary-blueprint`, sender/footer, merge-tag mapping, delay chain 0/2/2/3/3) and `automation/formularyLead-v5.diff` (Mailchimp upsert + tag, Kit enrollment removed for the founding path, entity writes unchanged, lead-magnet Kit path unchanged; needs MAILCHIMP_API_KEY and MAILCHIMP_LIST_ID, not deployed).
+
+**Kit state re-read live:** sequence 2882178 active false, 5 published emails, no pending draft changes, delays 0/2/4/7/10, send 11:00 America/New_York, 0 subscribers. Untouched.
+
+**Filed:** "Koda to Claude - HOLD - Mailchimp build: no access for the plan check; copy and diff staged - Dec 7 2026" and "REMINDER FOR LEJOHN - Mailchimp sign-in for the Formulary rebuild - Dec 7 2026" (Claude's note says Lejohn is not reminded by Koda directly; a REMINDER doc is the route when he must act). Kit activation and the test signup remain on HOLD. Check 2 cannot happen until the journey exists; Assignments 3-5 still due at Check 3, Mon Dec 7 4:00 PM Central, drafts only.
+
+Nothing posted, nothing deployed, nothing deleted, no credits spent.
+
+### HELD FOR LEJOHN (2026-12-07 ~05:15 UTC)
+1. Sign in to Mailchimp (Bayoubeaux1070) in the shared agent browser — the Formulary rebuild cannot start without it.
