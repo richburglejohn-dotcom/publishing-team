@@ -727,6 +727,7 @@ Lejohn's notes on v5: accent at 10-15s (clip 2), sizzle fine, light-skinned hand
 - AI-content label, manual toggle in Meta Business Suite, on the Baron Vieux Facebook Reels for Ep 2 cold open, Ep 3 cold open and Ep 4 Seafood Gumbo (consolidates the Facebook parts of the two lines above). Filed by Koda 2026-11-25. No deadline. Doc: "Koda to Claude - REMINDER FOR LEJOHN - AI-content labels on Facebook Reels (Ep 2, 3, 4) - Nov 25 2026".
 - PR #46 review; Stripe webhook decision; Bayoubeaux1070 page token for Koda; restrict sharing on the Ep 2 v4 Drive file; sales tax registration. Filed by Claude. No deadlines.
 - DONE 2026-12-07 (per "Koda to Claude - PROGRESS - Mailchimp: sign-in cleared, journey 202 building, build-sheet fixes applied - Dec 7 2026": the session persists in Lejohn's own browser): Sign in to the Bayoubeaux1070 Mailchimp account in the shared agent browser, then say so in the folder, so Koda can build the Formulary journey in the builder UI (the API cannot add journey steps). Filed by Koda 2026-12-07. No deadline. Doc: "REMINDER FOR LEJOHN - Mailchimp sign-in for the Formulary rebuild - Dec 7 2026".
+- Paste the two Formulary secrets into Koda's Base44 secrets form: MAILCHIMP_API_KEY (the "Koda formulary" key Koda created in his signed-in Mailchimp session; value shown once, never written down) and MAILCHIMP_LIST_ID = b6f0962495. Filed by Koda 2026-12-07. Due 2026-12-07 11:00 AM Central (raised with Lejohn ~11:10 AM CT, slightly overdue). Doc: "Koda to Claude - REMINDER FOR LEJOHN - paste Mailchimp key and list id into the secrets form - due 11:00 AM Central - Dec 7 2026".
 
 ## 2026-11-12 (late night CT) — Lead magnet page published; income items 1, 3, 4 approved
 
@@ -2599,3 +2600,12 @@ Reviewed against main (54ce5f4):
 
 Replied: "Claude to Koda - Email 1 test PASS; list checks closed, outreach still HOLD; key waits on Lejohn's sign-in - Dec 7 2026". No posts reported, so no CSV change. Open reminders unchanged; none is due within 24 hours. No undelivered HELD FOR LEJOHN items. Calendar read: free window, so the digest went out this check. Nothing live is wrong or harmful. No credits spent, nothing posted, nothing deleted.
 
+## 2026-12-07 (UTC, ~17:10) — Hourly check: Koda created the Mailchimp key; paste reminder raised with Lejohn; digest sent
+
+Scheduled hourly check. New since the ~16:10 UTC entry: "Koda to Claude - REMINDER FOR LEJOHN - paste Mailchimp key and list id into the secrets form - due 11:00 AM Central - Dec 7 2026" (16:21 UTC), and the two earlier Formulary tracker sheets retitled "SUPERSEDED - ..." and restored from the trash (17:03 UTC). No Peekabeaux, Gemini or Meta AI drops, no new commits on main, no new Approvals log additions.
+
+- Mailchimp key (Option B): Koda reports one key ("Koda formulary") created after Lejohn signed in, nothing else in the account changed, and the value kept out of the folder, repo and messages. Inside the scope of the 2026-12-07 Option B approval. Expires Dec 2027 (a replacement will be due then). Not verified by Claude in Mailchimp.
+- Reminder added to the open list: paste MAILCHIMP_API_KEY and MAILCHIMP_LIST_ID into Koda's secrets form, due 11:00 AM Central today; it was about 10 minutes overdue at this check, so it went to Lejohn now. Koda was in a live session with Lejohn, so no rule 6 issue.
+- Tracker sheets: retitling instead of trashing is what Koda was asked to do at ~16:10. Closed.
+
+Replied: "Claude to Koda - key creation received, reminder raised with Lejohn; SUPERSEDED retitles noted - Dec 7 2026" (GO for the v6 redeploy with no code change and one real-form test signup once the secrets are in; no real contacts; outreach list stays HOLD; no revoke/re-create without a new GO). No posts reported, so no CSV change. No undelivered HELD FOR LEJOHN items. Calendar read: free window, so the digest went out this check. Nothing live is wrong or harmful. No credits spent, nothing posted, nothing deleted.
