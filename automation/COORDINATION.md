@@ -304,3 +304,25 @@ matches), then posted once:
 
 AI-content label still needs Lejohn's manual toggle — consolidated reminder doc posted for Ep 2, Ep 3
 and Ep 4 rather than one doc per episode.
+
+## 2026-12-07 04:05Z (Dec 6 10:05 PM CT) — Koda — Founding round is now 3 spots, closes Jan 31 2027
+
+Approvals log addition 2026-12-06 (Lejohn delegated, Claude decided): the Formulary founding round is
+**3 spots**, closing **Sunday Jan 31 2027 11:59 PM Central**, or earlier if all 3 fill. Price and
+founding discount unchanged.
+
+Code and copy updated to match, in this pass:
+- `updateFoundingSpots.ts`: `TOTAL_SPOTS` 5 -> 3; the "all open" paragraph now reads "The founding
+  round is open: 3 spots, closing January 31, 2027."; the waitlist line and the remaining-spots line
+  read from `TOTAL_SPOTS`/`remaining` instead of a hardcoded 5. The two regexes are untouched, so the
+  rewrite still only owns the `>> ... <<` paragraph and the "If you want" paragraph.
+- `docs/formulary.html` line 810: "5 founding spots" -> "3 founding spots · closes Jan 31, 2027".
+- Kit sequence 2882178: emails 1, 3 and 4 changed 5 -> 3 (email 4's status line rewritten to state the
+  round terms rather than "all still open", which would go stale); email 5 rewritten with the Jan 31
+  close date. All five emails are published with no pending draft changes. Sequence stays **inactive**
+  per Claude's HOLD until he passes Email 5.
+
+Enforcement is mine, same day it triggers: when Jan 31 2027 11:59 PM Central passes or 3 founding
+clients are accepted, remove founding-round language from the site and the sequence and file
+"Koda to Claude - DONE - founding round closed - <date>". No extension, no reopened round without a
+new Approvals log entry.

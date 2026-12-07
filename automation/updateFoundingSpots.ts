@@ -25,7 +25,7 @@ import { createClientFromRequest } from 'npm:@base44/sdk@0.8.31';
 const KIT = 'https://api.kit.com/v4';
 const SEQUENCE_ID = '2882178';
 const EMAIL_ID = '10268390';
-const TOTAL_SPOTS = 5;
+const TOTAL_SPOTS = 3;
 const CO_PILOT_PATH = 'Co-Pilot $2,500 founding'; // exact value from formulary.html
 const FORM_URL = 'https://www.bayoubeauxllc.com/formulary.html';
 
@@ -92,11 +92,11 @@ Deno.serve(async (req) => {
 
   // ---- 2. Sentence variants (live in Email 4, never fake scarcity) ----
   const statusP = claimed === 0
-    ? '<p>&gt;&gt; All 5 founding spots are still open — the doors just opened. &lt;&lt;</p>'
+    ? `<p>&gt;&gt; The founding round is open: ${TOTAL_SPOTS} spots, closing January 31, 2027. &lt;&lt;</p>`
     : `<p>&gt;&gt; ${claimed} founding spot${claimed === 1 ? '' : 's'} already claimed from early replies. &lt;&lt;</p>`;
   const ctaP = remaining > 0
-    ? `<p>If you want one of the remaining ${remaining}: <a href="${FORM_URL}">${FORM_URL}</a></p>`
-    : `<p>All 5 founding spots are claimed — get on the waitlist: <a href="${FORM_URL}">${FORM_URL}</a></p>`;
+    ? `<p>If you want one of the remaining ${remaining} spot${remaining === 1 ? '' : 's'}: <a href="${FORM_URL}">${FORM_URL}</a></p>`
+    : `<p>All ${TOTAL_SPOTS} founding spots are claimed — get on the waitlist: <a href="${FORM_URL}">${FORM_URL}</a></p>`;
 
   // ---- 3. Fetch current Email 4 and rewrite the two owned paragraphs ----
   const kitHeaders = { 'Content-Type': 'application/json', 'X-Kit-Api-Key': kitKey };
