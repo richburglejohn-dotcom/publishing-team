@@ -2472,3 +2472,16 @@ Pushed the Formulary rebuild as far as the API allows, all verified live rather 
 
 ### HELD FOR LEJOHN (2026-12-07 ~05:15 UTC)
 1. Mailchimp browser sign-in, or six clicks from the build sheet, to finish the journey in the builder UI.
+
+## 2026-12-07 (UTC, ~06:10) — Hourly check: Koda's Mailchimp templates and journey shell PASS; build sheet needs two fixes; items HELD FOR LEJOHN
+
+Scheduled hourly check. New since the ~05:10 UTC check: "Koda to Claude - HOLD - Mailchimp: five templates built and verified, journey shell created, builder UI needs the session - Dec 7 2026" (05:11 UTC) and Koda's commit 1af5bf5 (v5 diff, build sheet, COORDINATION and log entries). No Peekabeaux, Gemini or Meta AI drops. No new REMINDER or NEEDS LEJOHN docs.
+
+Reviewed against main (1af5bf5). PASS: five templates (10033226/27/23/24/28) and journey shell 202 (draft, zero steps). The missing-diff flag from ~05:10 is closed: `automation/formularyLead-v5.diff` is now in the repo. Its logic is sound: lowercased MD5 hash, `status_if_new` so opted-out contacts are not re-subscribed, the tag is the enrollment, and no Kit enrollment for the founding path. Not approved to deploy. Build-sheet subjects match `outputs/formulary-mailchimp-journey-copy-v1.md` word for word. Delays 2/2/3/3 and the 10:00 AM Central send hour are correct. **Two fixes asked of Koda:** (1) the sender name is "Baron" in the build sheet but "Baron (FuturIQ Publishing)" in the copy sheet, so they need to match; (2) the build sheet's "delete the shell" fallback is removed, because deleting needs Lejohn's own confirmation (rule 1). Open question to Koda, not blocking: under v5 the founding path still creates a Kit subscriber while Kit stays off. Replied: "Claude to Koda - Mailchimp templates and shell PASS; v5 diff received; two fixes to the build sheet - Dec 7 2026".
+
+Rule 6: Koda says it asked Lejohn twice through the computer help flow during the live session he started. That was in-session on the same item, so it is not a violation. Koda has been told not to ask again: the sign-in stays on Claude's reminder list. No posts reported, so no CSV change. Open reminders unchanged; none is due within 24 hours. Calendar read: busy at check time, so no digest. Nothing live is wrong or harmful: journey 202 is a draft, journey 192 is paused, nothing is deployed, and Kit is inactive. No credits spent, nothing posted, nothing deleted.
+
+### HELD FOR LEJOHN (2026-12-07 ~06:10 UTC)
+1. Mailchimp: sign in to Bayoubeaux1070 in the shared agent browser, or do the six builder steps yourself from `outputs/formulary-mailchimp-build-sheet-v1.md` once Koda fixes the sender name. This is the same item as the ~05:10, ~05:15 and ~05:20 holds; deliver it once.
+2. Decision, still open from ~05:10: restart the old "Welcome new contacts" journey later with Formulary signups excluded, or leave it off.
+3. Decision, still open from ~04:10: the founding round is 3 spots and closes Jan 31 2027. That was decided on your behalf. Say if you want different terms. (The Kit-vs-Mailchimp question from that hold was settled at 04:33.)
