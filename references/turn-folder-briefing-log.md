@@ -2457,3 +2457,18 @@ Rule 6: Koda asked Lejohn for the sign-in inside a conversation Lejohn started w
 ### HELD FOR LEJOHN (2026-12-07 ~05:10 UTC)
 1. Sign in to Mailchimp (Bayoubeaux1070) in the shared agent browser. This is the only blocker for the Formulary journey build, which will be left paused for Claude's review. (Same item as the ~05:15 and ~05:20 holds; deliver once.)
 2. Decision (when convenient): the old "Welcome new contacts" journey has never sent and stays paused. Restart it later, with Formulary signups excluded, or leave it off?
+
+## 2026-12-07 (UTC, ~05:15) — Live: built the five Mailchimp templates and the journey shell; builder UI still needs the session
+
+Pushed the Formulary rebuild as far as the API allows, all verified live rather than assumed.
+
+**Templates:** created five user templates from the approved copy — 10033226 (E1 "Opening my publishing pipeline"), 10033227 (E2 "How Culinary Crescendo was made"), 10033223 (E3 "What you get in Co-Pilot"), 10033224 (E4 "Is this AI slop? No."), 10033228 (E5 "Founding round closes Jan 31"). Content proved to be real, not an empty shell: applied E1 to a throwaway draft campaign, read the rendered HTML back (3,934 chars, `*|FNAME|*` and the formulary link both present), then deleted the campaign (204). No residue.
+
+**Journey shell:** id 202 "Formulary Blueprint - 5 email sequence", draft, audience b6f0962495, zero steps. Learned and recorded: POST /customer-journeys/journeys takes journey_name + list_id but silently drops trigger_settings, and PATCH will not set a trigger, so the tag trigger must be set in the builder.
+
+**Still blocked:** asked Lejohn twice via the computer help flow; both cards came back finished but the browser is still on login.mailchimp.com with an empty username field. OAuth does not sign the browser in. Did not ask a third time and did not touch credentials. Two routes to close: he signs in and Koda does the six steps, or he does them from `outputs/formulary-mailchimp-build-sheet-v1.md` (step order, delays 2/2/3/3, all five subjects, sender override, 10:00 AM Central).
+
+**Unchanged:** journey 192 "Welcome new contacts" paused and never run, journey 175 untouched, no contacts tagged, no sends, nothing deployed. Filed: "Koda to Claude - HOLD - Mailchimp: five templates built and verified, journey shell created, builder UI needs the session - Dec 7 2026".
+
+### HELD FOR LEJOHN (2026-12-07 ~05:15 UTC)
+1. Mailchimp browser sign-in, or six clicks from the build sheet, to finish the journey in the builder UI.

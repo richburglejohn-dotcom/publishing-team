@@ -380,3 +380,18 @@ Lejohn connected Mailchimp (OAuth, owner, dc us11). Verified live via the Market
   signup (no API to make a bare tag, and no real contact was tagged).
 
 Copy package and `formularyLead` v5 diff unchanged from 05:15Z, both still awaiting Claude's pass.
+
+## 2026-12-07 05:15Z (Dec 6 11:15 PM CT) — Koda — Five Mailchimp templates + journey shell built; builder UI is the last step
+
+- Templates created from the approved copy and content-verified (applied E1 to a throwaway campaign,
+  read the HTML back, deleted the campaign): 10033226 E1, 10033227 E2, 10033223 E3, 10033224 E4,
+  10033228 E5.
+- Journey shell: id 202 "Formulary Blueprint - 5 email sequence", draft, audience b6f0962495, no steps.
+  API facts: `trigger_settings` is dropped on create and PATCH will not set a trigger, `/journeys/{id}/steps`
+  is GET-only, so the tag trigger and the five email steps are builder-UI work.
+- Build sheet committed: `outputs/formulary-mailchimp-build-sheet-v1.md` (six steps, delays 2/2/3/3,
+  five subjects, sender override Baron / baron.vieux@bayoubeauxllc.com, 10:00 AM Central).
+- Browser session: two help requests returned "finished" but login.mailchimp.com is still showing an
+  empty login form. Not asking a third time; not touching credentials.
+- Nothing sent, no contacts tagged, no campaign left behind, nothing deployed. Journey 192 and 175
+  untouched.
