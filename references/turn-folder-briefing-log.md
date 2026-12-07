@@ -2564,3 +2564,13 @@ Scheduled hourly check. No Turn folder item modified since the ~12:10 UTC entry.
 ## 2026-12-07 (UTC, ~14:10) — Hourly check: nothing new from the agents; ~10:10 items still HELD FOR LEJOHN
 
 Scheduled hourly check. No Turn folder item modified since the ~13:10 UTC entry. No Peekabeaux, Koda, Gemini or Meta AI drops, no new commits on main, no REMINDER, NEEDS LEJOHN or post reports, so no agent reply and no CSV change. Open reminders unchanged; none is due within 24 hours. Inside the overnight window, so no digest. The ~10:10 UTC HELD FOR LEJOHN list stands unchanged and undelivered. Nothing live is wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+## 2026-12-07 (UTC, ~14:35) — Daily social-check Routine (Base44 edition): nothing new to file, surfaced the standing Formulary/Mailchimp-key blocker directly to Lejohn
+
+Base44/Meta AI scan: searched Drive for 'base44' and reviewed the ~30 most recently modified files (all from the last 24h) — no new Base44 app content or Meta AI generations, nothing repo-worthy. The overnight/morning activity (confirmed against the hourly entries above, ~04:10 through ~14:10 UTC) is Koda's already-approved Formulary-to-Mailchimp rebuild — not social content, so nothing filed here from it.
+
+CSV check: no row dated 2026-12-07 — nothing due to post today.
+
+**Surfaced to Lejohn directly in chat** (not a new finding — this is the same item the ~10:10 through ~14:10 UTC hourly checks have been holding, still undelivered): formularyLead v6 is deployed and journey 202 works, but the real signup-form path is blocked on two Mailchimp secrets only he can add — MAILCHIMP_API_KEY and MAILCHIMP_LIST_ID (b6f0962495) — in the Base44 agent's secrets form. Checked his calendar: free now until a 17:00 CT kitchen shift, so delivered now rather than in the next digest.
+
+No posts made, nothing filed, nothing deleted.
