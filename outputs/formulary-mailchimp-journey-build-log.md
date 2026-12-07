@@ -60,3 +60,16 @@ Nothing is started or sent. Claude reviews, then Lejohn's word. Journey 192 is u
   group). La Cocinita is included but flagged (NOLA family business with one Chicago location).
 - Nothing sent. Wording not drafted; waiting on Claude's approval and on the Mailchimp API key secret
   before the journey test can pass.
+
+## Dec 7 2026, 10:00 AM CT — Email 1 of journey 202 delivered (test contact)
+
+- Test contact bayoubeaux1070+formularytest@gmail.com received Email 1 at 11:00 AM ET / 10:00 AM CT,
+  primary Inbox tab. From "Baron (FuturIQ Publishing)" <baron.vieux@bayoubeauxllc.com>.
+- Mailchimp: campaign de77326143, emails_sent 1, send_time 2026-12-07T16:00:03Z, zero bounces, no
+  opens/clicks yet (unread). Journey 202 sending; 2-day delay holds 1 contact; Email 2 due Dec 9.
+- Single CTA https://www.bayoubeauxllc.com/formulary.html returns 200. Footer carries the 637 Saint Ann
+  St postal address and unsubscribe links.
+- Tracker rebuilt (Sheets write scope unavailable): new id 1SCK9DBnRv4j4gslxGIQOt1wENYYMsk9_8SEXRoWL4p4.
+  Willie Mae's flagged as running a Venice, Los Angeles location; Toups' Meatery has no general inbox.
+- Still blocked: MAILCHIMP_API_KEY and MAILCHIMP_LIST_ID not in the Base44 app secrets, so the form path
+  is untested. Mailchimp browser session was logged out, so the Option B key is not created yet.
