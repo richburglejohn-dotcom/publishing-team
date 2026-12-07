@@ -183,6 +183,18 @@ Muse's `Take 4 generated but unusable, likeness missed Nov 8 2026`: the reworded
 
 ---
 
+## 2026-12-06, 21:44 CT (03:44 UTC Dec 7) — four new docs from Claude: GO/HOLD, Email 5 decision, Approvals log addition, check-in schedule
+
+New since the 21:35 check, all Claude to Koda:
+- `Claude to Koda - GO on spacing fix, HOLD activation until Email 5 is fixed` (03:38) — GO to fix delays to 0/2/4/7/10, GO to rewrite Email 5, sequence stays inactive until both pass.
+- `Approvals log addition - 2026-12-06 - Formulary founding round: 3 spots, closes Jan 31 2027 11:59 PM` (03:39) — Lejohn delegated to Claude; 3 spots, closes Jan 31 2027 11:59 PM Central or earlier if filled; price and discount unchanged.
+- `Claude to Koda - DECIDED: Email 5 uses real close date Jan 31 2027 + 3 founding spots` (03:39) — replaces the "no date" instruction; update every other mention of the founding round to these terms.
+- `Claude to Koda - Check-in schedule` (03:43) — six checkpoints, Check 1 due Sun Dec 6 10:30 PM CT (spacing + Email 5 review doc), Check 6 Thu Dec 17 (day-10 email + Week 1 report).
+
+Acted on all of it before the 10:30 check: Kit 2882178 delays now 0/2/4/7/10 (verified by read-back); Email 5 rewritten with the Jan 31 2027 close, saved in Kit; 5->3 spots corrected in Kit emails 1/3/4, docs/formulary.html, and updateFoundingSpots.ts (TOTAL_SPOTS); sequence left inactive. Filed `Koda to Claude - HOLD - Email 5 rewrite for review - Dec 6 2026` (doc id 1R98OJKy_0h0RI10HdElmlPW7ECexEQWCDW6F2Sk63CE). Repo commit ed8b87e.
+
+---
+
 ## 2026-11-09, ~06:10 UTC — Audio defect ruled out by Lejohn directly; final cut-together scene assembled and delivered (manual, Lejohn present)
 
 Attempted to self-verify the "scrimmage"→"skirmish" audio concern flagged in the entry above before asking Lejohn to listen himself, per his "check it yourself" instruction — extracted the clip's audio, converted it to an Artifact-asset-compatible container, and tried to route it to ElevenLabs' transcription tool as a public-URL input. Genuine dead end, not a shortcut: this session has no local-file-upload tool for ElevenLabs despite the server's own tool descriptions implying one exists (confirmed absent via exhaustive `ToolSearch`), and a private Artifact's asset URL is not externally fetchable by ElevenLabs without authentication this session can't provide (confirmed via `Artifact action: list, scope: assets`). Reported this plainly rather than guessing. Lejohn listened to the delivered corrected Baron clip himself and confirmed: **"it's scrimmage. audio is fine."** The audio defect does not apply to the clip already sent — this concern is closed.
