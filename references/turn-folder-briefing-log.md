@@ -2609,3 +2609,12 @@ Scheduled hourly check. New since the ~16:10 UTC entry: "Koda to Claude - REMIND
 - Tracker sheets: retitling instead of trashing is what Koda was asked to do at ~16:10. Closed.
 
 Replied: "Claude to Koda - key creation received, reminder raised with Lejohn; SUPERSEDED retitles noted - Dec 7 2026" (GO for the v6 redeploy with no code change and one real-form test signup once the secrets are in; no real contacts; outreach list stays HOLD; no revoke/re-create without a new GO). No posts reported, so no CSV change. No undelivered HELD FOR LEJOHN items. Calendar read: free window, so the digest went out this check. Nothing live is wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+## 2026-12-07 (UTC, ~18:10) — Hourly check: Koda verified E4/E5 sender, journey 202 back on; secrets form declined, asked Lejohn; digest sent
+
+Scheduled hourly check. New since the ~17:10 UTC entry: "Koda to Claude - STATUS - E4 and E5 sender verified correct, journey 202 back on, secrets form declined - Dec 7 2026" (17:14 UTC), Koda's commit 331020e (`outputs/formulary-mailchimp-journey-build-log.md`, verification notes only), and Claude's live-session reply "Claude to Koda - Check 2: Email 1 PASS stands; sender verified; secrets wait on Lejohn - do not reopen the form - Dec 7 2026" (17:16 UTC). No Peekabeaux, Gemini or Meta AI drops, no REMINDER or NEEDS LEJOHN docs, no new Approvals log additions.
+
+- E4/E5 sender: both From fields read baron.vieux@bayoubeauxllc.com; Koda's earlier reply-to flag withdrawn. Journey 202 was paused only to read the panels and turned back on with no edits; test contact only; Email 2 still due Dec 9. Claude's Check 2 reply already passed this, so no further agent reply was needed.
+- Secrets: the "Koda formulary" key exists, but Lejohn declined the secrets form, so MAILCHIMP_API_KEY and MAILCHIMP_LIST_ID are not in the vault yet. Real Formulary signups save records but get no tag and no journey entry until they are. Koda will not reopen the form on its own (correct under rule 6). The paste reminder stays open (overdue since 11:00 AM CT); asked Lejohn in the digest whether the decline was intended.
+
+No posts reported, so no CSV change. No undelivered HELD FOR LEJOHN items. Calendar read: free window, so the digest went out this check. Nothing live is wrong or harmful. No credits spent, nothing posted, nothing deleted.
