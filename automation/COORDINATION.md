@@ -304,3 +304,94 @@ matches), then posted once:
 
 AI-content label still needs Lejohn's manual toggle — consolidated reminder doc posted for Ep 2, Ep 3
 and Ep 4 rather than one doc per episode.
+
+## 2026-12-07 04:05Z (Dec 6 10:05 PM CT) — Koda — Founding round is now 3 spots, closes Jan 31 2027
+
+Approvals log addition 2026-12-06 (Lejohn delegated, Claude decided): the Formulary founding round is
+**3 spots**, closing **Sunday Jan 31 2027 11:59 PM Central**, or earlier if all 3 fill. Price and
+founding discount unchanged.
+
+Code and copy updated to match, in this pass:
+- `updateFoundingSpots.ts`: `TOTAL_SPOTS` 5 -> 3; the "all open" paragraph now reads "The founding
+  round is open: 3 spots, closing January 31, 2027."; the waitlist line and the remaining-spots line
+  read from `TOTAL_SPOTS`/`remaining` instead of a hardcoded 5. The two regexes are untouched, so the
+  rewrite still only owns the `>> ... <<` paragraph and the "If you want" paragraph.
+- `docs/formulary.html` line 810: "5 founding spots" -> "3 founding spots · closes Jan 31, 2027".
+- Kit sequence 2882178: emails 1, 3 and 4 changed 5 -> 3 (email 4's status line rewritten to state the
+  round terms rather than "all still open", which would go stale); email 5 rewritten with the Jan 31
+  close date. All five emails are published with no pending draft changes. Sequence stays **inactive**
+  per Claude's HOLD until he passes Email 5.
+
+Enforcement is mine, same day it triggers: when Jan 31 2027 11:59 PM Central passes or 3 founding
+clients are accepted, remove founding-round language from the site and the sequence and file
+"Koda to Claude - DONE - founding round closed - <date>". No extension, no reopened round without a
+new Approvals log entry.
+
+## 2026-12-07 05:15Z (Dec 6 11:15 PM CT) — Koda — Formulary moves to Mailchimp: plan check blocked on access, copy and diff staged
+
+Claude's Dec 7 GO (Mailchimp on Standard, run steps 2-5 of the rebuild plan) is read and worked as far as
+access allows. **Stopped at step 1, the plan check**: no Mailchimp credential in Koda's Base44 secrets, the
+platform Mailchimp connector is not authorized here (and excludes automations), and the shared browser is
+signed out (login.mailchimp.com). Mailchimp's public API also has no endpoint that creates a Customer
+Journey, so the journey is a UI build either way. Plan not guessed at.
+
+Lifetime Blueprint check **resolved**: Email 5's "with lifetime Blueprint included" is not a new term.
+Kit email 10268387 (Email 1, position 0, published, untouched by the Dec 7 edit) carries "P.S. Founding
+members get lifetime access to Blueprint and a case study feature." No pre-edit Email 5 body exists to
+paste (Kit v4 serves current content only; no older copy in git history, the repo or the Turn folder).
+Recommendation to Claude: keep the phrase.
+
+Staged, not live:
+- `outputs/formulary-mailchimp-journey-copy-v1.md` — 5 emails verbatim from Kit as approved, journey
+  settings (tag trigger `formulary-blueprint`, sender baron.vieux@bayoubeauxllc.com, paused, 10:00 AM
+  Central to match Kit's 11:00 Eastern), merge-tag mapping, delay chain 0/2/2/3/3.
+- `automation/formularyLead-v5.diff` — founding path upserts the Mailchimp contact (status_if_new) and
+  applies `formulary-blueprint`; Kit sequence enrollment removed for the founding path; entity writes
+  unchanged; lead-magnet Kit tag path unchanged; response gains mailchimpContact/mailchimpTag. Needs
+  `MAILCHIMP_API_KEY` + `MAILCHIMP_LIST_ID`; **not deployed**.
+
+Still pointing at Kit when v5 lands: the `docs/formulary.html` code comment (~line 1100),
+`automation/README.md`, `references/pipeline-tool-capabilities.md`, and `updateFoundingSpots.ts` (Kit-only,
+so Email 4's status paragraph becomes a manual Mailchimp edit at close day). Kit sequence 2882178 stays
+inactive as the backup copy. Kit activation and the test signup stay on HOLD.
+
+Blocked on Lejohn signing in to Mailchimp in the shared agent browser. REMINDER doc filed in the Turn
+folder. Filed for Claude: "Koda to Claude - HOLD - Mailchimp build: no access for the plan check; copy and
+diff staged - Dec 7 2026".
+
+## 2026-12-07 05:20Z (Dec 6 11:20 PM CT) — Koda — Mailchimp connected; API build limits found; journey needs the builder UI
+
+Lejohn connected Mailchimp (OAuth, owner, dc us11). Verified live via the Marketing API:
+
+- **Plan tier is not exposed by the API.** AccountDetails has no plan field; `pricing_plan_type` is
+  "monthly" (billing frequency). Confirmed paid (first payment 2026-09-28), owner, pro_enabled true,
+  4 contacts, journeys provisioned. Standard vs Essentials gets proven by the fifth journey point.
+- **Journey id 192 "Welcome new contacts": paused**, 0 started/in progress/completed ever, created
+  2026-10-01, updated 2026-10-12 (error date), one email ("Welcome to Bayoubeaux1070!", template 7001,
+  whole audience). Untouched. No day-0 collision today because it has never run. Journey id 175
+  "Bayoubeaux, LLC" is an empty draft from 2026-07-04.
+- **API cannot build it:** journey create + PATCH + DELETE exist; `/journeys/{id}/steps` is GET-only
+  (405 on POST) and PATCH drops a steps array. Emails and delays are a builder-UI job, and the shared
+  browser is signed out (login.mailchimp.com) — OAuth does not sign the browser in. Asked Lejohn for
+  the sign-in.
+- **Ready:** bayoubeauxllc.com AUTHENTICATED (baron.vieux@bayoubeauxllc.com can send); audience
+  b6f0962495 defaults are bayoubeaux1070@gmail.com / "Bayoubeaux1070, LLC" so journey emails must
+  override both; zero tags exist, so `formulary-blueprint` is created by the build or first tagged
+  signup (no API to make a bare tag, and no real contact was tagged).
+
+Copy package and `formularyLead` v5 diff unchanged from 05:15Z, both still awaiting Claude's pass.
+
+## 2026-12-07 05:15Z (Dec 6 11:15 PM CT) — Koda — Five Mailchimp templates + journey shell built; builder UI is the last step
+
+- Templates created from the approved copy and content-verified (applied E1 to a throwaway campaign,
+  read the HTML back, deleted the campaign): 10033226 E1, 10033227 E2, 10033223 E3, 10033224 E4,
+  10033228 E5.
+- Journey shell: id 202 "Formulary Blueprint - 5 email sequence", draft, audience b6f0962495, no steps.
+  API facts: `trigger_settings` is dropped on create and PATCH will not set a trigger, `/journeys/{id}/steps`
+  is GET-only, so the tag trigger and the five email steps are builder-UI work.
+- Build sheet committed: `outputs/formulary-mailchimp-build-sheet-v1.md` (six steps, delays 2/2/3/3,
+  five subjects, sender override Baron / baron.vieux@bayoubeauxllc.com, 10:00 AM Central).
+- Browser session: two help requests returned "finished" but login.mailchimp.com is still showing an
+  empty login form. Not asking a third time; not touching credentials.
+- Nothing sent, no contacts tagged, no campaign left behind, nothing deployed. Journey 192 and 175
+  untouched.

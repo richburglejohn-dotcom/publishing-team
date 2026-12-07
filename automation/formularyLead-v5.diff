@@ -1,0 +1,128 @@
+--- v5_base.ts	2026-12-07 05:03:44.446831279 +0000
++++ v5_new.ts	2026-12-07 05:03:50.011562991 +0000
+@@ -1,6 +1,8 @@
+-// v4 — Lead Magnet support: applies the Kit tag from lead_tag, and routes
+-// lead-magnet signups to the checklist sequence instead of the founding-application
+-// launch sequence. Founding paths keep the original Blueprint behavior.
++// v5 — Formulary funnel moves from Kit to Mailchimp (Lejohn, 2026-12-07: "Move to MailChimp").
++// A Formulary signup now upserts the contact in the Bayoubeaux1070 Mailchimp audience and applies
++// the tag "formulary-blueprint", which is the starting point of the Mailchimp Customer Journey.
++// Kit sequence 2882178 enrollment is removed for the founding path; the lead-magnet path keeps its
++// Kit tag behavior (tag-only, no sequence). Entity writes are unchanged.
+ // NOTE: env is baked at deploy time — redeploy after any secret change.
+ import { createClientFromRequest } from 'npm:@base44/sdk@0.8.31';
+ 
+@@ -17,8 +19,14 @@
+   });
+ }
+ 
+-const BLUEPRINT_SEQUENCE_ID = '2882178'; // FuturIQ Blueprint Launch (founding applications)
+ const LEAD_MAGNET_SEQUENCE_ID = ''; // <-- set to the Kit sequence id after creating it; blank = enroll by tag only
++const FORMULARY_MAILCHIMP_TAG = 'formulary-blueprint'; // Customer Journey starting point
++
++// Mailchimp member id = MD5 hex of the lowercased email address.
++async function md5Hex(input: string): Promise<string> {
++  const { createHash } = await import('node:crypto');
++  return createHash('md5').update(input.trim().toLowerCase()).digest('hex');
++}
+ 
+ Deno.serve(async (req) => {
+   if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS_HEADERS });
+@@ -62,11 +70,13 @@
+   const results = {
+     savedRecord: false,
+     subscriberRecord: false,
++    mailchimpContact: false,
++    mailchimpTag: false,
+     kitSubscriber: false,
+     kitTag: false,
+     kitSequence: false,
+-    tag: leadTag || null,
+-    sequenceId: isLeadMagnet ? (LEAD_MAGNET_SEQUENCE_ID || null) : BLUEPRINT_SEQUENCE_ID,
++    tag: leadTag || FORMULARY_MAILCHIMP_TAG,
++    sequenceId: isLeadMagnet ? (LEAD_MAGNET_SEQUENCE_ID || null) : null,
+   };
+ 
+   // ---- 1. Save the lead as an entity record (service role — anonymous form submitter) ----
+@@ -112,7 +122,50 @@
+     console.log('Entity write failed:', JSON.stringify(e));
+   }
+ 
+-  // ---- 2. Kit: subscriber, tag, then the right sequence ----
++  // ---- 2. Mailchimp (founding path): upsert the contact, then apply the journey tag ----
++  // The Mailchimp Customer Journey starts on "tag added: formulary-blueprint", so the tag call is
++  // the enrollment. No sequence id is stored here; the journey lives in Mailchimp.
++  const MC_KEY = (Deno.env.get('MAILCHIMP_API_KEY') || '').trim();
++  const MC_LIST = (Deno.env.get('MAILCHIMP_LIST_ID') || '').trim();
++  if (!isLeadMagnet && MC_KEY && MC_LIST) {
++    const dc = MC_KEY.split('-').pop(); // key format: <hex>-<dc>
++    const mcBase = `https://${dc}.api.mailchimp.com/3.0/lists/${MC_LIST}`;
++    const mcHeaders = {
++      'Content-Type': 'application/json',
++      Authorization: `Basic ${btoa(`koda:${MC_KEY}`)}`,
++    };
++    // Mailchimp addresses members by the MD5 of the lowercased email.
++    const memberHash = await md5Hex(email);
++    try {
++      const upsert = await fetch(`${mcBase}/members/${memberHash}`, {
++        method: 'PUT',
++        headers: mcHeaders,
++        // status_if_new leaves an existing member's status alone (no re-subscribe of an opt-out).
++        body: JSON.stringify({
++          email_address: email,
++          status_if_new: 'subscribed',
++          merge_fields: { FNAME: firstName },
++        }),
++      });
++      results.mailchimpContact = upsert.ok;
++      if (!upsert.ok) console.log('Mailchimp upsert failed:', upsert.status, await upsert.text());
++    } catch (e) {
++      console.log('Mailchimp upsert failed:', String(e));
++    }
++    try {
++      const tagRes = await fetch(`${mcBase}/members/${memberHash}/tags`, {
++        method: 'POST',
++        headers: mcHeaders,
++        body: JSON.stringify({ tags: [{ name: FORMULARY_MAILCHIMP_TAG, status: 'active' }] }),
++      });
++      results.mailchimpTag = tagRes.ok;
++      if (!tagRes.ok) console.log('Mailchimp tag failed:', tagRes.status, await tagRes.text());
++    } catch (e) {
++      console.log('Mailchimp tag failed:', String(e));
++    }
++  }
++
++  // ---- 3. Kit: subscriber, tag, then the lead-magnet sequence (founding path no longer enrolls) ----
+   // Trim: a trailing space in the stored secret breaks the X-Kit-Api-Key header (401).
+   const KIT_KEY = (Deno.env.get('KIT_V4_API_KEY') || '').trim();
+   if (KIT_KEY) {
+@@ -174,7 +227,8 @@
+     // Lead-magnet sequences are plan-gated in Kit (a second sequence needs a paid plan),
+     // so until LEAD_MAGNET_SEQUENCE_ID is set this runs in tag-only mode: the lead is
+     // tagged and stored, and no enrollment failure is reported.
+-    const sequenceId = isLeadMagnet ? LEAD_MAGNET_SEQUENCE_ID : BLUEPRINT_SEQUENCE_ID;
++    // v5: the founding path no longer enrolls in Kit; Mailchimp's tag trigger owns it.
++    const sequenceId = isLeadMagnet ? LEAD_MAGNET_SEQUENCE_ID : '';
+     if (sequenceId) {
+       try {
+         const seqRes = await fetch(`https://api.kit.com/v4/sequences/${sequenceId}/subscribers`, {
+@@ -189,14 +243,17 @@
+     }
+   }
+ 
+-  if (!results.savedRecord && !results.kitSubscriber) {
++  if (!results.savedRecord && !results.mailchimpContact && !results.kitSubscriber) {
+     return json({ success: false, error: 'Lead could not be stored — please email bayoubeaux1070@gmail.com directly.' }, 500);
+   }
+ 
+-  const sequenceExpected = isLeadMagnet ? Boolean(LEAD_MAGNET_SEQUENCE_ID) : Boolean(BLUEPRINT_SEQUENCE_ID);
++  const sequenceExpected = isLeadMagnet ? Boolean(LEAD_MAGNET_SEQUENCE_ID) : false;
+   if ((sequenceExpected && !results.kitSequence) || (leadTag && !results.kitTag)) {
+     console.log('Kit steps incomplete:', JSON.stringify(results));
+   }
++  if (!isLeadMagnet && (!results.mailchimpContact || !results.mailchimpTag)) {
++    console.log('Mailchimp steps incomplete:', JSON.stringify(results));
++  }
+ 
+   return json({ success: true, ...results });
+ });
