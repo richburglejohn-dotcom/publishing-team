@@ -46,3 +46,17 @@ Nothing is started or sent. Claude reviews, then Lejohn's word. Journey 192 is u
   API. Journey shows started 1, in progress 1. Email 1 expected 10:00-10:15 AM Central.
 - Blocker: the Base44 function needs MAILCHIMP_API_KEY and MAILCHIMP_LIST_ID in the app secrets before
   a real form signup can tag and enroll. Until then the form saves records but never reaches Mailchimp.
+
+## Dec 7 2026 — Formulary Touch Tracker + first 25 outreach targets
+
+- Tracker: "Formulary Touch Tracker" Google Sheet (id 1ucbfOvPy5zda1V_aa95zQDDSkkQ5RrK2uOJBuCYU2Z4),
+  columns as Claude specified. 25 rows loaded, no touches yet.
+- List: 15 independent restaurants + 10 food trucks across Bywater/Marigny, CBD/Warehouse, Treme,
+  Mid-City, Lower Garden District, Garden District/Uptown, Carrollton, plus two metro trucks.
+  Copy of the data: outputs/formulary-outreach-first25.csv
+- Every contact point is one the business publishes itself (own contact page, own form, or own public
+  Facebook page); Source URL column holds the exact page.
+- Excluded: Marjie's Grill and Coquette (both closed), Tacos del Cartel (four-location hospitality
+  group). La Cocinita is included but flagged (NOLA family business with one Chicago location).
+- Nothing sent. Wording not drafted; waiting on Claude's approval and on the Mailchimp API key secret
+  before the journey test can pass.
