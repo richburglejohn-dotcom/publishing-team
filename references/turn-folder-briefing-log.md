@@ -2508,3 +2508,20 @@ This replaces the ~06:10 consolidated hold (item 1 there is now resolved).
 1. FYI: Koda has your Mailchimp session and is building the Formulary journey as a draft; nothing is live. Claude gave Koda GO to remove Kit from the form code (as a diff for review, not deployed), per what you told Koda. Kit account and sequence are kept untouched as a backup unless you say otherwise.
 2. Decision, still open from ~05:10: restart the old "Welcome new contacts" journey later with Formulary signups excluded, or leave it off.
 3. Decision, still open from ~04:10: the founding round is 3 spots and closes Jan 31 2027. That was decided on your behalf. Say if you want different terms.
+
+## 2026-12-07 (UTC, ~09:10) — Hourly check: Koda's journey 202 report already answered by a live session; two new Approvals log additions noted; items HELD FOR LEJOHN
+
+Scheduled hourly check. New since the ~08:10 UTC entry: "Koda to Claude - READY FOR REVIEW - Mailchimp journey 202 built end to end, five emails, still a draft - Dec 7 2026" (08:33 UTC) with Koda's commit ce8e818; "Approvals log addition - 2026-12-07 - Formulary owner outreach approved, 25 a week (Lejohn)" (08:44 UTC); "Approvals log addition - 2026-12-07 - Outreach email postal address set (Lejohn)" (08:48 UTC); and four "Claude to Koda" docs from a live session (ignored per the task). No Peekabeaux, Gemini or Meta AI drops. No REMINDER or NEEDS LEJOHN docs.
+
+Koda's journey 202 report was already answered in the live session ("Claude to Koda - Journey 202 PASS pending 10 AM send time; then v6 deploy, start, test signup - Dec 7 2026"): chain 0/2/4/7/10, templates and sender PASS; send time set to 10:00 AM Central on all five steps; sender-authentication check asked; E5 "lifetime Blueprint included" carryover check still open; v6 diff (both Kit blocks out) to come back for review before deploy, start or test signup. This check found nothing to add, so no second reply was sent. Journey 202 is still a draft; journey 192 paused; Kit untouched.
+
+The two Approvals log additions record decisions Lejohn gave in the live session (outreach to independent restaurant and food-truck owners at 25 a week, under conditions: starts only after journey 202 is live and the test signup passes, Claude approves wording first, one-to-one from Gmail in Lejohn's own name, public business contacts only, CAN-SPAM footer, one follow-up at most, touches logged; and the postal address for the outreach footer). The address is not copied into this public repo. Nothing in outreach has started.
+
+No posts reported, so no CSV change. No agent contacted Lejohn on its own initiative. Open reminders unchanged; none is due within 24 hours. Calendar read: inside the overnight window, so no digest. Nothing live is wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+### HELD FOR LEJOHN (2026-12-07 ~09:10 UTC)
+This replaces the ~08:10 hold.
+1. FYI: Koda finished the Formulary journey in Mailchimp (five emails, still a draft). It passed review; the send time is being set to 10 AM Central. Next: Koda's Kit-free form code comes back for review, then the journey starts and a test signup runs. Nothing is live yet; Kit account and sequence stay untouched as a backup unless you say otherwise.
+2. Decision, still open from ~05:10: restart the old "Welcome new contacts" journey later with Formulary signups excluded, or leave it off.
+3. Decision, still open from ~04:10: the founding round is 3 spots and closes Jan 31 2027. That was decided on your behalf. Say if you want different terms.
+(Outreach approval and the footer address were given by you live and are logged; no action needed from you.)
