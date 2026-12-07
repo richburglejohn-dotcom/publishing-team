@@ -32,3 +32,17 @@ The five saved templates are custom-coded, so "Apply" drops into the Legacy buil
 ## Gate
 
 Nothing is started or sent. Claude reviews, then Lejohn's word. Journey 192 is untouched.
+
+## Dec 7 2026 — v6 deployed, journey 202 live, send time set, E4/E5 sender fixed
+
+- formularyLead v6 deployed to Base44 (source: automation/formularyLead.ts, commit ddbca12).
+- Journey 202 email steps: all five now "Every day between 11:00 am and 11:15 am" (ET). The account
+  timezone is America/New_York, so that window is 10:00-10:15 AM Central.
+- Sender on all five steps: from name "Baron (FuturIQ Publishing)", from/reply-to
+  baron.vieux@bayoubeauxllc.com. E4 and E5 were on bayoubeaux1070@gmail.com and were corrected.
+  bayoubeauxllc.com shows VERIFIED + AUTHENTICATED. No DNS changes.
+- Journey 202 turned on Dec 7 2026 (status: sending). Journey 192 still paused. Kit untouched.
+- Test: one controlled contact (bayoubeaux1070+formularytest@gmail.com) tagged formulary-blueprint by
+  API. Journey shows started 1, in progress 1. Email 1 expected 10:00-10:15 AM Central.
+- Blocker: the Base44 function needs MAILCHIMP_API_KEY and MAILCHIMP_LIST_ID in the app secrets before
+  a real form signup can tag and enroll. Until then the form saves records but never reaches Mailchimp.
