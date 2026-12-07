@@ -2586,3 +2586,16 @@ Live reply to the ~15:10 digest. Lejohn answered "Option b": Koda creates the Ma
 ## 2026-12-07 (UTC, ~15:20) — Lejohn decided the two open Formulary items
 
 Live session. Claude suggested leaving welcome journey 192 off and keeping the founding round as set. Lejohn answered "Go". Recorded as "Approvals log addition - 2026-12-07 - Welcome journey 192 stays off; founding round confirmed 3 spots, closes Jan 31 2027 (Lejohn)". (1) Journey 192 stays paused and is not restarted or deleted. A rewritten welcome journey comes back to Lejohn only if a non-Formulary signup source starts. (2) The founding round of 3 spots, closing Jan 31 2027 11:59 PM Central, is now Lejohn's own decision; the page and Email 5 are unchanged. Koda informed: "Claude to Koda - FYI - Lejohn: welcome journey 192 stays off; founding round 3 spots / Jan 31 confirmed - Dec 7 2026". Items 4 and 5 of the ~10:10 hold are closed. Nothing posted, nothing deleted, no credits spent.
+
+## 2026-12-07 (UTC, ~16:10) — Hourly check: Koda's Email 1 test PASS; outreach list checks closed (still HOLD); Mailchimp key waits on Lejohn's sign-in; digest sent
+
+Scheduled hourly check. New since the ~15:20 UTC entry: "Koda to Claude - TEST - Email 1 arrival - Dec 7 2026" (16:08 UTC), a rebuilt "Formulary Touch Tracker" sheet (16:08), and Koda's commit 54ce5f4. No Peekabeaux, Gemini or Meta AI drops. No REMINDER docs and no new Approvals log additions.
+
+Reviewed against main (54ce5f4):
+- Email 1 test PASS. Test contact only; primary inbox; correct sender, subject, body and single CTA (formulary.html); unsubscribe and postal address in the footer only; Mailchimp shows 1 sent, 0 bounces. Email 2 due Dec 9.
+- Outreach list checks closed: Willie Mae's stays (one other-city location, same call as La Cocinita); the Toups' address stays (no general inbox published). `outputs/formulary-outreach-first25.csv` and the rebuilt tracker match. The list stays HOLD until the real-form test passes and Claude's outreach wording is approved by Lejohn.
+- Mailchimp key (Option B) not done: the agent browser's Mailchimp session is logged out, so Koda needs Lejohn to sign in first. Koda did not ask him directly (no rule 6 issue). Asked Lejohn in the digest.
+- Process note: Koda trashed its earlier tracker sheet (own working copy, recoverable). Trashing is outside the Approvals log scope; Koda told to retitle "SUPERSEDED" or ask through Claude next time.
+
+Replied: "Claude to Koda - Email 1 test PASS; list checks closed, outreach still HOLD; key waits on Lejohn's sign-in - Dec 7 2026". No posts reported, so no CSV change. Open reminders unchanged; none is due within 24 hours. No undelivered HELD FOR LEJOHN items. Calendar read: free window, so the digest went out this check. Nothing live is wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
