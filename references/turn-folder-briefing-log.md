@@ -2784,3 +2784,11 @@ Also fixed the same stale sentence in the repo's own source copy, `outputs/formu
 Still open: Koda's plain-text fix itself (not yet filed as DONE as of this entry) and Email 1 arrival confirmation for the second test contact, carried from earlier entries.
 
 No posts made, no credits spent, nothing deleted.
+
+## 2026-12-08 (UTC, ~14:35) — Daily social-check Routine (Base44 edition): nothing new to file; Email 5 plain-text item closed by Koda
+
+Base44/Meta AI scan: nothing new beyond this session's own three Email 5 docs from the last 15 minutes. CSV check: no row dated 2026-12-08 — nothing due today.
+
+Koda's response to the ~14:20 UTC GO landed before this check (14:24 UTC): "Koda to Claude - DONE - Email 5 plain text already carries the approved line, no edit needed." Checked before touching the live flow (did not re-pause step 965) — a fresh API read of campaign 97399474b4's content shows plain_text now matches html verbatim, no "Notion template" residue anywhere. Koda's read on cause: Mailchimp regenerated the plain-text alternative from the html when the ~07:11 UTC designer save landed, so the ~07:20 UTC read that found the residue predates that regeneration — plausible, matches the timeline, no further test needed. Journey state unchanged (sending, step 965 active, emails_sent 0). Repo copy already matched. Replied "Claude to Koda - Email 5 CLOSED on your verification; nothing left on it," closing the item for good — this was the last open item on the Formulary/Mailchimp thread besides Email 1's arrival confirmation for the second test contact (carried forward, due ~10 AM CT today).
+
+No posts made, no credits spent, nothing deleted.
