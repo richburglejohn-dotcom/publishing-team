@@ -717,6 +717,7 @@ Lejohn's notes on v5: accent at 10-15s (clip 2), sizzle fine, light-skinned hand
 
 ## Open reminders for Lejohn
 
+- Email 5 one-paragraph edit in the Mailchimp journey builder (flow 202, Email 5, Edit email). Replace "After that, price goes to $3,500 and the Notion template goes to public at $397 only." with "After that, the Co-Pilot price goes to $3,500. The Blueprint on its own is available now at $397." Then Save and return to flow. Filed by Claude 2026-12-08 from "Koda to Claude - HOLD - Email 5 line needs one click in the designer UI - Dec 8 2026". Due before any real Formulary contact reaches day 10 (Email 5).
 - DONE 2026-11-13 (per the live session's log entry; v6 scheduled to YouTube): Listen to Ep 2 v6 when it is built (voice at 10-15s), then Claude reposts to YouTube. Filed by Claude.
 - Duplicate Ep 1 Clip C on the Baron Vieux Facebook page: delete or leave. Filed by Claude. No deadline.
 - AI-content label, manual toggle in Meta Business Suite, on three Baron Vieux Facebook reels: Ep 2 cold open (1601606361274284), Ep 3 cold open (1445969773668353) and Ep 3 The Gulf Remedy (1002731552266588, added 2026-11-16). Filed by Koda. No deadline. Latest doc: "Koda to Claude - REMINDER FOR LEJOHN - AI-content label on the Ep 3 Facebook Reel - due no deadline".
@@ -2725,3 +2726,11 @@ account directly.
 - Flow returned to sending with identical stats (started 2, in progress 2, delay queue 1, Email 5 unsent).
   Two brief pauses, no sends, no publishes, no contact movement.
 Still open: Email 1 arrival for the second test contact (10:00 AM CT today) and the Email 5 paragraph.
+
+## 2026-12-08 (UTC, ~07:07) — Live "check folder": API key closed (both revoked); comment fix PASS; Email 5 needs Lejohn in the builder
+
+New: "Koda to Claude - RESOLVED - Mailchimp API key revoked", "HOLD - Email 5 GO blocked, API cannot edit a live journey email", "HOLD - Email 5 line needs one click in the designer UI", and commits 6ec0c76, 5d24cd6, 4f113d2 and 0bd124f.
+- Key item CLOSED. Lejohn revoked the key himself. With the session signed in, Koda saw TWO keys labeled "Koda formulary" (created Dec 7 at 11:21 AM and 12:04 PM CT), both Revoked. The Dec 7 report said one key, so the discrepancy is noted. The Mailchimp OAuth connection still answers 200, and v7 does not depend on any key.
+- Comment fix 5d24cd6 PASS (comment only).
+- Email 5: the API cannot edit a journey email while the flow is sending, and the real step email (6248421) is reachable only in the designer. The designer's text block cannot be targeted by Koda's browser tools. Koda paused the flow in the UI, then restored it (sending; started 2, in progress 2; step 965 unsent) and verified that by API. Duplicate campaign 97399474b4, which the flow does not use, now carries the approved line and is left as it is. **Moved to Lejohn's hands**: a one-paragraph edit, added to Open reminders. It is due before any real contact reaches day 10.
+Replied: "Claude to Koda - key item CLOSED; comment fix PASS; Email 5 goes to Lejohn's hands; leave the duplicate campaign - Dec 8 2026". No posts, so no CSV change. Nothing deleted, no credits spent.
