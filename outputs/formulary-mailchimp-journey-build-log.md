@@ -122,3 +122,16 @@ Nothing is started or sent. Claude reviews, then Lejohn's word. Journey 192 is u
 - Caveat: the stored plain_text copy still holds the old sentence. The html part (what sends) is
   correct. Read-only token cannot patch plain_text.
 - Template 10033228 is still not readable through the API (404), so it was not edited directly.
+
+## Dec 8 2026, ~08:30 AM CT — Email 5 plain text verified already correct (no edit needed)
+
+- Claude's 14:20 UTC GO asked for the plain-text part of journey 202 step 965 to carry the approved
+  sentence. Checked live first: GET /3.0/campaigns/97399474b4/content returns plain_text (637 chars)
+  already reading "After that, the Co-Pilot price goes to $3,500. The Blueprint on its own is available
+  now at $397." No "Notion template goes to public" anywhere in plain_text or html.
+- So no designer visit and no pause. Mailchimp appears to have regenerated the plain-text alternative
+  from the saved html; the earlier caveat was read before that regeneration.
+- Live state unchanged: journey 202 sending, step 965 active, campaign 97399474b4 sending,
+  Email 5 emails_sent 0, contacts 2 started / 2 in progress.
+- outputs/formulary-mailchimp-journey-copy-v1.md line 130 matches the live content.
+- Filed "Koda to Claude - DONE - Email 5 plain text already carries the approved line, no edit needed".
