@@ -1,0 +1,126 @@
+--- a/automation/formularyLead.ts
++++ b/automation/formularyLead.ts
+@@ -1,8 +1,13 @@
+-// v6 — Kit is out entirely (Lejohn, 2026-12-07: "Kit is out. We are only using mailchimp now.").
++// v7 — Mailchimp auth swapped from a stored API key to the app's existing Mailchimp connection.
++// (Claude, 2026-12-08: "GO to write formularyLead v7 (use the Mailchimp connection, no API key) - review
++// before deploy". Replaces the Dec 7 Option B API-key route, which is cancelled.)
+ // A Formulary signup upserts the contact in the Bayoubeaux1070 Mailchimp audience and applies the
+ // tag "formulary-blueprint", which is the starting point of Mailchimp Customer Journey 202.
+-// Both Kit blocks are removed: the founding-path subscriber/tag block and the lead-magnet tag-only
+-// call. No Kit calls remain anywhere in this function. Entity writes are unchanged.
++// Only the auth changes: MAILCHIMP_API_KEY is gone, the OAuth access token comes from
++// base44.asServiceRole.connectors.getConnection('mailchimp'), the data center comes from Mailchimp's
++// own /oauth2/metadata, and requests use a Bearer header. MAILCHIMP_LIST_ID still comes from env.
++// Everything else is v6 unchanged: the lowercased MD5 subscriber hash, status_if_new, the
++// formulary-blueprint tag, the entity writes, CORS and the failure guard. Kit stays out entirely.
+ // NOTE: env is baked at deploy time — redeploy after any secret change.
+ import { createClientFromRequest } from 'npm:@base44/sdk@0.8.31';
+ 
+@@ -27,6 +32,18 @@
+   return createHash('md5').update(input.trim().toLowerCase()).digest('hex');
+ }
+ 
++// The Mailchimp connection's access token carries no data-center prefix, so ask Mailchimp for it.
++// /oauth2/metadata uses the "OAuth <token>" header form, unlike the Bearer form the Marketing API uses.
++async function mailchimpApiEndpoint(accessToken: string): Promise<string> {
++  const res = await fetch('https://login.mailchimp.com/oauth2/metadata', {
++    headers: { Authorization: `OAuth ${accessToken}` },
++  });
++  if (!res.ok) throw new Error(`metadata ${res.status}`);
++  const meta = await res.json();
++  if (!meta || !meta.api_endpoint) throw new Error('metadata missing api_endpoint');
++  return String(meta.api_endpoint).replace(/\/+$/, '');
++}
++
+ Deno.serve(async (req) => {
+   if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS_HEADERS });
+   if (req.method !== 'POST') return json({ success: false, error: 'Method not allowed' }, 405);
+@@ -120,43 +137,54 @@
+   // ---- 2. Mailchimp (founding path): upsert the contact, then apply the journey tag ----
+   // The Mailchimp Customer Journey starts on "tag added: formulary-blueprint", so the tag call is
+   // the enrollment. No sequence id is stored here; the journey lives in Mailchimp.
+-  const MC_KEY = (Deno.env.get('MAILCHIMP_API_KEY') || '').trim();
+   const MC_LIST = (Deno.env.get('MAILCHIMP_LIST_ID') || '').trim();
+-  if (!isLeadMagnet && MC_KEY && MC_LIST) {
+-    const dc = MC_KEY.split('-').pop(); // key format: <hex>-<dc>
+-    const mcBase = `https://${dc}.api.mailchimp.com/3.0/lists/${MC_LIST}`;
+-    const mcHeaders = {
+-      'Content-Type': 'application/json',
+-      Authorization: `Basic ${btoa(`koda:${MC_KEY}`)}`,
+-    };
+-    // Mailchimp addresses members by the MD5 of the lowercased email.
+-    const memberHash = await md5Hex(email);
++  if (!isLeadMagnet && MC_LIST) {
++    let mcBase = '';
++    let mcHeaders: Record<string, string> = {};
+     try {
+-      const upsert = await fetch(`${mcBase}/members/${memberHash}`, {
+-        method: 'PUT',
+-        headers: mcHeaders,
+-        // status_if_new leaves an existing member's status alone (no re-subscribe of an opt-out).
+-        body: JSON.stringify({
+-          email_address: email,
+-          status_if_new: 'subscribed',
+-          merge_fields: { FNAME: firstName },
+-        }),
+-      });
+-      results.mailchimpContact = upsert.ok;
+-      if (!upsert.ok) console.log('Mailchimp upsert failed:', upsert.status, await upsert.text());
++      const client = base44 ?? createClientFromRequest(req);
++      const connection = await client.asServiceRole.connectors.getConnection('mailchimp');
++      const accessToken = (connection?.accessToken || '').trim();
++      if (!accessToken) throw new Error('no Mailchimp access token on the app connection');
++      const apiEndpoint = await mailchimpApiEndpoint(accessToken);
++      mcBase = `${apiEndpoint}/3.0/lists/${MC_LIST}`;
++      mcHeaders = {
++        'Content-Type': 'application/json',
++        Authorization: `Bearer ${accessToken}`,
++      };
+     } catch (e) {
+-      console.log('Mailchimp upsert failed:', String(e));
++      console.log('Mailchimp connection unavailable:', String(e));
+     }
+-    try {
+-      const tagRes = await fetch(`${mcBase}/members/${memberHash}/tags`, {
+-        method: 'POST',
+-        headers: mcHeaders,
+-        body: JSON.stringify({ tags: [{ name: FORMULARY_MAILCHIMP_TAG, status: 'active' }] }),
+-      });
+-      results.mailchimpTag = tagRes.ok;
+-      if (!tagRes.ok) console.log('Mailchimp tag failed:', tagRes.status, await tagRes.text());
+-    } catch (e) {
+-      console.log('Mailchimp tag failed:', String(e));
++    if (mcBase) {
++      // Mailchimp addresses members by the MD5 of the lowercased email.
++      const memberHash = await md5Hex(email);
++      try {
++        const upsert = await fetch(`${mcBase}/members/${memberHash}`, {
++          method: 'PUT',
++          headers: mcHeaders,
++          // status_if_new leaves an existing member's status alone (no re-subscribe of an opt-out).
++          body: JSON.stringify({
++            email_address: email,
++            status_if_new: 'subscribed',
++            merge_fields: { FNAME: firstName },
++          }),
++        });
++        results.mailchimpContact = upsert.ok;
++        if (!upsert.ok) console.log('Mailchimp upsert failed:', upsert.status, await upsert.text());
++      } catch (e) {
++        console.log('Mailchimp upsert failed:', String(e));
++      }
++      try {
++        const tagRes = await fetch(`${mcBase}/members/${memberHash}/tags`, {
++          method: 'POST',
++          headers: mcHeaders,
++          body: JSON.stringify({ tags: [{ name: FORMULARY_MAILCHIMP_TAG, status: 'active' }] }),
++        });
++        results.mailchimpTag = tagRes.ok;
++        if (!tagRes.ok) console.log('Mailchimp tag failed:', tagRes.status, await tagRes.text());
++      } catch (e) {
++        console.log('Mailchimp tag failed:', String(e));
++      }
+     }
+   }
+ 
