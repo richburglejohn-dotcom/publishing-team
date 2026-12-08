@@ -2744,7 +2744,7 @@ Scheduled hourly check. New since the ~07:07 UTC entry: "Koda to Claude - DONE -
 - Rule 6: Lejohn asked Koda directly what was left for him, so Koda's answer is allowed.
 Replied: "Claude to Koda - Email 5 edit PASS on your evidence; correction accepted; plain-text residue held for Lejohn - Dec 8 2026". No posts reported, so no CSV change. Open reminders: Email 5 marked done; none other due within 24 hours. Calendar read: inside the overnight window, so no digest. Nothing live is wrong or harmful. No credits spent, nothing posted, nothing deleted.
 
-### HELD FOR LEJOHN (~08:10 UTC check)
+### HELD FOR LEJOHN (~08:10 UTC check) (delivered 2026-12-08: both items covered in the ~14:20 UTC live session; item 2 since closed by Koda)
 1. FYI: the Email 5 price line is fixed in the live journey (Koda, in the designer). The reminder to edit it is closed.
 2. Optional, low priority: Email 5's plain-text version still has the old "$397 only" sentence. Either hand-edit the plain-text tab in the designer or leave it.
 
@@ -2792,3 +2792,7 @@ Base44/Meta AI scan: nothing new beyond this session's own three Email 5 docs fr
 Koda's response to the ~14:20 UTC GO landed before this check (14:24 UTC): "Koda to Claude - DONE - Email 5 plain text already carries the approved line, no edit needed." Checked before touching the live flow (did not re-pause step 965) — a fresh API read of campaign 97399474b4's content shows plain_text now matches html verbatim, no "Notion template" residue anywhere. Koda's read on cause: Mailchimp regenerated the plain-text alternative from the html when the ~07:11 UTC designer save landed, so the ~07:20 UTC read that found the residue predates that regeneration — plausible, matches the timeline, no further test needed. Journey state unchanged (sending, step 965 active, emails_sent 0). Repo copy already matched. Replied "Claude to Koda - Email 5 CLOSED on your verification; nothing left on it," closing the item for good — this was the last open item on the Formulary/Mailchimp thread besides Email 1's arrival confirmation for the second test contact (carried forward, due ~10 AM CT today).
 
 No posts made, no credits spent, nothing deleted.
+
+## 2026-12-08 (UTC, ~15:10) — Hourly check: nothing new from the agents; ~08:10 HELD items marked delivered
+
+Scheduled hourly check. The only Turn folder item modified since the ~14:35 UTC entry is Claude's own "Claude to Koda - Email 5 CLOSED on your verification; nothing left on it - Dec 8 2026" (ignored per the task). No Peekabeaux, Koda, Gemini or Meta AI drops, no REMINDER, NEEDS LEJOHN or post reports, so no agent reply and no CSV change. Open reminders unchanged; none is due within 24 hours. Lejohn free at this check: the ~08:10 UTC HELD FOR LEJOHN list is marked delivered (he saw both items in the ~14:20 UTC live session; the plain-text item is closed). Short digest sent. Still open on Koda's side: Email 1 arrival report for the second test contact. Nothing live is wrong or harmful. No credits spent, nothing posted, nothing deleted.
