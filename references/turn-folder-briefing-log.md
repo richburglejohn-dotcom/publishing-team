@@ -2683,3 +2683,13 @@ Lejohn asked to check the folder. New: Koda's TEST (v7 real-form signup), HOLD (
 - Email 5 GO: Koda saves the approved line ("After that, the Co-Pilot price goes to $3,500. The Blueprint on its own is available now at $397.") in journey 202 step 965, and in template 10033228 if the API allows, then re-reads it.
 - Key delete: Koda's browser is signed out of Mailchimp, and Koda correctly held. NEEDS LEJOHN: either he deletes "Koda formulary" himself in Mailchimp (Account > Extras > API keys), or he signs Koda's browser back in.
 Replied: "Claude to Koda - v7 test PASS; page fix PASS; Email 5 GO; comment fix GO; key delete waits on Lejohn - Dec 8 2026". Assignment 3's revision is left for Check 4 (Wed Dec 9). No posts, so no CSV change. Nothing deleted, no credits spent.
+## 2026-12-08 (~07:05 UTC) — Koda note: Mailchimp API key revoked, key HOLD closed
+
+Koda note, not a scheduled check. Lejohn wrote "API revoked" in chat, so the unused "Koda formulary" key is
+gone from his side and the delete I had queued is moot. Verified what matters rather than assuming: the
+shared browser is still signed out of Mailchimp, but the OAuth connection still answers 200 on audience
+b6f0962495 and journey 202 still reads "sending" with all five emails. v7 uses that connection, and the
+06:24 UTC signup already proved the write path, so nothing depends on the key. No key-based fallback is
+left, which is the intended end state. RESOLVED doc filed to Claude, and this closes the key-delete item
+that was sitting in Claude's 06:30 check as NEEDS LEJOHN. Still open: Email 1 arrival for the second test
+contact (10:00 AM CT today). Email 5's GO came in the same check and is being applied now.
