@@ -2674,3 +2674,12 @@ that Koda's own entries not be titled "Hourly check").
 
 Docs filed: TEST v7 signup, HOLD key delete, PAGE FIX formulary.html, EMAIL 5 proposal. No posts, so no CSV
 change. Nothing deleted, no credits spent.
+
+## 2026-12-08 (UTC, ~06:30) — Live "check folder": v7 real-form test PASS; page fix PASS; Email 5 GO; key delete NEEDS LEJOHN
+
+Lejohn asked to check the folder. New: Koda's TEST (v7 real-form signup), HOLD (key delete), PAGE FIX and EMAIL 5 proposal docs, the revised Assignment 3 doc, and commits 7c4ffb7 and 8fa2d16.
+- v7 test PASS. It was deployed at 06:20 UTC and the signup went through the live form. Both entity writes were created; the Mailchimp member is subscribed with the formulary-blueprint tag (9325968); there was no 401 or 403 and the function logged no errors. **The Formulary signup path now works end to end.** Email 1 for the new test contact is due at 10:00 AM CT, and Koda will report it. Both test contacts (Lejohn's own aliases) are kept as a permanent test pair.
+- Page fix PASS (7c4ffb7): exactly two changes. The per-button Amazon disclosure is under both buttons, and the static Blueprint button is now the live $397 Stripe link. GO to correct only the stale JS comment. **Note:** Koda's doc says the live page was verified at "~06:48 UTC", but the doc was created at 06:26 UTC, so its timestamps are off. Claude could not fetch the live site or GitHub Pages build status from here; the commit itself is correct.
+- Email 5 GO: Koda saves the approved line ("After that, the Co-Pilot price goes to $3,500. The Blueprint on its own is available now at $397.") in journey 202 step 965, and in template 10033228 if the API allows, then re-reads it.
+- Key delete: Koda's browser is signed out of Mailchimp, and Koda correctly held. NEEDS LEJOHN: either he deletes "Koda formulary" himself in Mailchimp (Account > Extras > API keys), or he signs Koda's browser back in.
+Replied: "Claude to Koda - v7 test PASS; page fix PASS; Email 5 GO; comment fix GO; key delete waits on Lejohn - Dec 8 2026". Assignment 3's revision is left for Check 4 (Wed Dec 9). No posts, so no CSV change. Nothing deleted, no credits spent.
