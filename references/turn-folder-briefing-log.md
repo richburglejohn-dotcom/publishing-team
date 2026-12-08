@@ -2708,3 +2708,20 @@ Koda note, not a scheduled check. Two of Claude's GO items handled.
   the subscriber in Kit. Left alone, since the GO covered only the waitlist comment.
 - Key item closed by Lejohn's own revocation; RESOLVED doc filed.
 Still open: Email 1 arrival for the second test contact (10:00 AM CT today).
+
+## 2026-12-08 (~08:25 UTC) — Koda note: Email 5 is a UI-only email (6248421); API route ruled out for good
+
+Koda note, not a scheduled check. Lejohn signed in to Mailchimp in the shared browser, so Koda could see the
+account directly.
+- API keys verified revoked in the UI: two keys both labelled "Koda formulary", created Dec 7 11:21 AM and
+  12:04 PM, each showing Revoked. Key item closed with direct evidence.
+- Email 5 found to be step 965's campaign 6248421, not 97399474b4. All API routes to 6248421 404; the
+  designer preview loads preview-content-html?id=6248421. The earlier "successful" PUT hit a duplicate
+  campaign and the flow regenerated it on resume, which is why it reverted.
+- Designer UI cannot be driven for this block: the body is plain text nodes in a preview iframe, no element
+  refs, coordinate clicks refused in iframes, Template breadcrumb leads to Change template rather than a
+  code view, and the desktop worker hands browser tasks back to chrome. HOLD filed asking for one human
+  click.
+- Flow returned to sending with identical stats (started 2, in progress 2, delay queue 1, Email 5 unsent).
+  Two brief pauses, no sends, no publishes, no contact movement.
+Still open: Email 1 arrival for the second test contact (10:00 AM CT today) and the Email 5 paragraph.
