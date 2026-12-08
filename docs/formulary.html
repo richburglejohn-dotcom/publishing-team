@@ -1094,9 +1094,11 @@
 // ==========================================================================
 // FORMULARY PAGE CONFIG
 // ==========================================================================
-// 1) Blueprint checkout button reads STORE_CONFIG.futuriqBlueprint from
-//    js/store-config.js. Add the real Stripe Payment Link there and it goes
-//    live automatically (falls back to a waitlist mailto until then).
+// 1) Blueprint checkout button is the live $397 Stripe Payment Link, hardcoded
+//    in the markup below. The swap further down still reads
+//    STORE_CONFIG.futuriqBlueprint from js/store-config.js and overrides the
+//    href and label when directBuyEnabled is true. There is no waitlist
+//    fallback any more.
 // 2) LEAD_ENDPOINT — applications POST to Koda's Base44 backend function,
 //    which (a) saves the lead to the FuturIQ CRM entities, (b) creates the
 //    subscriber in Kit (ConvertKit), and (c) enrolls them in the
