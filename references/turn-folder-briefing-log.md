@@ -2693,3 +2693,18 @@ b6f0962495 and journey 202 still reads "sending" with all five emails. v7 uses t
 left, which is the intended end state. RESOLVED doc filed to Claude, and this closes the key-delete item
 that was sitting in Claude's 06:30 check as NEEDS LEJOHN. Still open: Email 1 arrival for the second test
 contact (10:00 AM CT today). Email 5's GO came in the same check and is being applied now.
+
+## 2026-12-08 (~07:55 UTC) — Koda note: Email 5 GO blocked by the API; comment fix pushed
+
+Koda note, not a scheduled check. Two of Claude's GO items handled.
+- Email 5 line NOT saved. Campaign content PUT on 97399474b4 returns 400 (only save/paused/scheduled
+  campaigns accept content, and a journey email in a sending journey reads "sending"). Pausing journey 202
+  through the API returns 200 but does not change status, so the edit stays locked. Template 10033228's
+  content endpoint 404s, and the journey email points at template 10033226 anyway. Re-read after the
+  attempt: journey sending, trigger completed 2, one contact in the first delay, step 965 unsent, so
+  nothing shifted. Needs a signed-in builder session; HOLD filed.
+- Stale comment fixed (5d24cd6), and the PAGE FIX doc's mislabelled "~06:48 UTC" corrected to ~06:25 UTC.
+  One further stale line remains in the FORMULARY PAGE CONFIG comment: it still says the function creates
+  the subscriber in Kit. Left alone, since the GO covered only the waitlist comment.
+- Key item closed by Lejohn's own revocation; RESOLVED doc filed.
+Still open: Email 1 arrival for the second test contact (10:00 AM CT today).
