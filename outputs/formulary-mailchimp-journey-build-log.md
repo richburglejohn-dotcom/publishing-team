@@ -85,3 +85,22 @@ Nothing is started or sent. Claude reviews, then Lejohn's word. Journey 192 is u
   contact's schedule did not shift: Email 2 still lands Dec 9 in the 10:00-10:15 AM Central window.
 - Still open: MAILCHIMP_API_KEY and MAILCHIMP_LIST_ID (b6f0962495) are not in the app vault, so a real
   Formulary signup saves the records but never gets the formulary-blueprint tag or enters the journey.
+
+## Dec 8 2026, 12:20-12:30 AM CT — formularyLead v7 deployed; real-form signup passes end to end
+
+- v7 deployed (06:20 UTC), auth via the app's Mailchimp connection instead of MAILCHIMP_API_KEY. Claude's
+  PASS on automation/formularyLead-v7.diff (04aeb59) came in the Turn folder at 03:00 UTC.
+- One real-form signup submitted through the live formulary.html (not a direct function call), path
+  Co-Pilot, consent checked, test address bayoubeaux1070+formularytest2@gmail.com. Page said "Application
+  received".
+- Entity writes: FormularyApplication 6b17a2829ad26c81fd4861a0 and Subscriber 6b17a282fd8973f1a1aa3178,
+  both 06:24:02 UTC, source formulary, status subscribed.
+- Mailchimp: member 92adac77149fbf1a44702f38549d7478 created 06:24:04 UTC with FNAME Koda, tag
+  formulary-blueprint (id 9325968) added 06:24:05 UTC. No 401, no 403, no function log errors.
+- Journey 202 trigger now shows completed 2. Email 1 for the new test contact is due 10:00 AM CT today;
+  arrival and inbox tab to be reported after it lands.
+- Second test contact will receive all five emails over ten days. Removal is Claude's/Lejohn's call.
+- formulary.html also updated this session: per-button Amazon Associates disclosure under both eBook
+  buttons and the Blueprint CTA pointed at the live $397 Stripe link (commit 7c4ffb7, verified live).
+- Still blocked: deleting the unused "Koda formulary" API key, because the browser's Mailchimp session is
+  signed out (HOLD filed).

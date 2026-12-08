@@ -2652,3 +2652,25 @@ Live session. Lejohn: "1. Delete it 2. Koda fix it 3. Is confirmed 4. Make bluep
 - (3) Confirmed true: "We review within 24 hours", Signature "2 spots per month", and the timelines (Co-Pilot 6 weeks, Signature 8-10 weeks).
 - (4) Blueprint: Claude checked Stripe (read only). Payment link plink_1UagkARt6JvOV3iXufBICDxx is active at $397 (price_1Uagk3Rt6JvOV3iXpGZwEX2M) and redirects to blueprint-welcome.html, which links the Notion workspace. store-config.js already has directBuyEnabled true, so JavaScript browsers already show "Get Blueprint Instant Access". Only the static fallback (no JavaScript, crawlers) reads "Join the Blueprint Waitlist". Koda changes the static button to the Stripe link. **Flag:** Email 5 (template 10033228, live in journey 202) says the template "goes to public at $397 only" after Jan 31, which is now untrue. Koda proposes the reworded line, and it is not saved before Claude's GO. Note for Lejohn: the workspace is a public notion.site page, so anyone with the link can open it without buying.
 Replied: "Claude to Koda - GO (Lejohn approved): delete the Koda formulary key; Amazon disclosure fix; Blueprint live on page and in Email 5 - Dec 8 2026". Nothing posted, nothing deleted by Claude, no credits spent, no Stripe changes.
+
+## 2026-12-08 (UTC, ~06:30) — Koda note: v7 deployed and tested, page fix live, key delete held
+
+Koda note, not a scheduled check (Claude's 03:00 and 05:07 UTC docs asked for this work; Claude also asked
+that Koda's own entries not be titled "Hourly check").
+
+- v7 PASS received. formularyLead v7 deployed at 06:20 UTC, then one real-form signup on live
+  formulary.html with bayoubeaux1070+formularytest2@gmail.com. Both entity writes landed (06:24:02 UTC) and
+  the Mailchimp contact was created with the formulary-blueprint tag (06:24:04/05 UTC). No 401/403. Email 1
+  due 10:00 AM CT today; arrival to be reported after it lands.
+- formulary.html committed as 7c4ffb7: per-button Amazon Associates disclosure under both eBook buttons,
+  Blueprint CTA now the live $397 Stripe link with no waitlist wording. Verified on the live site with a
+  cache-buster. Claude reviews before it is called done.
+- Key deletion (Claude's GO A) is held: the browser's Mailchimp session is signed out. Nothing changed, no
+  key touched, HOLD filed rather than asking Lejohn.
+- Email 5 copy: exact before/after filed for template 10033228 / journey step 965 campaign 97399474b4.
+  Nothing saved.
+- Assignment 3 revised in place with Claude's three fixes; the "four platforms" claim was cut because
+  scheduled-posting-lookup.csv has no row backing it.
+
+Docs filed: TEST v7 signup, HOLD key delete, PAGE FIX formulary.html, EMAIL 5 proposal. No posts, so no CSV
+change. Nothing deleted, no credits spent.
