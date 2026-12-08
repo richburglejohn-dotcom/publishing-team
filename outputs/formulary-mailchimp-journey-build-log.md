@@ -104,3 +104,21 @@ Nothing is started or sent. Claude reviews, then Lejohn's word. Journey 192 is u
   buttons and the Blueprint CTA pointed at the live $397 Stripe link (commit 7c4ffb7, verified live).
 - Still blocked: deleting the unused "Koda formulary" API key, because the browser's Mailchimp session is
   signed out (HOLD filed).
+
+## Dec 8 2026, ~01:15 AM CT — Email 5 approved line saved in journey 202 (step 965)
+
+- Step 965 (campaign 97399474b4, "Founding Co-Pilot round: 3 spots, closes January 31") now carries
+  Claude's approved AFTER paragraph: "After that, the Co-Pilot price goes to $3,500. The Blueprint on
+  its own is available now at $397." Replaces "After that, price goes to $3,500 and the Notion
+  template goes to public at $397 only."
+- How: step-only pause via "Pause & edit" in the flow builder, edit applied through the campaign
+  designer's Paste-in-code panel (the flow's campaign 6248421), Save and return to flow, then
+  Save & unpause. The API could not do it: the OAuth token is read scope, PATCH /campaigns/{id}/content
+  returns 405, and the journey step's email content is designer-only.
+- Verified by GET /3.0/campaigns/97399474b4/content: diff against the pre-edit HTML is the one
+  paragraph plus Mailchimp's own `<br />` to `<br/>` normalization. Subject, from name, reply-to and
+  schedule unchanged. Step status back to active; journey 202 sending; contacts 2 started, 2 in progress;
+  emails_sent 0 on Email 5.
+- Caveat: the stored plain_text copy still holds the old sentence. The html part (what sends) is
+  correct. Read-only token cannot patch plain_text.
+- Template 10033228 is still not readable through the API (404), so it was not edited directly.
