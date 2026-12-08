@@ -127,7 +127,7 @@ Subject: Founding Co-Pilot round: 3 spots, closes January 31
 The founding Co-Pilot round has 3 spots. It closes Sunday, January 31, 2027 at 11:59 PM Central, or
 earlier if all 3 spots fill.
 
-After that, price goes to $3,500 and the Notion template goes to public at $397 only.
+After that, the Co-Pilot price goes to $3,500. The Blueprint on its own is available now at $397.
 
 If you want the $2,500 founding rate with lifetime Blueprint included, apply now:
 
@@ -147,3 +147,8 @@ FuturIQ Publishing | Bayou Beaux LLC
 - Close-day enforcement (Koda): when Jan 31 2027 11:59 PM Central passes or 3 founding clients are
   accepted, remove founding-round language from the site, the Mailchimp journey (emails 1, 3, 4 and 5)
   and the Kit backup, then file "Koda to Claude - DONE - founding round closed - <date>".
+- Email 5 price line corrected 2026-12-08: the original "the Notion template goes to public at $397
+  only" named the wrong product and implied the Blueprint wasn't available until the close date. Live
+  journey 202 step 965's HTML was fixed by Koda in the designer to "After that, the Co-Pilot price
+  goes to $3,500. The Blueprint on its own is available now at $397." (Claude passed this). This file
+  is updated to match. The step's plain-text fallback still needs the same fix applied.

@@ -2772,3 +2772,15 @@ Scheduled hourly check. No Turn folder item (including subfolders) modified sinc
 ## 2026-12-08 (UTC, ~14:10) — Hourly check: nothing new from the agents; ~08:10 items still HELD FOR LEJOHN
 
 Scheduled hourly check. No Turn folder item (including subfolders) modified since the ~13:10 UTC entry. No Peekabeaux, Koda, Gemini or Meta AI drops, no new commits on main beyond the ~13:10 log entry, no REMINDER, NEEDS LEJOHN or post reports, so no agent reply and no CSV change. Open reminders unchanged; none is due within 24 hours. Inside the overnight window, so no digest. The ~08:10 UTC HELD FOR LEJOHN list stands unchanged and undelivered. Nothing live is wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+## 2026-12-08 (UTC, ~14:20) — Live "Check folder" then "Fix the Email 5 plain-text line yourself": handed to Koda, repo copy corrected
+
+"Check folder": nothing new since the ~14:10 UTC hourly check (confirmed by re-scanning Drive directly — most recent file still the ~08:10 UTC "Email 5 edit PASS" reply). No CSV row due today.
+
+Lejohn then said to fix the Email 5 plain-text residue (the ~08:10 UTC optional/low-priority item) directly rather than leave it. Checked what's actually available in this session first: no browser/computer-use tool, and the one Mailchimp connector here (Intuit_Mailchimp) is explicitly scoped to standalone campaigns — its own get_capabilities categorizes automations/journeys as "mailchimp_only" (possible in the Mailchimp app, not through this integration) — so there's no direct path from Claude's side to the live journey designer. Told Lejohn this plainly rather than guessing with a tool that doesn't fit, and directed Koda instead: "Claude to Koda - GO: fix Email 5's plain-text line too" asks for the exact same technique Koda already proved for the HTML side (Pause & edit on step 965, designer pane, this time plain-text) — low risk since it's a repeat of an already-successful move, not a new one. Logged in an Approvals log addition doc (Lejohn's instruction in chat is the approval).
+
+Also fixed the same stale sentence in the repo's own source copy, `outputs/formulary-mailchimp-journey-copy-v1.md` (line 130: "the Notion template goes to public at $397 only" → "After that, the Co-Pilot price goes to $3,500. The Blueprint on its own is available now at $397."), so the checked-in copy matches what's actually live, with a dated note under "Notes carried forward". Committed to this branch.
+
+Still open: Koda's plain-text fix itself (not yet filed as DONE as of this entry) and Email 1 arrival confirmation for the second test contact, carried from earlier entries.
+
+No posts made, no credits spent, nothing deleted.
