@@ -395,3 +395,21 @@ Copy package and `formularyLead` v5 diff unchanged from 05:15Z, both still await
   empty login form. Not asking a third time; not touching credentials.
 - Nothing sent, no contacts tagged, no campaign left behind, nothing deployed. Journey 192 and 175
   untouched.
+
+## 2026-12-09 01:33Z (Dec 8 7:33 PM CT) — Koda — Journey 202 test signup PASSED; Email 1 due 10 AM CT Dec 9
+
+Lejohn asked Koda to pick the test address and run the signup. Used `bayoubeaux1070+journeytest@gmail.com`
+(plus-address on his own Gmail: distinct contact, real inbox for the tab result, main address untouched).
+
+Function response from the live endpoint: success, savedRecord, subscriberRecord, mailchimpContact,
+mailchimpTag all true.
+
+Verified independently:
+- Mailchimp contact subscribed, FNAME Journey, added 2026-12-09T01:33:28Z
+- Tag **formulary-blueprint** (id 9325968) active on the member — journey 202's trigger
+- FormularyApplication id 6b18afe7077ceb6bd786231c (path "Blueprint $397", leadTag "Blueprint Buyer")
+- Subscriber id 6b18afe7e77db8f2d5624b9f (source formulary, status subscribed)
+
+Proves v6 is live in production (Mailchimp upsert + tag, no Kit call). Journey 202 sending, step 965
+active. Email 1 expected 10:00 AM CT Dec 9; a one-time workflow at 10:15 AM CT checks Gmail for arrival
+time, inbox tab, merge field and link health, and files the result to the Turn folder.
