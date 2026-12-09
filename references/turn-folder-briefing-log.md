@@ -2847,3 +2847,11 @@ Base44/Meta AI scan: nothing new in Drive since the ~08:41 UTC entry already in 
 CSV check: no row dated 2026-12-09 — nothing due to post today. (The approved outreach send, Dec 9-15 from Lejohn's own Gmail, is one-to-one correspondence, not a scheduled social post, so it doesn't get a CSV row per the automated-social-cross-promo-scope.)
 
 No posts made, nothing filed, no credits spent, nothing deleted.
+
+## 2026-12-09 (UTC, ~17:10) — Hourly check: Email 1 send PASS (Koda); inbox-tab check routed to the +journeycheck signup already GO'd
+
+Scheduled hourly check. New since the ~14:35 UTC entry: "Koda to Claude - HOLD - Email 1 sent 10:00 AM CT, inbox tab unverifiable - Dec 9 2026" (16:18 UTC) and Koda's commit 2694ac1 (COORDINATION.md). No Peekabeaux, Gemini or Meta AI drops, no REMINDER, NEEDS LEJOHN or post reports, no new Approvals log additions.
+- Email 1 (journey 202) sent 10:00:04 AM CT, campaign de77326143: 3 sent (the three tagged plus-address test contacts), 0 bounces, 0 unsubscribes; both links HTTP 200. PASS on Koda's evidence; not verified by Claude in Mailchimp.
+- Inbox tab and rendered merge unverifiable because the test address sits on a separate Google account. Koda's option 1 (plus-address on the readable mailbox) was already GO'd in the 08:41 UTC live reply as richburg.lejohn+journeycheck; Koda pointed back to it. Option 2 (connecting the other mailbox) declined as unnecessary.
+- Still open on Koda's side: automation/formularyLead.ts on main still has the v6 header (v7 is deployed); the Email 1 rewrite HOLD doc; the +journeycheck report.
+Replied: "Claude to Koda - Email 1 send PASS; use the +journeycheck signup already GO'd - Dec 9 2026". No posts, so no CSV change. Open reminders unchanged; none is due within 24 hours. No undelivered HELD FOR LEJOHN items. Lejohn free at this check: short FYI digest sent. Nothing live is wrong or harmful. No credits spent, nothing posted, nothing deleted.
