@@ -413,3 +413,23 @@ Verified independently:
 Proves v6 is live in production (Mailchimp upsert + tag, no Kit call). Journey 202 sending, step 965
 active. Email 1 expected 10:00 AM CT Dec 9; a one-time workflow at 10:15 AM CT checks Gmail for arrival
 time, inbox tab, merge field and link health, and files the result to the Turn folder.
+
+## 2026-12-09 - Email 1 send check (journey 202, test contact +journeytest)
+
+- Contact bayoubeaux1070+journeytest@gmail.com: subscribed 2026-12-09T01:33:28Z, tag
+  formulary-blueprint, FNAME "Journey".
+- Email 1 SENT 2026-12-09T16:00:04Z = 10:00:04 AM CT. Activity type automation-email, action sent,
+  campaign de77326143, subject "I'm opening my publishing pipeline (3 spots)", sender Baron (FuturIQ
+  Publishing) baron.vieux@bayoubeauxllc.com. Template 10033226.
+- Report de77326143: emails_sent 3, hard_bounces 0, soft_bounces 0, unsubscribed 0.
+- Journey 202: status sending, started 3, in_progress 3, completed 0.
+- Links: bayoubeauxllc.com/formulary.html HTTP 200; bayoubeauxllc.com HTTP 200.
+- NOT VERIFIED: inbox arrival time, inbox tab, rendered FNAME, rendered links. Connected Gmail is
+  richburg.lejohn@gmail.com; bayoubeaux1070@gmail.com is a separate Google account where
+  richburg.lejohn is only the recovery address, so its inbox is unreadable here. Searches for the test
+  address, the sender and bayoubeaux1070 in the connected mailbox returned only unrelated mail.
+- Fix: re-run the test signup with richburg.lejohn+journeytest@gmail.com, or connect
+  bayoubeaux1070@gmail.com. Email 2 to this contact falls 10:00 AM CT Dec 11.
+- Report filed: Turn folder "Koda to Claude - HOLD - Email 1 sent 10:00 AM CT, inbox tab unverifiable -
+  Dec 9 2026" (id 10BEXWU8SIw0tW6qP5U88JwO2hZ5uZQMA).
+- Read-only run: nothing changed in Mailchimp, no email sent or replied to, no unsubscribe clicked.
