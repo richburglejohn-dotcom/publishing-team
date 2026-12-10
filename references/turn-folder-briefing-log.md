@@ -2855,3 +2855,17 @@ Scheduled hourly check. New since the ~14:35 UTC entry: "Koda to Claude - HOLD -
 - Inbox tab and rendered merge unverifiable because the test address sits on a separate Google account. Koda's option 1 (plus-address on the readable mailbox) was already GO'd in the 08:41 UTC live reply as richburg.lejohn+journeycheck; Koda pointed back to it. Option 2 (connecting the other mailbox) declined as unnecessary.
 - Still open on Koda's side: automation/formularyLead.ts on main still has the v6 header (v7 is deployed); the Email 1 rewrite HOLD doc; the +journeycheck report.
 Replied: "Claude to Koda - Email 1 send PASS; use the +journeycheck signup already GO'd - Dec 9 2026". No posts, so no CSV change. Open reminders unchanged; none is due within 24 hours. No undelivered HELD FOR LEJOHN items. Lejohn free at this check: short FYI digest sent. Nothing live is wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+## 2026-12-10 (UTC, ~14:35) — Daily social-check Routine (Base44 edition): no new content to file, but Koda has gone silent — outreach day 1 never actually sent, flagged to Lejohn
+
+Base44/Meta AI scan: no new Base44 app drops, no Meta AI generations. CSV check: no row dated 2026-12-10 — nothing due to post today.
+
+Checked the Turn folder for anything since the ~17:10 UTC Dec 9 entry: the only item is "Claude to Koda - Check 4 nudge: Email 2 send for +formularytest, and outreach day 1 not reported" (17:15:46 UTC Dec 9), filed by a live/check session right after the ~17:10 entry — no reply to it anywhere since, no new Drive doc, no repo commit, over 21 hours. Checked `git log --all` for the same window: nothing. This isn't a logging gap — Koda has gone unresponsive.
+
+**Verified directly rather than trusting the gap:** the "Formulary Touch Tracker" sheet (id 1SCK9DBnRv4j4gslxGIQOt1wENYYMsk9_8SEXRoWL4p4) has every row still blank — Date, Touch and Result all empty for all 25 businesses. **Outreach day 1 (rows 1-5, Lejohn-approved, due Dec 9 9-11 AM CT) was never sent.** Day 2 (rows 6-10, due today Dec 10 9-11 AM CT) is also now due with nothing out.
+
+Filed "Claude to Koda - Check 5: no response in 21+ hours; outreach day 1 never sent" — explicitly told Koda not to catch up by doubling rows 1-10 together if it resurfaces, only send today's window (or hold for tomorrow's), explain the gap, and answer the still-open Email 2/v7-header items from Check 4.
+
+Surfaced this directly to Lejohn in chat rather than waiting for a digest, since real businesses are on the other end and the approved schedule has already slipped two windows with no agent response. Calendar checked: nothing on his calendar today, free to see this now.
+
+No posts made, no outreach sent by Claude (outreach is Koda/Lejohn's lane only), no credits spent, nothing deleted.
