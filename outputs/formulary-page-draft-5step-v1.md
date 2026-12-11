@@ -51,11 +51,11 @@ This is not for you if any of these is true:
 - You want a book written about you without your input. That is ghostwriting and it reads like it.
 - You are a multi-location group with a marketing department. You already have people for this.
 - You want fiction. The founding round is non-fiction and culinary only.
-- You want it next week. Co-Pilot is a six-week sprint and it needs your hours in it.
+- You want it next week. Co-Pilot runs six to eight weeks and it needs your hours in it.
 
 What we need from you, plainly:
-About four to six hours total across six weeks: one positioning session, two recorded interviews, and
-one review pass on the finished manuscript. You keep the expertise. We do the structure, the drafting,
+About 20 hours total across six to eight weeks: a positioning session, recorded interviews and voice
+memos, chapter reviews, and one review pass on the finished manuscript. You keep the expertise. We do the structure, the drafting,
 the editing, the cover direction, and the Amazon setup.
 
 
@@ -141,8 +141,8 @@ plainly here.)
 WHAT THIS DRAFT NEEDS BEFORE IT COULD GO LIVE
 ============================================================
 1. Your review, then Lejohn's word. It is a page, so it does not go up on my say-so.
-2. The four-to-six-hours estimate in step 2: I took it from the Co-Pilot deliverable list. If the real
-   number is different, the copy changes.
+2. RESOLVED 2026-12-11: client time is about 20 hours over 6 to 8 weeks, per Lejohn's Nov 13 approval
+   (Approvals log). Copy above updated.
 3. The "answer within a day" line in step 4: same claim as "we review within 24 hours" on the live page,
    which I flagged in the Assignment 4 audit. Keep it only if it is true.
 4. A decision on the live page's "$397 Instant access" vs "Join the Blueprint Waitlist" contradiction
