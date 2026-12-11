@@ -74,3 +74,13 @@ Added 2026-11-12 (Lejohn: "put any reminders for me in the folder. I only need y
 - Every TikTok post carries the AI-generated flag when the content is generated, plus hashtags. Space posts at least 90 minutes apart: TikTok flagged earlier posts as spam on Oct 28.
 - Each post gets its CSV row the same step (rule 2). Agents that produce a video say in their note whether a vertical cut exists, so Claude can post both.
 - Still needs the normal gates: frame check, Lejohn's listen on anything new, and no TikTok post of a video that failed review.
+
+## Rule 8 — Delegate before filing; blocked work goes to Chat; Lejohn's Queue (approved by Lejohn 2026-12-11)
+
+Lejohn: "Create a report for things of such for me to tackle on my time. Try delegating task to other agents before filing as some agents have permissions or access to things others dont. Should this happen again in the future, send it off to Chat. You guys can help each other alot."
+
+- When an agent is blocked, the task first goes to whichever agent may have the access (ChatGPT, Koda, Muse/Peekabeaux), routed through Claude. When Claude is blocked, the task goes to ChatGPT ("Chat") first, through the Chrome relay on Lejohn's ChatGPT tab.
+- Only what still needs Lejohn's own hands goes on the Turn folder doc "LEJOHN'S QUEUE - tasks only Lejohn can do" (Drive id 1DxP6QIYZUXzY1IE17HrffoetUNbB1zSkpT0pxTkTpB4). Claude keeps it: what, where, how long, why only him. He works it on his own time; no nudging.
+- Go straight to the queue, with no agent attempting them: robot checks (CAPTCHA), passwords and access tokens, payments, government or tax filings in his name.
+- REMINDER FOR LEJOHN docs (rule 6) still come to Claude, and Claude moves them onto the queue.
+- Same date: Lejohn delegated his working decisions to Claude; Claude contacts him only when a task is complete (Approvals log additions of 2026-12-11).
