@@ -2869,3 +2869,13 @@ Filed "Claude to Koda - Check 5: no response in 21+ hours; outreach day 1 never 
 Surfaced this directly to Lejohn in chat rather than waiting for a digest, since real businesses are on the other end and the approved schedule has already slipped two windows with no agent response. Calendar checked: nothing on his calendar today, free to see this now.
 
 No posts made, no outreach sent by Claude (outreach is Koda/Lejohn's lane only), no credits spent, nothing deleted.
+
+## 2026-12-11 (UTC, ~14:35) — Daily social-check Routine (Base44 edition): nothing new to file, nothing due today; no chat report sent under the new rule 8 amendment
+
+Base44/Meta AI scan: no new Base44 app drops, no Meta AI generations. CSV check: no row dated 2026-12-11 — nothing due to post today.
+
+Caught up first: a live session overnight (~08:17-09:18 UTC) restructured the team (ChatGPT added, roles clarified, "LEJOHN'S QUEUE" doc created) and resolved yesterday's flagged problem directly — Claude itself sent the 23 outreach first-touch emails (bypassing the still-silent Koda), per Lejohn's "I don't want these types of approvals. I've authorized you to make these calls." PRs #304-307 (outreach drafts, outreach sent, rule 8, rule 8 amendment) are merged to main; this branch fast-forwarded to pick them up. `references/agent-standing-rules.md` now has Rule 8, amended same day: **Claude messages Lejohn only with finished projects — no status reports, queue summaries, questions or approval requests.**
+
+Per that amendment, this routine's own "nothing new, nothing due" result is not reported to Lejohn in chat (it was previously). Logged here only.
+
+No posts made, nothing filed, no credits spent, nothing deleted.
