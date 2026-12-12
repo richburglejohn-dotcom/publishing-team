@@ -7,7 +7,6 @@
 3. **Scarlet Elixir pairing:** the Elixir is born in the prequel (Ch. 7), and it's paired with the Scarlet Redfish at Bayouboujee in Book 1 (series bible). Captions no longer say the prequel serves it with the Redfish.
 4. **Bayoubeaux1070 About** (182 characters) now names what the page actually holds: the books, the podcast and FuturIQ. Chat's draft was generic.
 5. **Argument shorts:** all five are GO. On 2026-12-11 Lejohn approved all New Orleans food culture for content (Approvals log; series bible updated). No short presents a classic dish as his own recipe.
-6. **Amazon affiliate tag:** Chat recommends checking the Store ID in the Associates account before Koda changes the live site. On Lejohn's queue.
 
 ---
 
