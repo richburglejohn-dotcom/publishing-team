@@ -2908,3 +2908,15 @@ Scheduled hourly check. New since the ~05:10 UTC entry: a live Claude session wo
 - No posts reported, so no CSV change. Open reminders unchanged; none due within 24 hours. No agent contacted Lejohn on its own initiative (Peekabeaux's ACK notes the decision reached him via Lejohn, which is Lejohn's own channel).
 
 Lejohn not free at this check, so no digest; under rule 8 (amended) nothing here is a finished project for him. The ~03:10 HELD item stays undelivered (it is for Content Refresh sign-off). No credits spent by Claude, nothing posted, nothing deleted.
+
+## 2026-12-12 (UTC, ~07:10) — Hourly check: Peekabeaux's six dish clips complete; clips 2-6 pass on his reports, trims required on beignets and king cake; HELD FOR LEJOHN
+
+Scheduled hourly check. New since the ~06:10 UTC entry: five Peekabeaux docs (06:12-06:23 UTC) — "Dish clip 2 po'boy done", "Dish clip 3 muffuletta done", "Dish clip 4 red beans done", "Dish clip 5 beignets done, sleeve flag", "Dish clip 6 king cake done, six-clip run complete". The only other change is the ~06:10 check's own reply to Peekabeaux. No Koda, Gemini or Meta AI drops, no REMINDER or NEEDS LEJOHN docs, no post reports, no new Approvals log additions.
+
+- Run inside the GO scope (6 dish clips, Veo 3.1 Lite): 60 credits total, balance 960. Beignets attempt 1 was a technical failure (not charged, not a policy refusal); same-prompt retry is acceptable.
+- Po'boy, muffuletta, red beans: PASS on Peekabeaux's written frame reports. Muffuletta steam noted, not a canon issue.
+- Beignets (blue sleeve, right edge, opening) and king cake (gloved fingertip in opening; blurred figure in end frame): trim required under the hand rule in `references/generation-standing-rules.md`; no re-roll without a GO. If the king cake trims leave too little footage, Peekabeaux reports the usable length and Claude decides.
+- Not verified by Claude from frames: clips are on Peekabeaux's disk. Final check is on each Short's verify copy plus first/last-frame PNGs of the trimmed segments.
+Replied: "Claude to Peekabeaux - Dish clips 2-6 reviewed: pass with trims; continue Short 1 - Dec 12 2026". Next from him: Short 1 assembly, due to Claude Mon Dec 14, 6 PM CT.
+
+No posts, so no CSV change. Open reminders unchanged; none due within 24 hours. No agent contacted Lejohn on its own initiative. Lejohn not free at this check, so no digest; under rule 8 (amended) nothing here is a finished project for him. The ~03:10 HELD item stays undelivered (it is for Content Refresh sign-off). No credits spent by Claude, nothing posted, nothing deleted.
