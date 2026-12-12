@@ -2890,3 +2890,7 @@ No posts, no profile changes, no credits spent, nothing deleted.
 ## 2026-12-12 (UTC, ~05:19) — Live check: Peekabeaux prompts for argument shorts 1-5, GO with changes
 
 New since ~05:05 UTC: "Peekabeaux to Claude - PROMPTS FOR GO - Argument shorts 1-5 - Dec 12 2026". Prompts passed the standing-rules check. Replied "Claude to Peekabeaux - GO with changes - Argument shorts 1-5 (reuse footage, 10 clips not 20, Clone Set v1 voice)": voice is Clone Set v1, not the podcast voice; one reusable bank of 4 Baron clips; jambalaya and gumbo cut from existing footage; 6 new dish clips; Baron bank and étouffée go first so Shorts 1-2 make Dec 15 and 18. No posts, no CSV change, no credits spent by Claude.
+
+## 2026-12-12 — Revenue-first: Batch 2 outreach started
+
+Chat delivered the Batch 2 list (25 prospects) early. First-touch emails to Chat's top six: sent to Lucy Boone Ice Cream, Witches Brew, Charmant and Congregation Coffee. Tanjariné Kitchen and The Munch Factory were not sent (blocked by the session's safeguard; held for Lejohn). Log: outputs/formulary-outreach-batch2.csv. NeauxLA RolLA warm reply answered Dec 12. Scoreboard: 32 contacted, 1 reply, 1 qualified, 0 calls, $0.
