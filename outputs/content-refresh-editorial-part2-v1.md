@@ -6,7 +6,7 @@
 2. Byline standardized to "Lejohn Richburg III". Baron described as a sous chef, per canon.
 3. **Scarlet Elixir pairing:** the Elixir is born in the prequel (Ch. 7), and it's paired with the Scarlet Redfish at Bayouboujee in Book 1 (series bible). Captions no longer say the prequel serves it with the Redfish.
 4. **Bayoubeaux1070 About** (182 characters) now names what the page actually holds: the books, the podcast and FuturIQ. Chat's draft was generic.
-5. **Argument shorts:** the series bible allows only Lejohn's confirmed dishes in posts and scripts. Short 1 (jambalaya vs. gumbo) and Short 2 (gumbo vs. étouffée; Ep 5 étouffée was approved by Lejohn) can go ahead. Shorts 3–5 (po'boy, muffuletta, red beans, beignet, king cake) are on HOLD until Lejohn confirms those dishes can be used.
+5. **Argument shorts:** all five are GO. On 2026-12-11 Lejohn approved all New Orleans food culture for content (Approvals log; series bible updated). No short presents a classic dish as his own recipe.
 6. **Amazon affiliate tag:** Chat recommends checking the Store ID in the Associates account before Koda changes the live site. On Lejohn's queue.
 
 ---
@@ -223,7 +223,7 @@ Format: 30–45 seconds, vertical, one question followed by one clear answer. Th
 
 For all five: put the question on screen immediately, let Baron deliver the answer, and finish with a concise audience prompt. Keep the tagline on screen, not in Baron's spoken dialogue.
 
-### Short 1 — GO candidate — Jambalaya vs. Gumbo
+### Short 1 — GO — Jambalaya vs. Gumbo
 
 YouTube title: Jambalaya vs. Gumbo: Which One Wins?
 
@@ -243,7 +243,7 @@ Captions
 
 \- Facebook: It's a Louisiana debate worth having: jambalaya or gumbo? Baron makes his case. What would you choose? AI-generated media disclosure: This video contains AI-generated media. https://bayoubeauxllc.com/ #Jambalaya #Gumbo #NewOrleansFood #LouisianaCuisine #BaronVieux #CulinaryCrescendo #FoodStories #FoodDebate
 
-### Short 2 — GO candidate — Gumbo vs. Étouffée
+### Short 2 — GO — Gumbo vs. Étouffée
 
 YouTube title: Gumbo vs. Étouffée: What's the Difference?
 
@@ -263,7 +263,7 @@ Captions
 
 \- Facebook: Gumbo or étouffée? Both belong in the Louisiana conversation, but they bring different things to the table. Which do you reach for? AI-generated media disclosure: This video contains AI-generated media. https://bayoubeauxllc.com/ #Gumbo #Etouffee #LouisianaFood #NewOrleansFood #BaronVieux #CulinaryCrescendo #FoodStories #FoodDebate
 
-### Short 3 — HOLD (dishes not on the confirmed list; needs Lejohn) — Po'boy vs. Muffuletta
+### Short 3 — GO (approved 2026-12-11) — Po'boy vs. Muffuletta
 
 YouTube title: Po'boy vs. Muffuletta: New Orleans Sandwich Debate
 
@@ -283,7 +283,7 @@ Captions
 
 \- Facebook: The New Orleans sandwich debate: po'boy or muffuletta? Baron makes his case, but the final vote belongs to the table. AI-generated media disclosure: This video contains AI-generated media. https://bayoubeauxllc.com/ #PoBoy #Muffuletta #NewOrleansFood #LouisianaCuisine #BaronVieux #FoodStories #FoodDebate
 
-### Short 4 — HOLD (dishes not on the confirmed list; needs Lejohn) — Red Beans & Rice vs. Jambalaya
+### Short 4 — GO (approved 2026-12-11) — Red Beans & Rice vs. Jambalaya
 
 YouTube title: Red Beans & Rice vs. Jambalaya: Pick Your Side
 
@@ -303,7 +303,7 @@ Captions
 
 \- Facebook: Which dish wins the comfort-food debate: red beans and rice or jambalaya? Baron has a clear answer. What's yours? AI-generated media disclosure: This video contains AI-generated media. https://bayoubeauxllc.com/ #RedBeansAndRice #Jambalaya #NewOrleansFood #LouisianaCooking #BaronVieux #FoodStories #FoodDebate
 
-### Short 5 — HOLD (dishes not on the confirmed list; needs Lejohn) — Beignet vs. King Cake
+### Short 5 — GO (approved 2026-12-11) — Beignet vs. King Cake
 
 YouTube title: Beignet vs. King Cake: New Orleans Sweet Showdown
 
