@@ -318,6 +318,7 @@ The restaurant where Baron is currently sous chef under Melpomene. French Quarte
 
 ### Bayouboujee (future in prequel — built in Book 1)
 **Real-world note:** The author operates Bayou Boujee Seafood in real life. Baron's restaurant is the fictional translation of that reality.
+- **Real-life wording (confirmed 2026-12-12 from the business's IRS EIN notice, kept in Lejohn's Drive):** the legal entity is Bayou Boujee LLC (2021). In real-life copy, Lejohn "helped build and run Bayou Boujee"; its founder conceived it and was the chef; he handled business setup, licensing, accounting, operations and customer service. Never name the founder publicly, never use "Olivia" for a real person, and never call Lejohn owner, co-owner or co-founder.
 - **Signature dishes are the author's own (confirmed by Lejohn, 2026-10-18):** Scarlet Redfish, Gulf Remedy, Scarlet Elixir, Roe Velvet, the Zero-Proof Potions menu, and the dark roux gumbo and jambalaya from the Baron Vieux cooking series. Only these, plus any future dish Lejohn confirms as his, may appear in the books, posts, scripts, or videos. The real-world Bayou Boujee recipe collection ("Bayouboujee Bible" in Drive) is not the author's work and is not used anywhere in this series.
 - **Zero-Proof Potions** — the mocktail menu. Signature offering alongside the food.
 - **Live music stage** inside — food and music as one experience, the adult version of what Kaldi's was.
