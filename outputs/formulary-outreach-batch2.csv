@@ -1,7 +1,26 @@
 business,email,greeting,status,thread_id,date
-Tanjariné Kitchen,info@tanjarinekitchen.com,Dazzle,NOT SENT (blocked; awaiting Lejohn),,2026-12-12
-The Munch Factory,themunchfactory@gmail.com,Jordan and Alexis,NOT SENT (blocked; awaiting Lejohn),,2026-12-12
+Tanjariné Kitchen,info@tanjarinekitchen.com,Dazzle,SENT first touch,1a268eda35cc8709,2026-12-12
+The Munch Factory,themunchfactory@gmail.com,Jordan and Alexis,SENT first touch,1a268eda78414253,2026-12-12
 Lucy Boone Ice Cream,abby@lucybooneicecream.com,Abby and Aaron,SENT first touch,1a268e9702454bae,2026-12-12
 Witches Brew Coffee Co.,brew@witchesbrew.co,Deanna and Paul,SENT first touch,1a268e98e3fa3ef0,2026-12-12
 Charmant,info@charmantnola.com,Chris and Bonnie,SENT first touch,1a268e9aecabb71b,2026-12-12
 Congregation Coffee Roasters,hello@congregationcoffee.com,Patrick,SENT first touch,1a268e9b596ad1ab,2026-12-12
+Biscuits & Buns,biscuitsandbuns4337@gmail.com,Austin,SENT first touch,1a268f1946bb7dda,2026-12-12
+Espíritu Mezcalería,espiritunola@gmail.com,Haley and Grant,SENT first touch,1a268f19b338d0e4,2026-12-12
+Succotash,succotashnola@gmail.com,Chef K,SENT first touch,1a268f1a0a5b0d56,2026-12-12
+Saint Claire,hello@saintclaire.me,Cassi and Melissa,SENT first touch,1a268f1ade4c7f07,2026-12-12
+Kira Omakase,info@kiranola.com,Chef Yoshi,SENT first touch,1a268f1b88caa47d,2026-12-12
+Tatlo,contact@tatlo.co,Chef Cristina,SENT first touch,1a268f1ce4f86007,2026-12-12
+Pigeon & Whale,garrettbiven@gmail.com,Garrett,SENT first touch,1a268f1dbc6c4814,2026-12-12
+The NOLA Chuck Wagon,chefchuck@thenolachuckwagon.com,Chef Chuck,SENT first touch,1a268f1ee0b5be3f,2026-12-12
+Southern Hospitality Catering,julie@southernhospitalitycatering.com,Julie,SENT first touch,1a268f1ff32c68dc,2026-12-12
+Rommel's Catering,info@rommelscatering.com,Rommel and Rex,SENT first touch,1a268f21588c65b6,2026-12-12
+Felipe's Taqueria,operations@felipestaqueria.com,Felipe's team,SENT first touch,1a268f21fa7caede,2026-12-12
+Liuzza's by the Track,liuzzasbythetrack@gmail.com,Liuzza's by the Track team,SENT first touch,1a268f23dc2ff6a4,2026-12-12
+Junebug,hello@junebugnola.com,,DROPPED (restaurant group; poor Co-Pilot fit),,2026-12-12
+Charlotte's,hello@charlottesnola.com,,DROPPED (Copper Vine group),,2026-12-12
+Meril,custserv.meril@emerillagasse.com,,DROPPED (Emeril Lagasse group),,2026-12-12
+Tujague's,info@tujagues.com,,DROPPED (170-year institution; poor fit),,2026-12-12
+GW Fins,rhegan@gwfins.com,,DROPPED (established fine dining),,2026-12-12
+Restaurant August,info@restaurantaugust.com,,DROPPED (established fine dining),,2026-12-12
+Cochon,hellocochon@linkrestaurantgroup.com,,DROPPED (Link Restaurant Group),,2026-12-12
