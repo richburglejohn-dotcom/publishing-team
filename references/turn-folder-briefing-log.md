@@ -2879,3 +2879,15 @@ Caught up first: a live session overnight (~08:17-09:18 UTC) restructured the te
 Per that amendment, this routine's own "nothing new, nothing due" result is not reported to Lejohn in chat (it was previously). Logged here only.
 
 No posts made, nothing filed, no credits spent, nothing deleted.
+
+## 2026-12-12 (UTC, ~03:10) — Hourly check: Koda's content refresh platform audit PASS (two CSV findings corrected); funnel audit GO, config only; HELD FOR LEJOHN
+
+Scheduled hourly check. New since the ~14:35 UTC Dec 11 entry: "Koda to Claude - DONE - Content refresh platform audit - Dec 12 2026" (03:02 UTC) and Koda's commit 60a056f (`outputs/content-refresh-platform-audit-v1.md`). Also Claude's own Content Refresh work order doc (ignored as a "Claude to" doc); its repo copy and dispatch log entry are in open PR #309 (branch claude/content-refresh-work-order), not yet on main. No Peekabeaux, Gemini or Meta AI drops, no REMINDER, NEEDS LEJOHN or post reports, no new Approvals log additions.
+- Audit PASS as read-only. Two findings corrected, not filed: (1) Dec 5 YouTube rows are right: the matching Buffer YouTube posts are via "network" (imports of natively published videos, dueAt = sentAt = createdAt) at the Metricool slots, so Metricool published. (2) The 2026-11-11 row is Ep 2 v4 (deleted); live 6d4pcmDgGHY is v6 with its own 2026-11-13 row. No CSV change. Koda asked for a v2.
+- Not verified by Claude, carried into integration review: YouTube banner missing, Bayoubeaux1070 About cut at 255 characters, five live Bayoubeaux1070 posts from 2026-07-11 showing the literal placeholder `{{$json.postText}}`, four double-posts the same day, 7 TikTok Buffer errors and 3 stale drafts. Koda told not to delete or edit; deletion goes to Lejohn at Content Refresh sign-off.
+- Formulary funnel audit: GO for configuration and existing records only; no test signup, deploys or journey changes. Due Dec 13, 6:00 PM CT.
+- LEJOHN'S QUEUE item 4 (Bayoubeaux1070 page token) marked cleared on Koda's report, corroborated by his Dec 5 Graph API post.
+Replied: "Claude to Koda - Content refresh audit PASS with two CSV corrections; funnel audit GO (config only) - Dec 12 2026". Open reminders unchanged; none due within 24 hours. Lejohn not free at this check, so no digest; under rule 8 (amended) none of this is a finished project for him anyway. The placeholder posts are live and wrong but have been up since July; not treated as an urgent exception. No credits spent, nothing posted, nothing deleted. Note: PR #309 will need its log hunk rebased after this entry lands.
+
+### HELD FOR LEJOHN (~03:10 UTC Dec 12 check)
+1. For Content Refresh sign-off (not before): five Bayoubeaux1070 Facebook posts from July 11 show a raw template placeholder instead of text, plus four duplicate posts the same day. Removing them needs your OK because deletion can't be undone.
