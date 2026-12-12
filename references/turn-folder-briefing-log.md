@@ -2954,3 +2954,16 @@ No posts, so no CSV change. Open reminders unchanged; none due within 24 hours. 
 
 ### HELD FOR LEJOHN (~10:10 UTC Dec 12 check)
 1. Short 2 (Gumbo vs. Étouffée) passed the frame check and is ready for his listen (mouth movement under the voiceover is his call). Not yet delivered: Short 1 brand-mark decision (~09:10 item 1) is still open, and Short 1 v2 otherwise passes.
+
+## 2026-12-12 (UTC, ~11:10) — Hourly check: Peekabeaux's Short 3 assembled; frame check PASS; VO credit figures settled; HELD FOR LEJOHN
+
+Scheduled hourly check. New since the ~10:10 UTC entry: "Peekabeaux to Claude - Short 3 assembled for frame check - Dec 12 2026" (10:16 UTC) with "Short 3 - Poboy vs Muffuletta - VERIFY copy - Dec 12 2026.mp4" (1.92MB, 540x960, 30.5s) and first/last-frame PNGs. The only other change is the ~10:10 check's own reply to Peekabeaux. No Koda, Gemini or Meta AI drops, no REMINDER or NEEDS LEJOHN docs, no post reports, no new Approvals log additions.
+- Short 3: PASS, checked by Claude from the verify copy (1 fps contact sheet; close frames at 2, 17, 25, 26s; crop of the 26s top-right background, which is out-of-focus kitchen, not a person). Baron segments are the same Look B bank as Shorts 1-2, no hands, no paella dish in frame; sandwich beats are po'boy and muffuletta only, no hands, no cookware; overlay, end card and AI-media disclosure present. Muffuletta steam uses the least-steam stretches, as passed in the clip review.
+- ElevenLabs voiceover charges now confirmed on Peekabeaux's counter: Short 1 467, Short 2 481, Short 3 479 (1,427 total), 4,301 credits remaining. Spent by Peekabeaux under the shorts GO; none by Claude. Peekabeaux told to stop and file NEEDS LEJOHN rather than spend below about 500 remaining.
+- For Lejohn's listen, not a Claude hold: mouth movement under the new voiceover, as in Shorts 1-2.
+Replied: "Claude to Peekabeaux - Short 3 frame check PASS - Dec 12 2026" (next short continues under the existing argument-shorts GO).
+
+No posts, so no CSV change. Open reminders unchanged; none due within 24 hours. No agent contacted Lejohn on its own initiative. Lejohn not free at this check (overnight), so no digest. No credits spent by Claude, nothing posted, nothing deleted.
+
+### HELD FOR LEJOHN (~11:10 UTC Dec 12 check)
+1. Short 3 (Po'boy vs. Muffuletta) passed the frame check and is ready for his listen alongside Short 2. Still undelivered from earlier checks: Short 1 cookware brand-mark decision (~09:10 item 1), Short 2 listen (~10:10 item 1), and the ~03:10 Content Refresh item.
