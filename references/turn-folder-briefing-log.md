@@ -2879,3 +2879,10 @@ Caught up first: a live session overnight (~08:17-09:18 UTC) restructured the te
 Per that amendment, this routine's own "nothing new, nothing due" result is not reported to Lejohn in chat (it was previously). Logged here only.
 
 No posts made, nothing filed, no credits spent, nothing deleted.
+
+## 2026-12-12 (UTC, ~02:57) — Content Refresh work order received and dispatched
+
+Lejohn handed Claude the "FuturIQ / Baron Vieux Content Refresh - Team Work Order, December 2026". Committed verbatim as `references/content-refresh-work-order-2026-12.md`. Turn folder checked: nothing new from Koda, Peekabeaux, Gemini or Meta AI since the 09:18 UTC Dec 11 Claude docs.
+- Dispatched: "Claude to Koda and Peekabeaux - Content Refresh work order (FuturIQ / Baron Vieux) - Koda audit first - Dec 11 2026" (Drive 1TonjmvxLKNHhZZkSo547DWBn_mH_xWJazYY-R4y1Aoc). Koda's read-only platform audit goes first; Peekabeaux's creative package follows the editorial direction; ChatGPT's editorial package waits on the audit (Chrome relay to Chat was offline this session).
+- Same session: five collaboration pitches sent from Lejohn's Gmail (Market Umbrella, NOCHI, WWNO for Where Y'Eat, Garden District Book Shop, St. Roch Market via info@strochmarket.com). One-to-one correspondence, so no CSV row. Bayouboujee follow-ups for the first four are scheduled for Dec 22, 9:17 AM CT, skipping anyone who has replied.
+No posts, no profile changes, no credits spent, nothing deleted.
