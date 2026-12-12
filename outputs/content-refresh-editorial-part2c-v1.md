@@ -4,7 +4,7 @@
 ## Claude checks and decisions
 1. All four Wednesday quotes were checked word for word against `outputs/Scarlet_Foundation_FULL_DRAFT_v1.md`. All four are exact (the Dec 30 line is l. 964).
 2. **Wednesday link changed from the homepage to The Scarlet Foundation on Amazon** (https://www.amazon.com/dp/B0H88D3H58). The quote comes from that book, so the link goes straight to where it can be bought (revenue priority).
-3. Each Wednesday post needs a quote-card image (static, 1080x1350, matching `outputs/baron-vieux-resilience-poem-card-v2.png`). Assigned to Peekabeaux; no generation credits needed.
+3. Wednesday quote cards are done (Claude, 1080x1350, built from the prequel cover art, no credits): `outputs/wednesday-quote-card-2026-12-16-attention-v1.png`, `-2026-12-23-reading-the-room-v1.png`, `-2026-12-30-quiet-under-pressure-v1.png`, `-2027-01-06-belonging-v1.png`.
 4. "Formulary Method" matches the wording on the live Formulary page. OK.
 5. Thursday FuturIQ: Instagram futuriqpublishing and Bayoubeaux1070 Facebook are posted by their owners (Claude, Koda). TikTok @futur.iq is staged by Koda and published by Lejohn by hand.
 6. Book 1 quotes can join the rotation in a later cycle (`outputs/Symphony_of_Love_Book1_FULL.docx` is in the repo).
