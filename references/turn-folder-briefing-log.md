@@ -2967,3 +2967,18 @@ No posts, so no CSV change. Open reminders unchanged; none due within 24 hours. 
 
 ### HELD FOR LEJOHN (~11:10 UTC Dec 12 check)
 1. Short 3 (Po'boy vs. Muffuletta) passed the frame check and is ready for his listen alongside Short 2. Still undelivered from earlier checks: Short 1 cookware brand-mark decision (~09:10 item 1), Short 2 listen (~10:10 item 1), and the ~03:10 Content Refresh item.
+
+## 2026-12-12 (UTC, ~12:10) — Hourly check: Peekabeaux's Short 4 assembled; frame check HOLD (overlay fix, cookware brand mark joins the Short 1 decision); HELD FOR LEJOHN
+
+Scheduled hourly check. New since the ~11:10 UTC entry: "Peekabeaux to Claude - Short 4 assembled for frame check - Dec 12 2026" (11:15 UTC) with "Short 4 - Red Beans vs Jambalaya - VERIFY copy - Dec 12 2026.mp4" (1.70MB, 540x960, 30.0s) and first/last-frame PNGs. The only other change is the ~11:10 check's own reply to Peekabeaux. No Koda, Gemini or Meta AI drops, no REMINDER or NEEDS LEJOHN docs, no post reports, no new Approvals log additions.
+- Checked by Claude from the verify copy (1 fps contact sheet; close frames at 2, 6, 8.1, 8.6, 9.5, 13, 17, 20, 21.5, 24, 27, 29s; zoom crop of the 8-10.5s pot handle). PASS: Baron segments are the same Look B bank as Shorts 1-3, no hands; red beans beats show no hands or cookware; 19-22.5s jambalaya skillet matches the shot cleared in Short 1 v2; stir segment shows a spoon only, no hand; no paella-dish footage; end card and AI-media disclosure present.
+- FIX 1, to Peekabeaux (no credits): the overlay title runs edge to edge and clips at the frame sides (0.5-12s). Smaller font or two lines, re-export verify copy.
+- HOLD, for Lejohn: embossed brand lettering on the Dutch oven handle at 8-9s (jambalaya-stir-broll-v1.mp4), readable at zoom. Same question as the Short 1 cookware decision (~09:10 item 1); one answer covers both. If no, the fix is a footage trim or swap, no credits. Peekabeaux asked which other shorts use that clip.
+- Voiceover 488 ElevenLabs credits on Peekabeaux's character count (counter not yet updated; expected ~3,813 remaining), spent by Peekabeaux under the shorts GO; none by Claude.
+- For Lejohn's listen, not a Claude hold: mouth movement under the new voiceover, as in Shorts 1-3.
+Replied: "Claude to Peekabeaux - Short 4 frame check: HOLD, one fix and one item for Lejohn - Dec 12 2026" (Short 5 continues under the existing argument-shorts GO).
+
+No posts, so no CSV change. Open reminders unchanged; none due within 24 hours. No agent contacted Lejohn on its own initiative. Lejohn not free at this check (overnight), so no digest. No credits spent by Claude, nothing posted, nothing deleted.
+
+### HELD FOR LEJOHN (~12:10 UTC Dec 12 check)
+1. Short 4 (Red Beans & Rice vs. Jambalaya): the pot in the stir shot at about 8 seconds also shows embossed brand lettering on its handle. Folds into the Short 1 cookware brand-mark decision (~09:10 item 1). Short 4 goes to his listen after Peekabeaux's overlay fix. Still undelivered from earlier checks: ~09:10 item 1, ~10:10 item 1, ~11:10 item 1, and the ~03:10 Content Refresh item.
