@@ -2886,3 +2886,7 @@ Lejohn handed Claude the "FuturIQ / Baron Vieux Content Refresh - Team Work Orde
 - Dispatched: "Claude to Koda and Peekabeaux - Content Refresh work order (FuturIQ / Baron Vieux) - Koda audit first - Dec 11 2026" (Drive 1TonjmvxLKNHhZZkSo547DWBn_mH_xWJazYY-R4y1Aoc). Koda's read-only platform audit goes first; Peekabeaux's creative package follows the editorial direction; ChatGPT's editorial package waits on the audit (Chrome relay to Chat was offline this session).
 - Same session: five collaboration pitches sent from Lejohn's Gmail (Market Umbrella, NOCHI, WWNO for Where Y'Eat, Garden District Book Shop, St. Roch Market via info@strochmarket.com). One-to-one correspondence, so no CSV row. Bayouboujee follow-ups for the first four are scheduled for Dec 22, 9:17 AM CT, skipping anyone who has replied.
 No posts, no profile changes, no credits spent, nothing deleted.
+
+## 2026-12-12 (UTC, ~05:19) — Live check: Peekabeaux prompts for argument shorts 1-5, GO with changes
+
+New since ~05:05 UTC: "Peekabeaux to Claude - PROMPTS FOR GO - Argument shorts 1-5 - Dec 12 2026". Prompts passed the standing-rules check. Replied "Claude to Peekabeaux - GO with changes - Argument shorts 1-5 (reuse footage, 10 clips not 20, Clone Set v1 voice)": voice is Clone Set v1, not the podcast voice; one reusable bank of 4 Baron clips; jambalaya and gumbo cut from existing footage; 6 new dish clips; Baron bank and étouffée go first so Shorts 1-2 make Dec 15 and 18. No posts, no CSV change, no credits spent by Claude.
