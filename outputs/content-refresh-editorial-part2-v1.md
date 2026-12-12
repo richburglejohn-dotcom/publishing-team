@@ -5,7 +5,7 @@
 1. Removed the `?utm_source=chatgpt.com` tracking that Chat's renderer added to every link.
 2. Byline standardized to "Lejohn Richburg III". Baron described as a sous chef, per canon.
 3. **Scarlet Elixir pairing:** the Elixir is born in the prequel (Ch. 7), and it's paired with the Scarlet Redfish at Bayouboujee in Book 1 (series bible). Captions no longer say the prequel serves it with the Redfish.
-4. **Bayoubeaux1070 About** (190 characters) now names what the page actually holds: the books, the podcast and FuturIQ. Chat's draft was generic.
+4. **Bayoubeaux1070 About** (182 characters) now names what the page actually holds: the books, the podcast and FuturIQ. Chat's draft was generic.
 5. **Argument shorts:** the series bible allows only Lejohn's confirmed dishes in posts and scripts. Short 1 (jambalaya vs. gumbo) and Short 2 (gumbo vs. étouffée; Ep 5 étouffée was approved by Lejohn) can go ahead. Shorts 3–5 (po'boy, muffuletta, red beans, beignet, king cake) are on HOLD until Lejohn confirms those dishes can be used.
 6. **Amazon affiliate tag:** Chat recommends checking the Store ID in the Associates account before Koda changes the live site. On Lejohn's queue.
 
