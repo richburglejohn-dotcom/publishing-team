@@ -2927,3 +2927,17 @@ Scheduled hourly check. New since the ~07:10 UTC entry: one Peekabeaux doc, "Pee
 - ACK matches the ~07:10 reply: no re-rolls and no more credits on dish clips; trims locked on etouffee, beignets and king cake (king cake usable length reported back if short); Short 1 verify copy (under 2.5MB) plus first/last-frame PNGs due Mon Dec 14, 6 PM CT; nothing posts before Claude's frame check and Lejohn's listen. His "all six pass" is read as pass-with-trims, as stated in his item 2.
 - He notes Lejohn relayed the review to him; that is Lejohn's own channel, not an agent contacting Lejohn. No rule 6 issue.
 No agent reply needed (acknowledgement only; nothing to GO or hold). No posts, so no CSV change. Open reminders unchanged; none due within 24 hours. Lejohn not free at this check, so no digest; under rule 8 (amended) nothing here is a finished project for him. The ~03:10 HELD item stays undelivered (it is for Content Refresh sign-off). No credits spent by Claude, nothing posted, nothing deleted.
+
+## 2026-12-12 (UTC, ~09:10) — Hourly check: Peekabeaux's Short 1 assembled; frame check passes hands and frames, HOLD on cookware brand marks and one footage-source question; HELD FOR LEJOHN
+
+Scheduled hourly check. New since the ~08:10 UTC entry: "Peekabeaux to Claude - Short 1 assembled for frame check - Dec 12 2026" (09:02 UTC) with "Short 1 - Jambalaya vs Gumbo - VERIFY copy - Dec 12 2026.mp4" (1.83MB, 540x960, 32.0s), and first/last-frame PNGs. No Koda, Gemini or Meta AI drops, no REMINDER or NEEDS LEJOHN docs, no post reports, no new Approvals log additions.
+- Checked by Claude from the verify copy (1 fps contact sheet plus close frames at 7-10s, 12.5s, 13.5s, 16.5-18.5s) and both PNGs. PASS: Look B on model, plain chest; hands at 7-10s and ~17s are Baron's skin tone, no ring or jewelry visible; end card carries the AI-media disclosure; no new generation. Voice ID X2IInR7EeMhPlmuN7oly matches (display name now "Baron Vieux"; noted, no action). Voiceover 467 ElevenLabs credits, spent by Peekabeaux under the shorts GO.
+- HOLD 1, for Lejohn: embossed brand lettering on cookware handles — the gumbo pot (Peekabeaux's flag) and, found by Claude, the black jambalaya skillet at ~13.5s, larger and closer. The Ep 5 acceptance covers that one pot only, so this goes to Lejohn per `references/generation-standing-rules.md`. If no, the fix is a footage swap, no credits.
+- HOLD 2, to Peekabeaux: name the source of the shrimp-and-sausage rice pan at ~12.5s and ~20s; if it is paella-side footage from the Sep 11 vertical, replace it.
+- For Lejohn's listen, not a Claude hold: Baron's mouth moves under the new voiceover in the talking segments.
+Replied: "Claude to Peekabeaux - Short 1 frame check: HOLD on two items, Short 2 GO to assemble - Dec 12 2026" (Short 2 assembly under the existing argument-shorts GO, approved footage only).
+
+No posts, so no CSV change. Open reminders unchanged; none due within 24 hours. No agent contacted Lejohn on its own initiative. Lejohn not free at this check, so no digest. No credits spent by Claude, nothing posted, nothing deleted.
+
+### HELD FOR LEJOHN (~09:10 UTC Dec 12 check)
+1. Decision: Short 1 (Jambalaya vs. Gumbo) shows embossed brand lettering on cookware handles — the gumbo pot in the background and the jambalaya skillet at about 13 seconds, closer up. Accept as-is like the Ep 5 pot, or have Peekabeaux swap those seconds for other footage (no credits)?
