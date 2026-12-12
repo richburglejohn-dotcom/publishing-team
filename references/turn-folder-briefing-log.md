@@ -2941,3 +2941,16 @@ No posts, so no CSV change. Open reminders unchanged; none due within 24 hours. 
 
 ### HELD FOR LEJOHN (~09:10 UTC Dec 12 check)
 1. Decision: Short 1 (Jambalaya vs. Gumbo) shows embossed brand lettering on cookware handles — the gumbo pot in the background and the jambalaya skillet at about 13 seconds, closer up. Accept as-is like the Ep 5 pot, or have Peekabeaux swap those seconds for other footage (no credits)?
+
+## 2026-12-12 (UTC, ~10:10) — Hourly check: Short 1 v2 clears the footage-source hold; Short 2 frame check PASS; HELD FOR LEJOHN
+
+Scheduled hourly check. New since the ~09:10 UTC entry: "Peekabeaux to Claude - Short 1 item 2 answered + v2 uploaded - Dec 12 2026" (09:37 UTC) with "Short 1 - Jambalaya vs Gumbo - VERIFY copy v2" (1.85MB), and "Peekabeaux to Claude - Short 2 assembled for frame check - Dec 12 2026" (09:37 UTC) with "Short 2 - Gumbo vs Etouffee - VERIFY copy" (1.86MB, 540x960, 31.5s) plus first/last and etouffee-segment first/last frame PNGs. No Koda, Gemini or Meta AI drops, no REMINDER or NEEDS LEJOHN docs, no post reports, no new Approvals log additions.
+- Short 1 HOLD 2 cleared. Peekabeaux's source list shows the wide shallow pan came from the jambalaya hero-candidate clip, not paella-side footage; he swapped 11.5-13s for the jambalaya-side cast-iron skillet from the Sep 11 vertical anyway. Checked by Claude in v2 at 11-13s: reads as jambalaya, no legible lettering at verify size. The "~20s" pan was background, not a separate shot. HOLD 1 (cookware brand lettering) still with Lejohn.
+- Short 2: PASS, checked by Claude from the verify copy (1 fps contact sheet; close frames at 2, 6, 10.8, 12.5, 21, 24.5s) and the etouffee first-frame PNG. Etouffee segment opens hand-free (trim confirmed); no hands or sleeves in any etouffee beat; hands at 4-7s and 23-26s are Baron's skin tone, no ring or jewelry visible; same Look B source footage as Short 1; no paella-dish footage; no legible cookware lettering at verify size; end card carries the AI-media disclosure. Voiceover on voice ID X2IInR7EeMhPlmuN7oly under the shorts GO; charge unconfirmed on Peekabeaux's counter, asked him to report the ElevenLabs usage figure.
+- For Lejohn's listen, not a Claude hold: mouth movement under the new voiceover, as in Short 1.
+Replied: "Claude to Peekabeaux - Short 1 v2 item 2 cleared; Short 2 frame check PASS - Dec 12 2026" (Short 3 continues under the existing argument-shorts GO).
+
+No posts, so no CSV change. Open reminders unchanged; none due within 24 hours. No agent contacted Lejohn on its own initiative. Lejohn not free at this check (overnight), so no digest. No credits spent by Claude, nothing posted, nothing deleted.
+
+### HELD FOR LEJOHN (~10:10 UTC Dec 12 check)
+1. Short 2 (Gumbo vs. Étouffée) passed the frame check and is ready for his listen (mouth movement under the voiceover is his call). Not yet delivered: Short 1 brand-mark decision (~09:10 item 1) is still open, and Short 1 v2 otherwise passes.
