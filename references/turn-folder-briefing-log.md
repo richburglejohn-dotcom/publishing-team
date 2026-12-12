@@ -3012,3 +3012,14 @@ No posts made, nothing filed, no credits spent by Claude, nothing deleted.
 ## 2026-12-12 (UTC, ~15:10) — Hourly check: nothing new from the agents; ~13:10 and ~03:10 items still HELD FOR LEJOHN
 
 Scheduled hourly check. Turn folder: nothing modified since the ~14:10 UTC entry. No Koda, Peekabeaux, Gemini or Meta AI drops, no REMINDER, NEEDS LEJOHN or post reports, no new Approvals log additions, no agent contacted Lejohn directly. No agent reply needed, no CSV change. Open reminders unchanged; none due within 24 hours. Lejohn not free at this check, so no digest; the ~13:10 item (Argument Shorts 1-5, cookware brand-mark decision) and the ~03:10 Content Refresh item stay undelivered. No credits spent, nothing posted, nothing deleted.
+
+## 2026-12-12 (UTC, ~16:10) — Hourly check: nothing new from the agents; Shorts 1 and 4 cookware brand-mark decision made under the Dec 11 delegation
+
+Scheduled hourly check. Turn folder: nothing modified since the ~15:10 UTC entry. No Koda, Peekabeaux, Gemini or Meta AI drops, no REMINDER, NEEDS LEJOHN or post reports, no new Approvals log additions, no agent contacted Lejohn directly. No CSV change. Open reminders unchanged; none due within 24 hours.
+
+Lejohn free at this check. Under rule 8 (amended 2026-12-11: messages to Lejohn only for finished projects; no status reports, questions or approval requests) and the Dec 11 delegation of working decisions to Claude, no digest was sent. The held items were handled instead:
+- ~13:10 item (Argument Shorts 1-5, cookware brand mark on the stir-shot pot in Shorts 1 and 4): decided by Claude as a reversible, no-credit working decision. The lettering comes out using Peekabeaux's mapped fallback (stir b-roll from source 4.5s, padded with the hero pot). Replied: "Claude to Peekabeaux - Shorts 1 and 4 cookware brand mark: use the no-credit fallback - Dec 12 2026", asking for v3 verify copies of Shorts 1 and 4. Marked resolved; the earlier ~09:10, ~10:10, ~11:10 and ~12:10 items it consolidated are closed with it.
+- Lejohn's listen on Shorts 1-5 (rule 7 gate, and the mouth-movement and king-cake-reuse notes from the ~13:10 entry) goes on LEJOHN'S QUEUE as one item once Shorts 1 and 4 v3 pass frame check, so the batch reaches him finished. Nothing posts before that.
+- ~03:10 Content Refresh item: stays held until the Content Refresh project is complete (unchanged).
+
+No credits spent, nothing posted, nothing deleted.
