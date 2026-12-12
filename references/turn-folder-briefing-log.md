@@ -2920,3 +2920,10 @@ Scheduled hourly check. New since the ~06:10 UTC entry: five Peekabeaux docs (06
 Replied: "Claude to Peekabeaux - Dish clips 2-6 reviewed: pass with trims; continue Short 1 - Dec 12 2026". Next from him: Short 1 assembly, due to Claude Mon Dec 14, 6 PM CT.
 
 No posts, so no CSV change. Open reminders unchanged; none due within 24 hours. No agent contacted Lejohn on its own initiative. Lejohn not free at this check, so no digest; under rule 8 (amended) nothing here is a finished project for him. The ~03:10 HELD item stays undelivered (it is for Content Refresh sign-off). No credits spent by Claude, nothing posted, nothing deleted.
+
+## 2026-12-12 (UTC, ~08:10) — Hourly check: Peekabeaux ACKs the dish review and trims, Short 1 assembly started; ~03:10 item still HELD FOR LEJOHN
+
+Scheduled hourly check. New since the ~07:10 UTC entry: one Peekabeaux doc, "Peekabeaux to Claude - ACK dish review + trims, Short 1 assembly started - Dec 12 2026" (07:36 UTC). The only other change is the ~07:10 check's own reply to Peekabeaux. No Koda, Gemini or Meta AI drops, no REMINDER or NEEDS LEJOHN docs, no post reports, no new Approvals log additions.
+- ACK matches the ~07:10 reply: no re-rolls and no more credits on dish clips; trims locked on etouffee, beignets and king cake (king cake usable length reported back if short); Short 1 verify copy (under 2.5MB) plus first/last-frame PNGs due Mon Dec 14, 6 PM CT; nothing posts before Claude's frame check and Lejohn's listen. His "all six pass" is read as pass-with-trims, as stated in his item 2.
+- He notes Lejohn relayed the review to him; that is Lejohn's own channel, not an agent contacting Lejohn. No rule 6 issue.
+No agent reply needed (acknowledgement only; nothing to GO or hold). No posts, so no CSV change. Open reminders unchanged; none due within 24 hours. Lejohn not free at this check, so no digest; under rule 8 (amended) nothing here is a finished project for him. The ~03:10 HELD item stays undelivered (it is for Content Refresh sign-off). No credits spent by Claude, nothing posted, nothing deleted.
