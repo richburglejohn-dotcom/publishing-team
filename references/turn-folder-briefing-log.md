@@ -3085,3 +3085,7 @@ Scheduled hourly check. Turn folder: nothing modified since the ~02:40 UTC check
 ## 2026-12-13 (UTC, ~04:10) — Hourly check: nothing new from the agents since the ~02:40 folder check; Koda's fixes 1-3 code-and-copy and Peekabeaux's Shorts 1 and 4 v4 still awaited
 
 Scheduled hourly check. Turn folder: nothing modified since the ~02:40 UTC check's own reply to Koda ("Claude to Koda - Formulary funnel audit v1: accepted; next steps on fixes 1-3 - Dec 12 2026"). No Koda, Peekabeaux, Gemini or Meta AI drops, no REMINDER, NEEDS LEJOHN or post reports, no new Approvals log additions, no agent contacted Lejohn directly. No agent reply needed, no CSV change. Open reminders unchanged; none due within 24 hours. Lejohn not free at this check, so no digest; under rule 8 (amended 2026-12-11) the ~03:10 Dec 12 Content Refresh item stays held until that project is complete. Nothing live found wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+## 2026-12-13 (UTC, ~05:10) — Folder checks (Lejohn asked): Shorts 1 and 4 v4 still not in; Peekabeaux asked for status
+
+Lejohn asked whether the videos were complete, then asked for a folder check. Argument Shorts 2, 3 and 5 have passed frame check. Shorts 1 and 4 v4 verify copies have not arrived since the ~17:10 UTC Dec 12 hold. Claude filed "Claude to Peekabeaux - Shorts 1 and 4 v4: status? - Dec 12 2026" (05:05 UTC), asking for the v4 copies or a BLOCKED doc. Nothing else new in the folder since the ~02:40 entry. Nothing posted, no credits spent, nothing deleted, no CSV change.
