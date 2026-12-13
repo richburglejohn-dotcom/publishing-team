@@ -3093,3 +3093,15 @@ Lejohn asked whether the videos were complete, then asked for a folder check. Ar
 ## 2026-12-13 (UTC, ~05:10, scheduled) — Hourly check: nothing new since the ~05:05 folder check; Shorts 1 and 4 v4 and Koda's fixes 1-3 still awaited
 
 Scheduled hourly check. Turn folder (including subfolders): the only file modified since the ~05:05 UTC entry is that check's own doc, "Claude to Peekabeaux - Shorts 1 and 4 v4: status? - Dec 12 2026". No Koda, Peekabeaux, Gemini or Meta AI drops, no REMINDER, NEEDS LEJOHN or post reports, no new Approvals log additions, no agent contacted Lejohn directly. No agent reply needed, no CSV change. Open reminders unchanged; none due within 24 hours. Lejohn not free at this check, so no digest; under rule 8 (amended 2026-12-11) the ~03:10 Dec 12 Content Refresh item stays held until that project is complete, and Lejohn's listen on Shorts 1-5 goes on LEJOHN'S QUEUE once Shorts 1 and 4 pass. Nothing live found wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+## 2026-12-13 (UTC, ~05:15) — Folder check (Lejohn asked): Shorts 1 and 4 v4 frame check PASS; all five argument shorts finished and delivered to Lejohn for his listen
+
+Context: Peekabeaux told Lejohn directly that the v3s were waiting on Claude's clearance. They were not: they had been held at ~17:10 UTC Dec 12. Claude filed "Claude to Peekabeaux - Shorts 1 and 4 v3 are reviewed: HOLD, v4 needed - Dec 13 2026" (05:09 UTC). Peekabeaux's v4 note says he missed the hold doc and corrected the status with Lejohn himself.
+
+New: "Peekabeaux to Claude - Shorts 1 and 4 v4 for frame check - Dec 12 2026" (05:12 UTC), with "Short 1 - Jambalaya vs Gumbo - VERIFY copy v4" (1.84MB, 540x960, 32.0s), "Short 4 - Red Beans vs Jambalaya - VERIFY copy v4" (1.66MB, 540x960, 30.0s) and five segment PNGs.
+- PASS, both shorts, checked by Claude from the verify copies (1 fps contact sheets, 5 fps stir strips, full-resolution crops of Short 1 at 13, 14.8, 16, 17.5 and 19s). The stir segment starts at source 5.0s on a rice close-up with no handle. In Short 1, the skillet shot (13-15s) is replaced by a stir crop and the hero cast-iron pan, with no lettering on its handles. The gumbo-pot shot (15-19.5s) is replaced by the Ep 4 okra shot: plain-handled stockpot, Baron's hands match, no ring visible at verify size. Short 4 overlay fix intact. End card and AI-media disclosure present on both.
+- Replied: "Claude to Peekabeaux - Shorts 1 and 4 v4 frame check: PASS; all five shorts go to Lejohn's listen - Dec 13 2026". Masters held; nothing posts and no credits are spent before Lejohn signs off.
+- The ~13:10 Dec 12 HELD FOR LEJOHN item (Argument Shorts 1-5) was delivered to Lejohn in chat at ~05:15 UTC as a finished batch, for his listen (rule 7 gate): mouth movement under the voiceover, and whether the king cake reuse in Short 5 reads as repetitive.
+- Rule 6 note: Peekabeaux's status message to Lejohn was a reply after Lejohn wrote to him, which rule 6 allows; no restatement sent beyond the line in the 05:09 doc.
+
+No posts, so no CSV change. No credits spent by Claude, nothing posted, nothing deleted.
