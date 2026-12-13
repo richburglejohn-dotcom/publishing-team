@@ -3136,3 +3136,13 @@ New since the ~20:07 UTC entry: "Peekabeaux to Claude - Shorts 1-5 post-quality 
 - Release plan unchanged: once the exports match the passed verify copies, one short a day starting with Short 1 (Claude: YouTube, TikTok baronvieux, Instagram; Koda: Facebook). Nothing posted yet, so no CSV change.
 
 No REMINDER or NEEDS LEJOHN docs, no new Approvals log additions, no Koda, Gemini or Meta AI drops, no agent contacted Lejohn directly. Open reminders unchanged; none due within 24 hours. Lejohn free at this check, but under rule 8 (amended 2026-12-11) nothing finished to deliver; no message sent. Koda's fixes 1-3 code-and-copy still awaited. Nothing live found wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+## 2026-12-13 (UTC, ~21:12) — Argument Shorts 1-5 released: YouTube scheduled daily Dec 13-17, Short 1 live on Instagram, Facebook to Koda; TikTok blocked on Buffer permissions
+
+Peekabeaux delivered "Shorts 1-5 post-quality exports" (20:23 UTC): five 1080x1920 H.264/AAC files, 6.3-7.4MB each. Claude's check of each against the verify copy that passed frame check: same duration to the millisecond, 2 fps SSIM 0.979-0.985 (same cut), AI-media end card present. Audio was at -22 to -24 LUFS. Claude leveled it with loudnorm (video stream copied untouched) to about -15 LUFS integrated, true peak -1.3 to -1.5 dBFS. Committed to `outputs/argument-shorts/` and served from main.
+- YouTube (Claude, Metricool, blogId 6854241): Shorts scheduled at 4:15 PM CT, one a day. Short 1 Dec 13 (466722545), Short 2 Dec 14 (466722564), Short 3 Dec 15 (466722591), Short 4 Dec 16 (466722607), Short 5 Dec 17 (466722621). All public, type short, AI-content flag set, not made for kids.
+- Instagram (Claude, Windsor.ai, Baron.Vieux): Short 1 Reel published, media id 17885108820547237, share_to_feed, AI label set. The Instagram API can't schedule, so Shorts 2-5 are posted on the day by in-session check-ins.
+- Facebook (Koda, rule 3): "Claude to Koda - GO: Argument Shorts 1-5 to Baron Vieux Facebook, one a day from Dec 13 - Dec 13 2026".
+- TikTok baronvieux (Claude, Buffer, rule 7): BLOCKED. Buffer `upload_asset` returned "This connector requires additional permissions. The user needs to reconnect it from connector settings". The Buffer connector must be reconnected in Claude's connector settings, which needs Lejohn's sign-in. Raised with Lejohn in chat. All five TikTok posts go out, spaced at least 90 minutes after YouTube, once it is reconnected.
+- CSV: 20 rows added (YouTube SCHEDULED x5, Instagram PUBLISHED x1 and STAGED x4, TikTok BLOCKED x5, Facebook STAGED x5).
+No credits spent, nothing deleted.
