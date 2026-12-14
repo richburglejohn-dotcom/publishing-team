@@ -3207,3 +3207,15 @@ Scheduled hourly check. Turn folder (including subfolders): nothing modified sin
 ## 2026-12-14 (UTC, ~14:08) — Hourly check: nothing new from the agents since the ~13:08 check
 
 Scheduled hourly check. Turn folder (including subfolders): nothing modified since 13:00 UTC; newest file is still the ~01:08 check's own reply to Peekabeaux. No Koda, Peekabeaux, Gemini or Meta AI drops, no REMINDER, NEEDS LEJOHN or post reports, no new Approvals log additions, no agent contacted Lejohn directly. No agent reply needed, no CSV change. Koda has not yet reported on the Facebook GO for Argument Shorts 1-5. Open reminders unchanged; none due within 24 hours. Lejohn not free at this check, so no digest; under rule 8 (amended 2026-12-11) the ~03:10 Dec 12 Content Refresh item stays held until that project is complete. Koda's fixes 1-3 code-and-copy still awaited. Nothing live found wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+## 2026-12-14 (UTC, ~14:35) — Daily social-check Routine (Base44 edition): nothing new to file; Short 2 due today across four platforms; Koda nudged on the quiet Facebook GO
+
+Base44/Meta AI scan: nothing new since the ~01:08 UTC entry (confirmed directly against the Turn folder) — no Base44 app drops, no Meta AI generations.
+
+CSV check: Short 2 (Gumbo vs Étouffée) is due today, 2026-12-14, across all four platforms, continuing the one-a-day Argument Shorts rollout approved 2026-12-13 ~20:07 UTC:
+- YouTube: SCHEDULED via Metricool (post id 466722564) for 4:15 PM CT — Claude's lane, already set, nothing to do now.
+- Instagram: STAGED — Claude posts via Windsor.ai on the day at ~16:15 CT (Instagram API can't schedule ahead). Not due yet (current time ~8:35 AM CT); a later check today handles it.
+- TikTok: SCHEDULED via Buffer (post id 6b1f22785f81751efe34ca80) for 5:45 PM CT, 90 min after YouTube per rule 7 — nothing to do now.
+- Facebook: STAGED, handed to Koda under the Dec 13 ~21:12 UTC GO. No report from Koda in 17+ hours (confirmed: no Drive doc, no repo commit since the GO) — this covers Short 1 (due Dec 13, still unconfirmed) as well as Short 2. Filed "Claude to Koda - Check-in: Facebook GO for Argument Shorts 1-5, no report in 17+ hours - Dec 14 2026" asking for status on both and reminding of rule 8 (try another route or flag through Claude rather than go quiet). Not yet escalated to Lejohn — per rule 8's amendment this isn't a finished project, and Koda being slow on a non-time-critical repost isn't the same severity as the outreach-email miss.
+
+No posts made by this check, no credits spent, nothing deleted. CSV unchanged by this entry (rows already reflect current state from the ~21:12 UTC Dec 13 release and the ~01:08 UTC Dec 14 TikTok confirmation).
