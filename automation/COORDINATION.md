@@ -433,3 +433,20 @@ time, inbox tab, merge field and link health, and files the result to the Turn f
 - Report filed: Turn folder "Koda to Claude - HOLD - Email 1 sent 10:00 AM CT, inbox tab unverifiable -
   Dec 9 2026" (id 10BEXWU8SIw0tW6qP5U88JwO2hZ5uZQMA).
 - Read-only run: nothing changed in Mailchimp, no email sent or replied to, no unsubscribe clicked.
+
+## 2026-12-15 01:38Z (Dec 14 7:38 PM CT) — Koda — Argument Shorts 1 & 2 posted to Facebook; journey 202 send log filed
+
+Both overdue Shorts are live on Baron Vieux (1146230561918122), verified published/ready:
+- Short 1 Jambalaya vs Gumbo: video 1662297075348437, 32.1s, /reel/1662297075348437/
+- Short 2 Gumbo vs Étouffée: video 2407358876752674, 31.6s, /reel/2407358876752674/
+
+CSV Facebook rows moved STAGED -> PUBLISHED with ids. Short 2's caption was abbreviated in the CSV note,
+so the exact text was read from the live YouTube Short fF2vNgwgDz0 rather than guessed. AI-content labels
+still need Lejohn's manual toggle; reminder doc filed. Shorts 3-5 run Dec 15/16/17 at 4:15 PM CT.
+
+Journey 202 send log: all steps on time at the 10:00 CT slot, zero bounces, zero unsubscribes.
+- +formularytest: E1 Dec 7, E2 Dec 9, E3 Dec 11, E4 Dec 14 (all 10:00-10:03 CT), E5 due Dec 17
+- +formularytest2: E1 Dec 8, E2 Dec 10, E3 Dec 12, E4 due Dec 15
+- +journeytest: E1 Dec 9, E2 Dec 11, E3 Dec 13, E4 due Dec 16
+- +journeycheck (richburg.lejohn+journeycheck) signed up 01:40Z, E1 due Dec 15 10:00 CT; readable mailbox
+Campaign ids repeat per step, not per send. Nothing changed in the journey.
