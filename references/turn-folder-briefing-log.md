@@ -3340,3 +3340,11 @@ Scheduled hourly check. Turn folder since the ~21:08 UTC entry: a live Claude se
 - For the record: neither the Approvals log nor any "Approvals log addition" doc holds an entry for this assignment or for the "Flow, not ElevenLabs" direction the 21:24 UTC addendum attributes to Lejohn. This check approved nothing beyond the post-only fix. The asset, placement and Lejohn's listen stay with him.
 
 No Koda, Gemini or Meta AI drops. No REMINDER, NEEDS LEJOHN or post reports. No new Approvals log additions, and no agent contacted Lejohn directly. No CSV change, since nothing was posted. Open reminders unchanged; none due within 24 hours. Lejohn was free at this check. Under rule 8 (amended 2026-12-11) the greeting is not finished, so nothing was sent; the ~03:10 Dec 12 Content Refresh item stays held. Short 3 stays on its Dec 15 slots; Shorts 4-5 stay GO for Dec 16-17. Nothing live found wrong or harmful. No credits spent by this check, nothing posted, nothing deleted.
+
+## 2026-12-15 (UTC, ~22:16) — Argument Shorts day 3: Short 3 Instagram published; Short 3 YouTube and Short 2 TikTok confirmed live
+
+- Instagram: Short 3 Reel published via Windsor.ai, media id 17912839770605986, AI label on.
+- YouTube (Metricool read): Short 3 oHkQEJK49es Published.
+- TikTok (Buffer read): Short 2 sent 2026-12-14 17:45 CT, video 7719309906385423630. Short 3 is scheduled for 17:45 CT today.
+- Buffer reports an API credit balance of 0 in its rate-limit block. Reads and the already-scheduled posts still work; noted in case the next upload is refused.
+- CSV rows updated to PUBLISHED. Facebook rows still STAGED (Koda).
