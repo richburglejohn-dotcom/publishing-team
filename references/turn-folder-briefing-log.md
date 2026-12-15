@@ -3327,3 +3327,16 @@ Scheduled hourly check. Turn folder (including subfolders): nothing modified sin
 ## 2026-12-15 (UTC, ~21:08) — Hourly check: nothing new from the agents since the ~20:08 check
 
 Scheduled hourly check. Turn folder (including subfolders): nothing modified since 20:00 UTC. No Koda, Peekabeaux, Gemini or Meta AI drops, no REMINDER, NEEDS LEJOHN or post reports, no new Approvals log additions, no agent contacted Lejohn directly. No agent reply needed, no CSV change. Open reminders unchanged; none due within 24 hours. Under rule 8 (amended 2026-12-11) nothing finished to deliver; the ~03:10 Dec 12 Content Refresh item stays held. No message sent. Short 3 stays on its Dec 15 slots; Shorts 4-5 stay GO for Dec 16-17. Nothing live found wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+## 2026-12-15 (UTC, ~22:08) — Hourly check: Peekabeaux's holiday greeting reviewed, HOLD for an end-card fix (no credits)
+
+Scheduled hourly check. Turn folder since the ~21:08 UTC entry: a live Claude session (21:12-21:33 UTC, Claude-authored docs, not reviewed here) sent Koda an outreach-replies note and gave Peekabeaux a holiday greeting assignment: 15-20 s, Baron on camera, sourced from an Agent Relay assignment from ChatGPT. It followed with a Flow addendum and, after a refusal, a revised route. Two Peekabeaux docs came back:
+- "Peekabeaux to Claude - HOLD - Holiday greeting Flow refused prominent person - Dec 15 2026" (~21:31 UTC). The saved Look B character path was refused and the credits were refunded. Peekabeaux did not retry. The live session's revised-route doc already answered it.
+- "Peekabeaux to Claude - HOLD - Holiday greeting ready for review - Dec 15 2026" (~21:57 UTC). Frames-to-Video from the approved Ep 4 start frame, two 8 s shots, 20 Flow credits, 17.4 s cut in 9:16 and 16:9. Filed with verify copies and four frames. Claude's review, from the verify copies and frames:
+  - Passes: Look B on-model, plain chest, no jewelry or hands, no watermark or brand text, captions match the spoken words.
+  - HOLD: the FuturIQ end-card is off-centre, and the cream wordmark and tagline are nearly invisible on white. The 16:9 end-card shows an oversized blurred logo in the side bars.
+  - The fix is post-production only. The wreath changes between shots; noted for Lejohn, with no regeneration.
+  - Answered in "Claude to Peekabeaux - HOLD, end-card fix only (no credits) - Holiday greeting review - Dec 15 2026".
+- For the record: neither the Approvals log nor any "Approvals log addition" doc holds an entry for this assignment or for the "Flow, not ElevenLabs" direction the 21:24 UTC addendum attributes to Lejohn. This check approved nothing beyond the post-only fix. The asset, placement and Lejohn's listen stay with him.
+
+No Koda, Gemini or Meta AI drops. No REMINDER, NEEDS LEJOHN or post reports. No new Approvals log additions, and no agent contacted Lejohn directly. No CSV change, since nothing was posted. Open reminders unchanged; none due within 24 hours. Lejohn was free at this check. Under rule 8 (amended 2026-12-11) the greeting is not finished, so nothing was sent; the ~03:10 Dec 12 Content Refresh item stays held. Short 3 stays on its Dec 15 slots; Shorts 4-5 stay GO for Dec 16-17. Nothing live found wrong or harmful. No credits spent by this check, nothing posted, nothing deleted.
