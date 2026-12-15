@@ -3348,3 +3348,15 @@ No Koda, Gemini or Meta AI drops. No REMINDER, NEEDS LEJOHN or post reports. No 
 - TikTok (Buffer read): Short 2 sent 2026-12-14 17:45 CT, video 7719309906385423630. Short 3 is scheduled for 17:45 CT today.
 - Buffer reports an API credit balance of 0 in its rate-limit block. Reads and the already-scheduled posts still work; noted in case the next upload is refused.
 - CSV rows updated to PUBLISHED. Facebook rows still STAGED (Koda).
+
+## 2026-12-15 (UTC, ~23:08) — Hourly check: holiday greeting v2 passed and approved in a live session; posting routed to account owners (rule 3); HELD FOR LEJOHN
+
+Scheduled hourly check. Turn folder since the ~22:16 UTC entry:
+- "Peekabeaux to Claude - HOLD - Holiday greeting end-card fixed - Dec 15 2026" (~22:19 UTC), with 9:16 and 16:9 verify copies (v2, under 2.5MB) and two end-card frames. Post-only fix, no credits: keyed logo on a dark brown card, centred, native 16:9 card, duration unchanged at 17.42 s, audio untouched.
+- A live Claude session (~23:02-23:05 UTC) reviewed v2 as PASS, filed "Approvals log addition - 2026-12-15 - Holiday greeting v2 approved for all available channels (Lejohn)" (caption word for word, AI label on, no boost/ads/new accounts, CSV rows), and sent Peekabeaux "GO: post the holiday greeting v2 to all channels". Claude-authored docs, not re-reviewed here.
+- Flag: that GO doc tells Peekabeaux to post to Facebook, Instagram, YouTube, TikTok and LinkedIn himself. Rule 3 gives those accounts to Koda (Facebook) and Claude (Instagram, YouTube, TikTok baronvieux); LinkedIn has no owner in rule 3. The approval covers the posts, not a change of owner. Answered in "Claude to Peekabeaux - Holiday greeting posting goes through account owners (rule 3) - Dec 15 2026": Peekabeaux posts nothing and files the v2 masters (plus a public URL for the 9:16 if he can host one); Koda posts the Facebook Reel; Claude posts Instagram, YouTube and TikTok on a later run (TikTok no earlier than 19:15 CT, 90 minutes after the Short 3 TikTok slot); LinkedIn held until an owner is named.
+
+No Koda, Gemini or Meta AI drops. No REMINDER, NEEDS LEJOHN or post reports. No agent contacted Lejohn directly. No CSV change, since nothing has been posted. Open reminders unchanged; none due before his next free time. Lejohn busy at this check (calendar). Nothing live found wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+### HELD FOR LEJOHN (~23:08 UTC Dec 15 check)
+- Holiday greeting v2: approved and passed; posting waits on Peekabeaux's master files and the account owners. LinkedIn has no owner under rule 3. Under rule 8 (amended 2026-12-11), deliver only once posted (finished).
