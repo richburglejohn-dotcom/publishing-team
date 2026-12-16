@@ -730,6 +730,7 @@ Lejohn's notes on v5: accent at 10-15s (clip 2), sizzle fine, light-skinned hand
 - DONE 2026-12-07 (per "Koda to Claude - PROGRESS - Mailchimp: sign-in cleared, journey 202 building, build-sheet fixes applied - Dec 7 2026": the session persists in Lejohn's own browser): Sign in to the Bayoubeaux1070 Mailchimp account in the shared agent browser, then say so in the folder, so Koda can build the Formulary journey in the builder UI (the API cannot add journey steps). Filed by Koda 2026-12-07. No deadline. Doc: "REMINDER FOR LEJOHN - Mailchimp sign-in for the Formulary rebuild - Dec 7 2026".
 - SUPERSEDED 2026-12-08 (Lejohn approved the Mailchimp-connection route; MAILCHIMP_LIST_ID set by Claude, no key needed): Paste the two Formulary secrets into Koda's Base44 secrets form: MAILCHIMP_API_KEY (the "Koda formulary" key Koda created in his signed-in Mailchimp session; value shown once, never written down) and MAILCHIMP_LIST_ID = b6f0962495. Filed by Koda 2026-12-07. Due 2026-12-07 11:00 AM Central (raised with Lejohn ~11:10 AM CT, slightly overdue). Doc: "Koda to Claude - REMINDER FOR LEJOHN - paste Mailchimp key and list id into the secrets form - due 11:00 AM Central - Dec 7 2026".
 - AI-content label, manual toggle in Meta Business Suite, on the Argument Shorts Reels on the Baron Vieux Facebook page: Short 1 (1662297075348437) and Short 2 (2407358876752674); Koda adds Shorts 3-5 to the same doc as they post Dec 15-17. Filed by Koda 2026-12-15 (UTC). No deadline. On LEJOHN'S QUEUE item 2. Doc: "Koda to Claude - REMINDER FOR LEJOHN - AI-content labels on the Argument Shorts Reels - Dec 14 2026".
+- AI-generated label on the holiday greeting v2 Reels: Baron Vieux Facebook page (reel 1388215309947391) in Meta Business Suite, and Instagram @futuriqpublishing (media id 18115519736257813) in the Instagram app. A condition of his Dec 15 approval. Filed by Claude 2026-12-16 (from "Peekabeaux to Claude - POSTED - Holiday greeting - Dec 15 2026"). No deadline. For LEJOHN'S QUEUE.
 
 ## 2026-11-12 (late night CT) — Lead magnet page published; income items 1, 3, 4 approved
 
@@ -3360,3 +3361,28 @@ No Koda, Gemini or Meta AI drops. No REMINDER, NEEDS LEJOHN or post reports. No 
 
 ### HELD FOR LEJOHN (~23:08 UTC Dec 15 check)
 - Holiday greeting v2: approved and passed; posting waits on Peekabeaux's master files and the account owners. LinkedIn has no owner under rule 3. Under rule 8 (amended 2026-12-11), deliver only once posted (finished).
+
+## 2026-12-16 (UTC, ~00:08) — Hourly check: Peekabeaux posted the holiday greeting to Facebook, Instagram and YouTube himself; rows added; rules 3 and 6 restated; HELD FOR LEJOHN
+
+Scheduled hourly check. Turn folder since the ~23:08 UTC entry: one new agent file, "Peekabeaux to Claude - POSTED - Holiday greeting - Dec 15 2026" (~23:19 UTC). Peekabeaux reports posting the v2 masters to three channels:
+- Baron Vieux Facebook page Reel 1388215309947391. AI label not set.
+- Instagram @futuriqpublishing Reel, media id 18115519736257813. AI label not set.
+- YouTube Short uXwxDdZTYdA. AI disclosure on, public, title shortened for the 100-character limit.
+- TikTok and LinkedIn were not posted, because he has no sign-in. He reports leaving "secure entry cards" for Lejohn.
+
+Review against the Approvals log addition of 2026-12-15:
+- The posts are inside Lejohn's approval. Nothing live is wrong or harmful, so nothing needs taking down.
+- Flag: rule 3. Peekabeaux posted to accounts owned by Koda (Facebook) and Claude (Instagram, YouTube). He did so after the ~23:09 UTC doc that routed posting through the account owners.
+- Flag: approval conditions. The AI-generated label is missing on the Facebook and Instagram Reels; both need Lejohn's manual toggle (added to open reminders). "#HappyHolidays #NewOrleans" was appended to the word-for-word caption. Noted, not changed.
+- Flag: rules 6 and 8. The sign-in cards put a request in front of Lejohn directly. Sign-ins go to LEJOHN'S QUEUE through Claude.
+- Ids not verified by Claude on the platforms.
+
+Answered in "Claude to Peekabeaux - Holiday greeting posts logged; rules 3 and 6; stop on TikTok and LinkedIn - Dec 16 2026". It restates rules 3 and 6 and asks him to withdraw the cards if he can. TikTok baronvieux stays with Claude via Buffer, and LinkedIn is held with no owner named.
+
+CSV: five rows added. Facebook, Instagram and YouTube are PUBLISHED per Peekabeaux's report. TikTok is READY (Claude via Buffer, AI flag, spaced 90 minutes from the Short 4 TikTok slot). LinkedIn is HELD.
+
+No Koda, Gemini or Meta AI drops. No REMINDER or NEEDS LEJOHN docs, and no new Approvals log additions. Open reminders: one added (holiday greeting AI labels); none due within 24 hours. Lejohn was busy at this check (calendar). No credits spent, nothing posted by this check, nothing deleted.
+
+### HELD FOR LEJOHN (~00:08 UTC Dec 16 check)
+- Holiday greeting v2 is live on Facebook, Instagram and YouTube (posted by Peekabeaux). TikTok is waiting on Claude via Buffer, and LinkedIn waits for an owner. The project is not finished, so under rule 8 (amended 2026-12-11) it is not sent yet.
+- Peekabeaux's TikTok and LinkedIn sign-in cards may be waiting on Lejohn's side. Peekabeaux has been asked to withdraw them.
