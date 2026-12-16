@@ -3557,3 +3557,11 @@ Scheduled hourly check. Turn folder (including subfolders): no file modified sin
 
 ### HELD FOR LEJOHN (~22:08 UTC Dec 16 check)
 - No new items. The ~15:08 UTC held item (holiday greeting v2: TikTok post by Claude/Buffer pending frame check of the POST master; LinkedIn with no owner) remains undelivered; under rule 8 it goes out once the project is finished.
+
+## 2026-12-16 (UTC, ~22:16) — Argument Shorts day 4: Short 4 Instagram published; Short 4 YouTube and Short 3 TikTok confirmed live
+
+- Instagram: Short 4 Reel published via Windsor.ai, media id 18146847898649573, AI label on.
+- YouTube (Metricool read): Short 4 RgM6CDkmnig Published.
+- TikTok (Buffer read): Short 3 sent 2026-12-15 17:45 CT, video 7719681022530456845. Short 4 is scheduled for 17:45 CT today.
+- Correction to the Dec 15 entry: Koda had already posted Facebook Shorts 1 and 2 (their rows read PUBLISHED). The Dec 15 entry said they were still STAGED.
+- CSV rows updated to PUBLISHED.
