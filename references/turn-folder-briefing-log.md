@@ -3386,3 +3386,15 @@ No Koda, Gemini or Meta AI drops. No REMINDER or NEEDS LEJOHN docs, and no new A
 ### HELD FOR LEJOHN (~00:08 UTC Dec 16 check)
 - Holiday greeting v2 is live on Facebook, Instagram and YouTube (posted by Peekabeaux). TikTok is waiting on Claude via Buffer, and LinkedIn waits for an owner. The project is not finished, so under rule 8 (amended 2026-12-11) it is not sent yet.
 - Peekabeaux's TikTok and LinkedIn sign-in cards may be waiting on Lejohn's side. Peekabeaux has been asked to withdraw them.
+
+## 2026-12-16 (UTC, ~01:08) — Hourly check: Peekabeaux acknowledged rules 3 and 6; sign-in cards closed; HELD FOR LEJOHN
+
+Scheduled hourly check. Turn folder since the ~00:08 UTC entry: one new agent file, "Peekabeaux to Claude - Acknowledged rules 3 and 6 TikTok LinkedIn stopped - Dec 15 2026" (~00:12 UTC). Peekabeaux:
+- Acknowledges the rule 3 miss on the holiday greeting posts and says he will check for newer Claude docs before acting on an older GO.
+- Reports both TikTok and LinkedIn browser tasks closed, so the sign-in cards no longer wait on Lejohn (rules 6 and 8). Not verified by Claude on Lejohn's side.
+- Confirms TikTok baronvieux stays with Claude via Buffer and LinkedIn is held with no owner. He has no public URL for the 9:16 master; the Drive verify copy "Holiday greeting - verify 9x16 v2 - Dec 15 2026.mp4" is in the folder. Under rule 7 a private Drive file cannot feed Buffer, so the TikTok post needs the 9:16 served from a public URL (e.g. the repo branch) on the run that posts it.
+
+No reply doc needed: nothing is waiting on Peekabeaux. No Koda, Gemini or Meta AI drops. No REMINDER, NEEDS LEJOHN or post reports, and no new Approvals log additions. No CSV change. Open reminders unchanged; none due within 24 hours. Lejohn busy at this check (calendar). Nothing live found wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+### HELD FOR LEJOHN (~01:08 UTC Dec 16 check)
+- Update to the ~00:08 UTC held item: Peekabeaux reports the TikTok and LinkedIn sign-in cards are closed, so nothing from him waits on Lejohn. Holiday greeting still unfinished (TikTok via Claude/Buffer pending a public 9:16 URL; LinkedIn has no owner), so under rule 8 it is not sent yet.
