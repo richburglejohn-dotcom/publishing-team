@@ -3872,3 +3872,17 @@ Scheduled hourly check. Turn folder (including subfolders): no file modified sin
 
 ### HELD FOR LEJOHN (~16:08 UTC Dec 18 check)
 - No new items. The ~15:08 UTC Dec 16 held item (holiday greeting v2: TikTok post by Claude/Buffer pending frame check of the POST master; LinkedIn with no owner) remains undelivered; under rule 8 it goes out once the project is finished.
+
+## 2026-12-18 (UTC, ~16:22) — Holiday greeting v2: TikTok posted, closing the long-open Claude-owned item
+
+Picked up the Dec 17 daily-check item left in an unknown state: the `mcp__Buffer__create_post` call for the holiday greeting v2 TikTok post had been interrupted by a mid-turn worker restart (tool result: "Tool call not completed... Nobody refused it, so this is not the user's decision; ask again if it is still needed"). Per the project's own Windsor.ai-timeout precedent, did not assume success or failure — verified against Buffer first.
+
+- `list_posts` (channel `6a973546065799be466c1e38`, sorted createdAt desc) showed no post matching the holiday greeting text/asset; newest entry was the Dec 13-created Argument Shorts batch. Confirmed the interrupted call never actually created a post.
+- `get_account` confirmed current time (Dec 18, 8:37 AM CT) was well clear of the required 90-minute YouTube/TikTok spacing.
+- Retried `create_post` with the same already-uploaded asset (id `6b23f3a42e258838e3d1c5fa`, from the committed POST master in PR #431), same caption/hashtags/AI-generated flag, `mode: shareNow`. Succeeded this time: post id `6b255dcca03edf1240c5afdc`, `dueAt`/`createdAt` ~16:22 UTC Dec 18. A follow-up `get_post` check (~1h45m later) still showed `status: "sending"`, `sentAt: null`, `error: null` — no failure signal, but Buffer's own "sent" confirmation hasn't landed yet; noting this rather than treating it as fully confirmed.
+- Updated `outputs/scheduled-posting-lookup.csv`: holiday greeting TikTok row changed from READY to PUBLISHED with the Buffer post id and caveats.
+
+**Holiday greeting v2 status by channel, now:** Facebook/Instagram/YouTube — posted by Peekabeaux Dec 15 (outside rule 3, already logged, not re-litigated). TikTok — posted today by Claude via Buffer (rule 3), master committed to `main` and frame-checked Dec 17. LinkedIn — still HELD, no owner named under rule 3, not posted; this is a standing, indefinite hold, not a blocker on treating the rest of the project as finished.
+
+### HELD FOR LEJOHN (~16:22 UTC Dec 18)
+- The holiday greeting v2 project is now finished on every channel that has an owner (Facebook, Instagram, YouTube, TikTok all posted). Per rule 8, this is a finished-project item to surface to Lejohn, not a status report — will send once this check's full daily-routine pass completes. LinkedIn stays separately held (no owner under rule 3) and does not block that.
