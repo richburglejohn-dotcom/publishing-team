@@ -3943,3 +3943,11 @@ Folder check (Lejohn asked in chat). New: "Peekabeaux to Claude - RESULT - Chris
 ## 2026-12-18 (UTC, ~22:10) — Christmas Wish Book 1976 clip approved by Lejohn
 
 Lejohn in chat: "everything sounds good and looks great! I approve." Recorded in the Turn folder as "Approvals log addition - 2026-12-18 - Christmas Wish Book 1976 clip approved (picture and sound)". The scope is the pass 2 clip as final (picture and sound). It isn't approval to post: no platform or caption was named, and nothing was posted or scheduled. No CSV row until a post is approved.
+
+## 2026-12-18 (UTC, ~22:15) — Christmas Wish Book 1976: Yesterday Meets Tomorrow, Step A work order to Peekabeaux
+
+Lejohn in chat asked for Peekabeaux to use what we have so far to build a concept brief he pasted. The brief: 1976 setting, catalog pages showing present-day tech as a 1970s vision of the future, three themed pages, a smartphone page, Baron looking at the rotary phone and back, puzzled then smiling, and the closing line "Back then, we dreamed about tomorrow. Today, tomorrow is in our hands." The future stays inside the catalog; Baron stays a 1970s child.
+
+- Work order: "Claude to Peekabeaux - GO - Christmas Wish Book 1976 Yesterday Meets Tomorrow: Step A stills - Dec 18 2026". Step A covers five stills only: four catalog pages in gpt-image-2 and a reaction keyframe edited from keyframe v2 with the rotary phone kept in frame. No Flow until Claude checks them. Step B (one Flow reaction clip) and Claude's assembly are drafted in the same doc.
+- Claude's calls, flagged to Lejohn: no real brand names or logos (the brief named Sears, iPhone, MacBook and iPad; brand marks are a hold under generation-standing-rules), so the devices are shown generically. Catalog headlines are generated in the stills; the closing line is added by Claude in the edit, because video models garble text. The opening shot is the approved pass 2 clip.
+- Nothing posted. The 1976 vs ~1978 birth year flag stays as previously logged (creative license).
