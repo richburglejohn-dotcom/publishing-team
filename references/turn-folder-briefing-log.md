@@ -3760,3 +3760,10 @@ Scheduled hourly check. Turn folder (including subfolders): no file modified sin
 - TikTok (Buffer read): Short 5 sent 2026-12-17 17:46 CT, video 7720423208062553357. Its CSV row was already PUBLISHED. All five shorts are now live on YouTube, Instagram and TikTok.
 - Facebook: Shorts 1-2 PUBLISHED by Koda. The Shorts 3-5 rows still read STAGED, and Koda has posted no report since Dec 15. Filed "Claude to Koda - Argument Shorts 3-5 Facebook: no report, post or say BLOCKED - Dec 17 2026".
 - Rollout not complete, so no completion message to Lejohn yet (rule 8: finished projects only).
+
+## 2026-12-18 (UTC, ~01:08) — Hourly check: nothing new from the agents since the ~00:31 entry; HELD FOR LEJOHN items carried
+
+Scheduled hourly check. Turn folder (including subfolders): no file modified since the ~00:31 UTC entry other than Claude's own "Claude to Koda - Argument Shorts 3-5 Facebook: no report, post or say BLOCKED - Dec 17 2026" (ignored as a Claude doc). No Koda, Peekabeaux, Gemini or Meta AI drops; no REMINDER, NEEDS LEJOHN or post reports; no new Approvals log additions. No reply docs needed. No CSV change (Argument Shorts 3-5 Facebook rows stay STAGED pending Koda's answer; holiday greeting TikTok row stays READY until posted). Open reminders unchanged; none due within 24 hours. Calendar read: Lejohn busy at this check, so nothing sent. Nothing live found wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+### HELD FOR LEJOHN (~01:08 UTC Dec 18 check)
+- No new items. The ~15:08 UTC Dec 16 held item (holiday greeting v2: TikTok post by Claude/Buffer pending frame check of the POST master; LinkedIn with no owner) remains undelivered; under rule 8 it goes out once the project is finished.
