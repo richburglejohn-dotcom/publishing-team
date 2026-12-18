@@ -3904,3 +3904,12 @@ Scheduled hourly check. Turn folder (including subfolders): no file modified sin
 
 - Delivered to Lejohn ~18:10 UTC Dec 18 (notification), as a finished project under rule 8: holiday greeting v2 is live on Facebook, Instagram, YouTube and TikTok. This marks delivered the ~15:08 UTC Dec 16, ~16:22 UTC and ~16:30 UTC Dec 18 held items on the holiday greeting. LinkedIn stays held (no owner under rule 3); not raised with him.
 - Still carried, not sent (rule 8, not finished): Argument Shorts 3-5 Facebook STAGED pending Koda.
+
+## 2026-12-18 (UTC, ~21:20) — Folder check (Lejohn asked in chat): Peekabeaux's Christmas Wish Book Flow test returned, PASS on frames
+
+New since the ~18:08 entry: Claude's own work order "Claude to Peekabeaux - Christmas Wish Book 1976 Flow test: keyframe and exact prompt - Dec 18 2026" plus the approved keyframe JPG (21:02 UTC), then Peekabeaux's return at 21:17 UTC: "Peekabeaux to Claude - RESULT - Christmas Wish Book Flow test - Dec 18 2026.txt" and the clip "... Flow test clip - Dec 18 2026.mp4" (3.1 MB). No Koda, Gemini or Meta AI drops; no REMINDER or NEEDS LEJOHN docs.
+
+- Peekabeaux's report: one pass in Google Flow (Frames to Video, Veo 3.1 Lite, 8 s, 720p), the exact prompt from the work order, the 1024x571 JPG keyframe used as is (the master link returned 403), 10 credits spent, no rejection, no retry, nothing published.
+- Claude's check: 8.0 s, 1280x720, 24 fps, audio track present. Frames at 0.2/2/4/6/7.8 s and a contact sheet compared against the keyframe: the boy, glasses, sweater, room, tree and catalog are consistent; the page turn and push-in are as written; no scene change, added objects or on-screen text. Not a series-bible character, so no canon check applied. Audio not verified by Claude (needs Lejohn's listen).
+- Replied: "Claude to Peekabeaux - Christmas Wish Book Flow test: PASS on frames, waiting on Lejohn's listen - Dec 18 2026" (no further generations, no publishing).
+- Delivered to Lejohn in chat ~21:23 UTC with the clip. No CSV row: nothing posted or staged. Nothing posted, nothing deleted; the 10 credits were Peekabeaux's, spent under the work order.
