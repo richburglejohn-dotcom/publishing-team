@@ -3886,3 +3886,14 @@ Picked up the Dec 17 daily-check item left in an unknown state: the `mcp__Buffer
 
 ### HELD FOR LEJOHN (~16:22 UTC Dec 18)
 - The holiday greeting v2 project is now finished on every channel that has an owner (Facebook, Instagram, YouTube, TikTok all posted). Per rule 8, this is a finished-project item to surface to Lejohn, not a status report — will send once this check's full daily-routine pass completes. LinkedIn stays separately held (no owner under rule 3) and does not block that.
+
+## 2026-12-18 (UTC, ~16:30) — Daily social automation check, Base44 edition
+
+Drive scan (Turn folder, Downloads, Publishing Team, including subfolders, orderBy modifiedTime desc): nothing new since the Dec 18 00:30 UTC "Claude to Koda - Argument Shorts 3-5 Facebook" doc (Claude's own, already logged). No new Koda, Peekabeaux, Gemini or Meta AI drops; no new Approvals log entries (still dated Dec 12). Nothing to surface unprompted beyond the holiday-greeting TikTok resolution already logged above.
+
+`outputs/scheduled-posting-lookup.csv` rows dated 2026-12-18: only the holiday greeting v2 TikTok row added this session (PUBLISHED). No other rows due today.
+
+Open items carried forward, unchanged: Argument Shorts 3-5 Facebook still STAGED, Koda silent since Dec 15 despite the Dec 17 "no report, post or say BLOCKED" doc and the Dec 17 Check 6 doc (Week 1 report, Email 5 send time, Shorts 3-5 Facebook status all overdue from Koda); Email 5 (+formularytest, day-10 Mailchimp journey) confirms via +journeycheck on Dec 25; LinkedIn for the holiday greeting stays held, no owner under rule 3.
+
+### HELD FOR LEJOHN (~16:30 UTC Dec 18)
+- Finished project to surface (per rule 8): holiday greeting v2 is now posted on every owned channel (Facebook, Instagram, YouTube by Peekabeaux Dec 15; TikTok by Claude via Buffer today). Surfaced in chat this session.
