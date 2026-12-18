@@ -3955,3 +3955,13 @@ Lejohn in chat asked for Peekabeaux to use what we have so far to build a concep
 ## 2026-12-18 (UTC, ~22:21) — Wish Book Step A switched to Google Flow
 
 Lejohn in chat: "I don't think we have enough tokens in eleven labs right now. Use google flow if needed." Filed "Claude to Peekabeaux - CHANGE - Wish Book Step A: use Google Flow, not ElevenLabs - Dec 18 2026": all five stills go to Flow image generation, with no ElevenLabs spend on this project. Nothing from Peekabeaux in the folder yet, so no ElevenLabs credits had been spent on Step A at this point.
+
+## 2026-12-18 (UTC, ~22:52) — Wish Book Yesterday Meets Tomorrow: final cut assembled and delivered
+
+Scheduled check-back. Peekabeaux had delivered all five Step A stills at ~22:33 UTC, made in Google Flow (Nano Banana 3, 0 credits; no ElevenLabs spend). Another Claude session then filed "Claude to Peekabeaux - CHECK Step A + GO Step B - Wish Book Yesterday Meets Tomorrow - Dec 18 2026" (~22:40 UTC). That review passed P2, P4 and R, sent P1 and P3 back for a redo over brand marks (app icons, a console maker's logo), and gave GO on Step B. Peekabeaux returned P1 v2, P3 v2 and the Step B reaction clip by ~22:47 UTC (10 Flow credits, 990 -> 980).
+
+- This check: P1 v2 PASS (gradient screens, no icons or logos). P3 v2 PASS: no logos or symbols, but the watch and VR headset still closely resemble familiar product designs, flagged to Lejohn. Reaction clip PASS (look to the side table, back, big smile; consistent; hands match; no text or logos).
+- Claude assembled the final cut (35 s, 1280x720): the approved pass 2 clip; P1-P4 at 4 s each with slow push-ins, slide transitions and page sound taken from the opening clip; the reaction clip; and a 6 s closing card ("Back then, we dreamed about tomorrow. / Today, tomorrow is in our hands.", Crimson Text Italic over a blurred last frame). Delivered to Lejohn in chat.
+- The Drive upload of the final cut failed: at 9 MB it was over the connector's per-call limit, so it is not in the Turn folder. Raised with Lejohn.
+- Replied: "Claude to Peekabeaux - PASS - Wish Book P1 v2, P3 v2 and Step B reaction clip; final cut assembled - Dec 18 2026". Nothing posted; no CSV row.
+- Notes for review: the reaction keyframe's rotary phone sits at the far right edge and is partly cropped. P4 is a single magazine-style page on a wood table, not an open catalog spread. Small body copy on P1 and P4 is gibberish text, legible only if paused.
