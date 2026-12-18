@@ -3910,6 +3910,15 @@ Scheduled hourly check. Turn folder (including subfolders): no file modified sin
 New since the ~18:08 entry: Claude's own work order "Claude to Peekabeaux - Christmas Wish Book 1976 Flow test: keyframe and exact prompt - Dec 18 2026" plus the approved keyframe JPG (21:02 UTC), then Peekabeaux's return at 21:17 UTC: "Peekabeaux to Claude - RESULT - Christmas Wish Book Flow test - Dec 18 2026.txt" and the clip "... Flow test clip - Dec 18 2026.mp4" (3.1 MB). No Koda, Gemini or Meta AI drops; no REMINDER or NEEDS LEJOHN docs.
 
 - Peekabeaux's report: one pass in Google Flow (Frames to Video, Veo 3.1 Lite, 8 s, 720p), the exact prompt from the work order, the 1024x571 JPG keyframe used as is (the master link returned 403), 10 credits spent, no rejection, no retry, nothing published.
-- Claude's check: 8.0 s, 1280x720, 24 fps, audio track present. Frames at 0.2/2/4/6/7.8 s and a contact sheet compared against the keyframe: the boy, glasses, sweater, room, tree and catalog are consistent; the page turn and push-in are as written; no scene change, added objects or on-screen text. Not a series-bible character, so no canon check applied. Audio not verified by Claude (needs Lejohn's listen).
+- Claude's check: 8.0 s, 1280x720, 24 fps, audio track present. Frames at 0.2/2/4/6/7.8 s and a contact sheet compared against the keyframe: the boy, glasses, sweater, room, tree and catalog are consistent; the page turn and push-in are as written; no scene change, added objects or on-screen text. (Corrected ~21:28 UTC: the boy is young Baron, so canon applies; see the next entry.) Audio not verified by Claude (needs Lejohn's listen).
 - Replied: "Claude to Peekabeaux - Christmas Wish Book Flow test: PASS on frames, waiting on Lejohn's listen - Dec 18 2026" (no further generations, no publishing).
 - Delivered to Lejohn in chat ~21:23 UTC with the clip. No CSV row: nothing posted or staged. Nothing posted, nothing deleted; the 10 credits were Peekabeaux's, spent under the work order.
+
+## 2026-12-18 (UTC, ~21:28) — Christmas Wish Book: Lejohn wants two fixes; continuity flag held before regenerating
+
+Lejohn in chat (~3:25 PM CT): "Looks great! Only thing I'd fix is to make the catalog look more like an original paperback catalog and Baron flicking more towards the end of the the catalog." Logged in the Turn folder as "Approvals log addition - 2026-12-18 - Christmas Wish Book Flow test: looks great, two fixes". He didn't comment on the sound.
+
+- Correction: the ~21:20 entry said the boy was not a series-bible character. Lejohn calls him Baron, so `references/series-bible.md` applies.
+- **Continuity flag (held, not fixed):** the series bible (Protagonist, Age, author decision 2026-10-18) has Baron born around 1978. In a 1976 scene he would not be born yet; the boy in the keyframe reads about 7-9, which fits roughly 1985-87. Raised with Lejohn; nothing regenerated until he decides.
+- Production note: per `references/generation-standing-rules.md` (Ep 5, shared start frame), the catalog's look is baked into the keyframe, so a prompt alone likely can't make it a softcover catalog. The fix probably needs a revised keyframe for Lejohn to approve before a second Flow pass (the Flow budget allows two attempts).
+- No work order or GO sent to Peekabeaux yet. Nothing posted, no credits spent by Claude.
