@@ -3897,3 +3897,10 @@ Open items carried forward, unchanged: Argument Shorts 3-5 Facebook still STAGED
 
 ### HELD FOR LEJOHN (~16:30 UTC Dec 18)
 - Finished project to surface (per rule 8): holiday greeting v2 is now posted on every owned channel (Facebook, Instagram, YouTube by Peekabeaux Dec 15; TikTok by Claude via Buffer today). Surfaced in chat this session.
+
+## 2026-12-18 (UTC, ~18:08) — Hourly check: nothing new from the agents; holiday greeting TikTok confirmed sent; finished project delivered
+
+Scheduled hourly check. Turn folder (including subfolders): no file modified since 16:00 UTC (search returned nothing). No Koda, Peekabeaux, Gemini or Meta AI drops; no REMINDER, NEEDS LEJOHN or post reports; no new Approvals log additions. No reply docs needed. Buffer `get_post` on 6b255dcca03edf1240c5afdc now shows status `sent` (sentAt 16:24 UTC, no error, AI-generated flag on, TikTok video 7720680119508946190), closing the "sending" caveat in the ~16:22 entry; CSV row updated. Open reminders unchanged; none due within 24 hours (all no-deadline, on LEJOHN'S QUEUE, not sent per rule 8). Calendar read: Lejohn free at this check. Nothing live found wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+- Delivered to Lejohn ~18:10 UTC Dec 18 (notification), as a finished project under rule 8: holiday greeting v2 is live on Facebook, Instagram, YouTube and TikTok. This marks delivered the ~15:08 UTC Dec 16, ~16:22 UTC and ~16:30 UTC Dec 18 held items on the holiday greeting. LinkedIn stays held (no owner under rule 3); not raised with him.
+- Still carried, not sent (rule 8, not finished): Argument Shorts 3-5 Facebook STAGED pending Koda.
