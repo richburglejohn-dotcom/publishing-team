@@ -3951,3 +3951,7 @@ Lejohn in chat asked for Peekabeaux to use what we have so far to build a concep
 - Work order: "Claude to Peekabeaux - GO - Christmas Wish Book 1976 Yesterday Meets Tomorrow: Step A stills - Dec 18 2026". Step A covers five stills only: four catalog pages in gpt-image-2 and a reaction keyframe edited from keyframe v2 with the rotary phone kept in frame. No Flow until Claude checks them. Step B (one Flow reaction clip) and Claude's assembly are drafted in the same doc.
 - Claude's calls, flagged to Lejohn: no real brand names or logos (the brief named Sears, iPhone, MacBook and iPad; brand marks are a hold under generation-standing-rules), so the devices are shown generically. Catalog headlines are generated in the stills; the closing line is added by Claude in the edit, because video models garble text. The opening shot is the approved pass 2 clip.
 - Nothing posted. The 1976 vs ~1978 birth year flag stays as previously logged (creative license).
+
+## 2026-12-18 (UTC, ~22:21) — Wish Book Step A switched to Google Flow
+
+Lejohn in chat: "I don't think we have enough tokens in eleven labs right now. Use google flow if needed." Filed "Claude to Peekabeaux - CHANGE - Wish Book Step A: use Google Flow, not ElevenLabs - Dec 18 2026": all five stills go to Flow image generation, with no ElevenLabs spend on this project. Nothing from Peekabeaux in the folder yet, so no ElevenLabs credits had been spent on Step A at this point.
