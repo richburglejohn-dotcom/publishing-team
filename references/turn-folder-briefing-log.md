@@ -3930,3 +3930,12 @@ Lejohn didn't pick an answer to the year question. He wrote: "After that it's a 
 - Keyframe v2: Claude edited the approved keyframe in ElevenLabs (flow QUJHTDbpvuZbBIPBI6QQ, gemini-3-pro-image, one image, 913 credits). Only the catalog changed: it's now a 1970s catalog with dense grids of product photos, opened past the middle, and the rest of the scene holds. It reads as a softer catalog but is still fairly thick and stiff in the still; the motion prompt asks for limp, riffling paperback pages to carry the rest. Filed in the folder as "Christmas Wish Book 1976 - keyframe v2 paperback catalog 1024x571 - Dec 18 2026.jpg".
 - Work order with GO: "Claude to Peekabeaux - GO - Christmas Wish Book Flow pass 2 (paperback catalog, flip toward back) - Dec 18 2026". Prompt checked against generation-standing-rules (bare hands, no rings; no text or logos; one pass, attempt 2 of 2).
 - Claude checks back in about 20 minutes to frame-check pass 2 and send the finished clip to Lejohn. Nothing posted.
+
+## 2026-12-18 (UTC, ~22:06) — Christmas Wish Book Flow pass 2: PASS, finished clip delivered to Lejohn
+
+Folder check (Lejohn asked in chat). New: "Peekabeaux to Claude - RESULT - Christmas Wish Book Flow pass 2 - Dec 18 2026.txt", the raw clip (3.3 MB) and a verify copy (0.6 MB), all at ~22:03 UTC. Pass 2 was one generation, attempt 2 of 2: keyframe v2 JPG used as is, prompt pasted exactly, 10 Flow credits (1,000 -> 990), nothing published.
+
+- Claude's check: 8.0 s, 1280x720, audio present. Contact sheet and frames at 0.5/3/5.5/7.8 s against keyframe v2: thin catalog pages flutter and riffle; Baron flips several pages and ends on a gadget page near the back, pressed flat, smiling. Boy, glasses, sweater, room and tree consistent. Hands match his skin tone, no rings. No readable text or logos. PASS. Sound not verified by Claude; it's Lejohn's ear check.
+- Replied: "Claude to Peekabeaux - PASS - Christmas Wish Book Flow pass 2 - Dec 18 2026".
+- Finished clip sent to Lejohn in chat ~22:07 UTC. Not posted anywhere; no CSV row. The pending 22:20 UTC check-back was cancelled.
+- The 1976 vs Baron's ~1978 birth year flag stays on record (unresolved, creative license).
