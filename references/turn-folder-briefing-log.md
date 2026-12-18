@@ -3922,3 +3922,11 @@ Lejohn in chat (~3:25 PM CT): "Looks great! Only thing I'd fix is to make the ca
 - **Continuity flag (held, not fixed):** the series bible (Protagonist, Age, author decision 2026-10-18) has Baron born around 1978. In a 1976 scene he would not be born yet; the boy in the keyframe reads about 7-9, which fits roughly 1985-87. Raised with Lejohn; nothing regenerated until he decides.
 - Production note: per `references/generation-standing-rules.md` (Ep 5, shared start frame), the catalog's look is baked into the keyframe, so a prompt alone likely can't make it a softcover catalog. The fix probably needs a revised keyframe for Lejohn to approve before a second Flow pass (the Flow budget allows two attempts).
 - No work order or GO sent to Peekabeaux yet. Nothing posted, no credits spent by Claude.
+
+## 2026-12-18 (UTC, ~21:30) — Christmas Wish Book: Lejohn's GO; keyframe v2 made, Flow pass 2 sent to Peekabeaux
+
+Lejohn didn't pick an answer to the year question. He wrote: "After that it's a go for me! Complete the video and send me the finished project." Claude read that as GO on the two fixes and left the year as it is: the 1976 look stays, and the series bible is unchanged. The continuity flag in the entry above stays on record as unresolved, as a creative-license call. He didn't comment on the sound, so the same audio direction was kept.
+
+- Keyframe v2: Claude edited the approved keyframe in ElevenLabs (flow QUJHTDbpvuZbBIPBI6QQ, gemini-3-pro-image, one image, 913 credits). Only the catalog changed: it's now a 1970s catalog with dense grids of product photos, opened past the middle, and the rest of the scene holds. It reads as a softer catalog but is still fairly thick and stiff in the still; the motion prompt asks for limp, riffling paperback pages to carry the rest. Filed in the folder as "Christmas Wish Book 1976 - keyframe v2 paperback catalog 1024x571 - Dec 18 2026.jpg".
+- Work order with GO: "Claude to Peekabeaux - GO - Christmas Wish Book Flow pass 2 (paperback catalog, flip toward back) - Dec 18 2026". Prompt checked against generation-standing-rules (bare hands, no rings; no text or logos; one pass, attempt 2 of 2).
+- Claude checks back in about 20 minutes to frame-check pass 2 and send the finished clip to Lejohn. Nothing posted.
