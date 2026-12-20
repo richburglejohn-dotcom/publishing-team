@@ -3965,3 +3965,15 @@ Scheduled check-back. Peekabeaux had delivered all five Step A stills at ~22:33 
 - The Drive upload of the final cut failed: at 9 MB it was over the connector's per-call limit, so it is not in the Turn folder. Raised with Lejohn.
 - Replied: "Claude to Peekabeaux - PASS - Wish Book P1 v2, P3 v2 and Step B reaction clip; final cut assembled - Dec 18 2026". Nothing posted; no CSV row.
 - Notes for review: the reaction keyframe's rotary phone sits at the far right edge and is partly cropped. P4 is a single magazine-style page on a wood table, not an open catalog spread. Small body copy on P1 and P4 is gibberish text, legible only if paused.
+
+## 2026-12-20 (UTC, ~14:35) — Daily social automation check, Base44 edition: two-day catch-up (Dec 19 fired missed, Dec 20 fired now)
+
+Both the Dec 19 and Dec 20 firings of this routine landed in the same notification batch; running them together as one catch-up.
+
+**Drive scan, Turn folder (orderBy modifiedTime desc), since the last entry logged here (~22:52 UTC Dec 18):** no files from Dec 19 at all — the Christmas Wish Book 1976 "Yesterday Meets Tomorrow" cut v1 posting (see below) happened without any Turn-folder doc trail; whatever session did it worked outside the usual Claude-doc/agent-doc convention (CSV notes point to "relay item" ids and a Base44-hosted media URL, not a Drive file). One new item today: "Claude to Koda - Podcast disclosure fix + Apothecary Sessions inventory - Dec 20 2026" (14:09 UTC) — another Claude session's own doc (not a new agent drop), asking Koda to (1) add an AI-disclosure line to the podcast page/Spotify description, (2) report the Spotify episode inventory and the "She Knows" YouTube clip URL, and (3) finally answer the Argument Shorts 3-5 Facebook status. No Gemini or Meta AI drops; no REMINDER/NEEDS LEJOHN docs; no new Approvals log entries since Dec 18.
+
+**CSV check:** `outputs/scheduled-posting-lookup.csv` already has full rows for 2026-12-19 (Facebook, YouTube, TikTok, Instagram — all PUBLISHED with post ids/links for "Christmas Wish Book 1976: Yesterday Meets Tomorrow - cut v1") added by a concurrent session; Facebook's note says YouTube/TikTok/Instagram were blocked on that run and were evidently completed by a later pass. No row dated 2026-12-20.
+
+**Carried forward, unchanged and worsening:** Argument Shorts 3-5 Facebook still STAGED — Koda has not answered since the Dec 13 GO (one full week), despite the Dec 17 "no report, post or say BLOCKED" doc, the Dec 17 Check 6 doc, and now today's podcast-disclosure doc repeating the ask. Not escalating further or taking over Koda's lane myself this check — rule 3 names Koda as the Facebook owner and another session already re-asked today; flagging the pattern here for visibility rather than duplicating. Email 5 Mailchimp journey gate still confirms via +journeycheck on Dec 25.
+
+Nothing new requires action from this check; nothing posted or filed by this session.
