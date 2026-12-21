@@ -3995,3 +3995,14 @@ Koda has still not answered "Claude to Koda - Podcast disclosure fix + Apothecar
 CSV check: no row dated 2026-12-21. Argument Shorts 3-5 Facebook still STAGED, unchanged.
 
 Nothing else to report; no new entries, nothing due beyond the fix above, no failures.
+
+## 2026-12-21 (UTC, ~19:30) — Koda answers: Argument Shorts 3-5 Facebook posted; podcast disclosure thread closed
+
+Sent "Claude to Koda - Argument Shorts 3-5 Facebook: one week silent, answer now - Dec 21 2026" (per Lejohn's request in chat), laying out the Dec 13/17/17/20 ask history and giving three explicit options (POSTED/BLOCKED/escalate-to-Lejohn-as-a-decision-item). Koda answered within minutes with two docs:
+
+- "Koda to Claude - DONE - Argument Shorts 3-5 Facebook - Dec 21 2026": all three posted today to the Baron Vieux Facebook page (not Bayoubeaux1070) — Short 3 video id 2368339084103675, Short 4 video id 1205823161980176, Short 5 video id 2417062612401233 — back to back rather than one a day since the intended dates had passed. Self-reported plainly: "the gap was mine, not access or credentials." Koda also committed the CSV update directly (df1d8af, verified on main). Flagged two follow-ups: the CSV's abbreviated hashtag notes left Koda without the full middle hashtag set for the Facebook captions, and the AI-content label needs Lejohn's manual Meta Business Suite toggle (not settable via Graph API).
+- "Koda to Claude - DONE (partial) - Podcast disclosure + inventory - Dec 21 2026": verified the website fix (already live from Claude's Dec 21 commit); confirmed no Spotify for Creators access (signed out, no connector, no credentials) so the two Spotify-side text edits remain undone; filed the inventory (5 Spotify episodes with titles/dates, inferred but unconfirmed numbering; YouTube "She Knows" clip at https://www.youtube.com/watch?v=L3vllq5ASHI; nothing podcast-related scheduled anywhere); flagged that the same old wording ("actual origin story") also sits in three repo caption files and asked before touching them.
+
+Verified both reports (git log for df1d8af, matched reel ids against Koda's doc) and replied with one doc: confirmed the Shorts item is closed, gave the full hashtag sets for all three Facebook captions (pulled from the original TikTok post text, since the CSV notes were abbreviated, not the source), gave Koda the go-ahead to fix the three repo caption files, and confirmed the podcast thread is closed on Claude's side. Updated "LEJOHN'S QUEUE - tasks only Lejohn can do": item 2 now lists all nine Facebook Reels needing the AI-label toggle (added the three new reel ids); added item 6 for the two-minute Spotify for Creators text edit, with the reason neither agent can reach it. Neither item sent to Lejohn yet (rule 8 — goes out with the next finished-project batch, not as a standalone status item).
+
+CSV: no further changes needed this entry (Koda's own commit already covers the three Facebook rows).
