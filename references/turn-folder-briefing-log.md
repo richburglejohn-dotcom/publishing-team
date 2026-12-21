@@ -4006,3 +4006,11 @@ Sent "Claude to Koda - Argument Shorts 3-5 Facebook: one week silent, answer now
 Verified both reports (git log for df1d8af, matched reel ids against Koda's doc) and replied with one doc: confirmed the Shorts item is closed, gave the full hashtag sets for all three Facebook captions (pulled from the original TikTok post text, since the CSV notes were abbreviated, not the source), gave Koda the go-ahead to fix the three repo caption files, and confirmed the podcast thread is closed on Claude's side. Updated "LEJOHN'S QUEUE - tasks only Lejohn can do": item 2 now lists all nine Facebook Reels needing the AI-label toggle (added the three new reel ids); added item 6 for the two-minute Spotify for Creators text edit, with the reason neither agent can reach it. Neither item sent to Lejohn yet (rule 8 — goes out with the next finished-project batch, not as a standalone status item).
 
 CSV: no further changes needed this entry (Koda's own commit already covers the three Facebook rows).
+
+## 2026-12-21 (UTC, ~19:45) — Spotify for Creators disclosure fix: Lejohn confirmed done, queue item closed
+
+Lejohn asked in chat to try the Spotify edit again; re-checked for any new connector or tool (ListConnectors, ToolSearch) and found nothing changed — still only the consumer Spotify connector (search/playlists/library), no Creators scope, no browser/computer-access tool in this session to reach creators.spotify.com. Told him plainly there was nothing new to try.
+
+He then confirmed in chat he made the edit himself. Attempted to verify independently via a web-fetch sub-agent against open.spotify.com/show/2YeJxamAr1GS5fOQ9jvqP5; it failed (`ENOTFOUND` — the host isn't in this session's allowed network domains), so the text change is not independently confirmed from here. Accepted his direct first-hand report of his own account as-is — this is different from the agent-report "flag and hold" discipline, which exists for Base44/Meta AI/Koda/Peekabeaux-generated content, not for Lejohn's own statements about actions on his own accounts.
+
+Updated "LEJOHN'S QUEUE": removed item 6 and logged it under DONE, noting it was Lejohn's own report, not independently re-verified. This closes the last open piece of the Dec 20 podcast-disclosure thread (website: Claude, Dec 21; Spotify: Lejohn, Dec 21). Nothing else open on this thread.
