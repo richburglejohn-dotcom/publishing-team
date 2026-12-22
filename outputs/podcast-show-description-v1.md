@@ -12,7 +12,7 @@ The real stories behind the Culinary Crescendo universe — hosted by Baron Vieu
 
 The Apothecary Sessions is Lejohn Richburg III's companion podcast to the Culinary Crescendo series — hosted by Baron Vieux himself, one character from his world at a time. Baron Vieux is a fictional character from the Culinary Crescendo books, brought to life here using an AI voice model. Nothing he describes is a real event; everything comes from the books, which are real.
 
-Start with Episode 1: Baron's actual origin story, not the highlight reel.
+Start with Episode 1: Baron's origin story, not the highlight reel.
 
 ## One-line tagline (for show art / directory listings that want a subtitle)
 

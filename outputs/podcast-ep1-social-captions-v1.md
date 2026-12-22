@@ -22,7 +22,7 @@ Listen now: bayoubeaux1070.podbean.com (Facebook caption — link is clickable t
 
 "It started with three dollars and forty cents."
 
-Episode 1 of The Apothecary Sessions is up — Baron Vieux's actual origin story, not the version that skips to the container and the crew.
+Episode 1 of The Apothecary Sessions is up — Baron Vieux's origin story, not the version that skips to the container and the crew.
 
 Full episode: bayoubeaux1070.podbean.com (link in bio on Instagram/TikTok).
 

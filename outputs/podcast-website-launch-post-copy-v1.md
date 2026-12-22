@@ -14,7 +14,7 @@
 
 The Apothecary Sessions has a real home now — bayoubeauxllc.com/podcast.html.
 
-Cover art, the full show description, and Episode 1 (Baron Vieux's actual origin story) are all there, alongside the books and everything else. One less place you have to go hunting for it.
+Cover art, the full show description, and Episode 1 (Baron Vieux's origin story) are all there, alongside the books and everything else. One less place you have to go hunting for it.
 
 Still listening on Podbean, Spotify, Apple, Google, or Amazon Music — the site just makes it easy to find.
 
