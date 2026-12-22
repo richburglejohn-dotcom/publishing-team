@@ -4020,3 +4020,15 @@ Updated "LEJOHN'S QUEUE": removed item 6 and logged it under DONE, noting it was
 Scheduled hourly check. Turn folder, modified since the ~19:45 UTC Dec 21 entry: no Koda, Peekabeaux, Gemini or Meta AI docs or files. Only Claude-side files changed (~06:31-06:39 UTC Dec 22, from a live session with Lejohn): "LEJOHN'S QUEUE" (no change to open items), "Claude to Peekabeaux - GO: pause Mailchimp \"Welcome new contacts\" now, then VA email for VA signups only - Dec 22 2026", and "Approvals log addition - 2026-12-22 - Journey 192 paused, VA email for VA signups only; partner follow-ups moved to Jan 5 (Lejohn)". The addition records Lejohn's own chat approval: partner follow-up emails moved to Jan 5 2027 (nothing sent), and Peekabeaux to pause Mailchimp journey 192 and restart the VA welcome email as a tag-triggered journey for VA signups only (scope excludes deleting journeys, journey 202, existing contacts, plan changes or cost). The GO was already sent by that session; no separate work order filed here. Awaiting Peekabeaux's report.
 
 No REMINDER, NEEDS LEJOHN or POSTED docs; no CSV change needed. Open reminders unchanged; none due within 24 hours. No undelivered HELD FOR LEJOHN items. Nothing sent to Lejohn. No credits spent, nothing posted, nothing deleted.
+
+## 2026-12-22 (UTC, ~09:08) — Hourly check: unannounced VA checklist v2 PDF; fix list sent; held for Lejohn
+
+Scheduled hourly check. Turn folder, modified since the ~08:10 UTC entry: one file, "30-Day-VA-Launch-Checklist-v2.pdf" (08:23 UTC), with no accompanying agent doc or outcome title, so the author is unconfirmed. Context from the Notion Agent Relay item for Peekabeaux's VA welcome-email assignment (closed Done, ~08:13 UTC): Peekabeaux reported journey 192 paused with 0 contacts entered, tag va-starter-stack created, journey 205 "VA Starter Stack — Welcome" on, both tests passed; Claude's closing note there said the old checklist PDF still linked to the old vastarterstack.pplx.app page. v2 fixes that: every link now points to va-starter-stack-1d42ba46.base44.app.
+
+Reviewed v2 text: disclosure and no-fake-proof guidance are fine; month-one revenue framed as $0-$50. One error: the listed costs (Day 3 ~$48, Day 29 $0-$50) total $48-$98, but page 1 says "Total spent about $60-$160". Sent "Claude to Peekabeaux - VA checklist v2 PDF: two fixes, then hold for Lejohn - Dec 22 2026": fix the cost total, confirm authorship with an outcome-tagged doc, and do not swap v2 into journey 205, since the Dec 22 approval covers reusing the approved email "as it is ... same PDF button".
+
+No REMINDER, NEEDS LEJOHN or POSTED docs; no CSV change needed. Open reminders unchanged; none due within 24 hours. Nothing sent to Lejohn. No credits spent, nothing posted, nothing deleted.
+
+### HELD FOR LEJOHN (~09:08 UTC Dec 22 check)
+
+- Decision: approve the VA checklist v2 PDF (links moved to the new VA page) to replace the PDF in the VA welcome email, once the cost-total line is fixed. Until then the email keeps the v1 PDF, which links to the old page.
