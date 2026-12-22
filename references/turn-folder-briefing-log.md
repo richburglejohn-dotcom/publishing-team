@@ -4114,3 +4114,14 @@ Turn folder check: nothing newer than the ~19:08 UTC entry. No reply docs needed
 - Buffer channel swap, done by Lejohn and Claude in the live session: YouTube disconnected, Lejohn's personal LinkedIn profile connected. Buffer now holds LinkedIn, Instagram (baron.vieux) and TikTok (baronvieux). YouTube posting is through Metricool only.
 - LinkedIn link added to the footer of all 11 site pages that carry social links, and to `outputs/baron-vieux-profile-bios-v1.md`. `references/pipeline-tool-capabilities.md` updated.
 - LinkedIn has no owner in rule 3 yet. The holiday greeting LinkedIn row (Dec 15) stays HELD. Nothing was posted.
+
+## 2026-12-22 (UTC, late evening) — Verification pass requested by Lejohn; corrects the previous entry
+
+Turn folder: nothing modified since 19:08 UTC.
+
+- **Correction:** the previous entry says the LinkedIn holiday greeting stays HELD. It was already live: Lejohn's side posted three LinkedIn posts on Dec 22 between ~22:01 and ~22:07 UTC (greeting, Culinary Crescendo overview, FuturIQ launch). CSV updated. Do not repost.
+- AI-content label, checked on the public Facebook Reels. **Label shows:** holiday greeting 1388215309947391; Argument Shorts 1 (1662297075348437), 2 (2407358876752674), 4 (1205823161980176), 5 (2417062612401233).
+- **No label showing:** Argument Short 3, Po'boy (2368339084103675); Ep 1 (2389762731551131); Ep 3 (1002731552266588); Ep 4 (1160167390095996); overview video on Baron Vieux (1614030613828535) and Bayoubeaux1070 (2245647093043178); podcast clips 1601606361274284 and 1445969773668353.
+- Not checkable without an Instagram login: AI labels on Instagram Reels, and the full link list on the baron.vieux profile.
+- Windsor.ai data reads are paused: 3 accounts connected on a 1-account Free plan.
+- VA checklist v3 swap: no completion report from Peekabeaux yet on the Relay assignment.
