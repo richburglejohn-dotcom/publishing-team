@@ -4106,3 +4106,11 @@ Scheduled hourly check. Turn folder, modified since the ~18:08 UTC entry: two Pe
 Peekabeaux's docs say Lejohn spoke to him directly ("send the decisions to Claude", "hold the v3 swap, check with Claude first"); that is Lejohn's own instruction, permitted under rule 6, and the live session has restated the routing rule. No new Approvals log additions found in the folder. No REMINDER, NEEDS LEJOHN or POSTED docs; no CSV change needed (no post). Open reminders unchanged; none due within 24 hours.
 
 The ~09:08 UTC HELD FOR LEJOHN item (VA checklist v2 decision) is closed: decided in Lejohn's live session. The ~11:08 UTC FYI item is closed as superseded (Lejohn is working live with Claude; under rule 8 it is not a finished project to send). No digest or notification sent. Nothing live found wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+## 2026-12-22 (UTC, evening) — Live session with Lejohn: LinkedIn connected in Buffer, YouTube removed from Buffer
+
+Turn folder check: nothing newer than the ~19:08 UTC entry. No reply docs needed.
+
+- Buffer channel swap, done by Lejohn and Claude in the live session: YouTube disconnected, Lejohn's personal LinkedIn profile connected. Buffer now holds LinkedIn, Instagram (baron.vieux) and TikTok (baronvieux). YouTube posting is through Metricool only.
+- LinkedIn link added to the footer of all 11 site pages that carry social links, and to `outputs/baron-vieux-profile-bios-v1.md`. `references/pipeline-tool-capabilities.md` updated.
+- LinkedIn has no owner in rule 3 yet. The holiday greeting LinkedIn row (Dec 15) stays HELD. Nothing was posted.

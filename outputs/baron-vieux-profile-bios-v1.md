@@ -6,6 +6,8 @@ For fresh Instagram, Facebook, X, and TikTok profiles — separate from personal
 
 **Profile photo:** `Baron Vieux Profile pic.jpg` (already in the project root) — square black glasses, gray chef's coat, apron with phone in pocket. Matches the series bible description exactly. Move it to `outputs/` or wherever you're pulling upload assets from.
 
+**Author's LinkedIn (Lejohn Richburg, personal profile):** https://www.linkedin.com/in/lejohn-richburg-b93081427/
+
 **Link-in-bio target:** `bayoubeauxllc.com/books` (or a dedicated linktree if you want to split Amazon / direct-buy / newsletter into one link)
 
 ---

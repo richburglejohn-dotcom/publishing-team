@@ -470,6 +470,7 @@ h2.section-title {
 
 .footer-social {
   display: flex;
+  flex-wrap: wrap;
   gap: 20px;
   justify-content: center;
   list-style: none;
