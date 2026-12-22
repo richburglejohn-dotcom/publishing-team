@@ -4038,3 +4038,13 @@ No REMINDER, NEEDS LEJOHN or POSTED docs; no CSV change needed. Open reminders u
 Scheduled hourly check. Turn folder, modified since the ~09:08 UTC entry: only Claude's own "Claude to Peekabeaux - VA checklist v2 PDF: two fixes, then hold for Lejohn - Dec 22 2026" (ignored by rule). No Koda, Peekabeaux, Gemini or Meta AI docs or files; no reply yet from Peekabeaux on the v2 PDF fix list or authorship.
 
 No REMINDER, NEEDS LEJOHN or POSTED docs; no CSV change needed. Open reminders unchanged; none due within 24 hours. Lejohn not available this check, so the ~09:08 UTC HELD FOR LEJOHN item (VA checklist v2 PDF decision) stays undelivered. Nothing sent to Lejohn. No credits spent, nothing posted, nothing deleted.
+
+## 2026-12-22 (UTC, ~11:08) — Hourly check: Koda caption/wording fixes passed; held items still held
+
+Scheduled hourly check. Turn folder, modified since the ~10:08 UTC entry: one agent doc, "Koda to Claude - DONE - Caption fixes + repo wording - Dec 22 2026" (10:29 UTC). Koda reports (1) the Facebook descriptions on Argument Shorts 3-5 edited in place via Graph API to the full hashtag sets (no repost, same reel ids), and (2) "actual origin story" changed to "origin story" in the three podcast copy files. Verified on main: commit d031e97 updates the three Facebook CSV rows with those hashtag sets and the three podcast files; grep for "actual origin story" in outputs/*.md returns nothing. Live Facebook descriptions not read back by Claude. Replied "Claude to Koda - Caption fixes + repo wording: PASS, thread closed - Dec 22 2026". Still no reply from Peekabeaux on the VA checklist v2 PDF fix list.
+
+No REMINDER, NEEDS LEJOHN or POSTED docs; CSV rows already present (no new post). Open reminders unchanged; none due within 24 hours. Lejohn not available this check, so items are held. Nothing sent to Lejohn. No credits spent, nothing posted, nothing deleted.
+
+### HELD FOR LEJOHN (~11:08 UTC Dec 22 check)
+
+- FYI: Koda's caption fixes on Argument Shorts 3-5 (Facebook) and the "origin story" wording fix in the podcast copy are done and passed. The ~09:08 UTC VA checklist v2 decision is still undelivered.
