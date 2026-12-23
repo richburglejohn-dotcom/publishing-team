@@ -3,6 +3,21 @@
 
 This is the routing table for the "Claude as pipeline core" model (see the standing rule in `references/drive-folder-reference.md`). The point: when something can't be done directly one way, check this list for who *can* before defaulting to "here's a script to copy and paste." Copy-paste-for-Lejohn is the last resort, not the default.
 
+## Where each account lives (2026-12-22; this table wins over older notes below)
+
+| Account | Source | Notes |
+|---|---|---|
+| Instagram baron.vieux | Buffer | Posting and post stats. No comment or DM replies through this route. |
+| Instagram futuriqpublishing | Windsor.ai | The one account on Windsor's Free plan. Connected by Facebook Login, which cannot reply to comments. |
+| TikTok baronvieux | Buffer | |
+| TikTok futur.iq | Koda stages, Lejohn publishes | Unchanged |
+| LinkedIn (Lejohn, personal) | Buffer | |
+| YouTube | Metricool | |
+| Facebook pages | Koda, Graph API | |
+| Facebook Ads (account 995620376640220) | Meta Ads connector | Reconnected 2026-12-22. Paid ads only. |
+
+Windsor.ai Free allows one selected account. Selecting a second pauses all reads there. Do not re-add Facebook Ads, TikTok or baron.vieux to it.
+
 ## Live tool access (as of 2026-09-04) — direct, no human hop needed
 
 **Getting a video/image to Buffer at all — the public-URL trick.** `create_post`'s assets need a direct, fetchable URL, not a local file. This repo is a **public** GitHub repo, so `https://raw.githubusercontent.com/richburglejohn-dotcom/publishing-team/main/<path>` works directly — 200, no redirect, range-request support confirmed. Any file already committed to the repo can be posted this way without needing Koda's `media.base44.com` hosting trick.
@@ -13,7 +28,7 @@ This is the routing table for the "Claude as pipeline core" model (see the stand
 
 **No YouTube Community-tab posting anywhere — confirmed 2026-09-05.** Searched Buffer's entire GraphQL schema (`__schema.types`) for anything Community-related — nothing exists, for any platform, not just YouTube. No other connected tool reaches it either. Would need a new connector, not a config change.
 
-**Buffer** — organic social publishing and scheduling. `create_post` publishes or queues directly to a connected channel (`shareNow`, `addToQueue`, `customScheduled`). Connected channels as of 2026-12-22 (Free plan, 3 of 3 used): **Lejohn Richburg** (LinkedIn personal profile, channel id `6b2afc8901be4a856cbb0267`, https://www.linkedin.com/in/lejohn-richburg-b93081427/), **baron.vieux** (Instagram) and **baronvieux** (TikTok, book brand). **YouTube was disconnected from Buffer on 2026-12-22** to free the slot for LinkedIn; YouTube goes through Metricool only (see below), so the "YouTube via Buffer" notes above are history. Instagram being connected here does not change its owner or rail (Claude via Windsor.ai, rule 3). `futur.iq` TikTok is intentionally *not* here — see Koda entry below.
+**Buffer** — organic social publishing and scheduling. `create_post` publishes or queues directly to a connected channel (`shareNow`, `addToQueue`, `customScheduled`). Connected channels as of 2026-12-22 (Free plan, 3 of 3 used): **Lejohn Richburg** (LinkedIn personal profile, channel id `6b2afc8901be4a856cbb0267`, https://www.linkedin.com/in/lejohn-richburg-b93081427/), **baron.vieux** (Instagram) and **baronvieux** (TikTok, book brand). **YouTube was disconnected from Buffer on 2026-12-22** to free the slot for LinkedIn; YouTube goes through Metricool only (see below), so the "YouTube via Buffer" notes above are history. **baron.vieux Instagram posts go through Buffer from 2026-12-22**, no longer Windsor.ai. `futur.iq` TikTok is intentionally *not* here — see Koda entry below.
 
 **Meta Ads (Marketing API)** — paid/advertising only: campaigns, ad sets, ad creatives, custom audiences, catalogs, pixels, A/B tests, IG media discovery for boosting. **Does not create organic posts** — its closest equivalents (`ads_create_creative` with `object_story_id`, Partnership Ads) boost or reference an *existing* organic post, they don't publish one. If the ask is "run this as an ad" or "boost this post," this is the tool. If the ask is "just publish it," that's Buffer.
 
@@ -86,4 +101,4 @@ Koda posted nothing; everything below was read-only or from past real posts. Unt
 
 ## Account ownership (approved by Lejohn 2026-11-12)
 
-One owner per account; a non-owner does not post there. Instagram (Baron.Vieux, FuturIQ): Claude via Windsor.ai. Facebook pages: Koda via Graph API (Baron Vieux today; Bayoubeaux1070 once Koda holds its token). YouTube: Claude via Metricool. TikTok baronvieux: Claude via Buffer. TikTok futur.iq: Koda stages, Lejohn attaches and publishes. Whoever posts adds the CSV row in the same step. Full rules: `references/agent-standing-rules.md`.
+One owner per account; a non-owner does not post there. Instagram: Claude, baron.vieux via Buffer and futuriqpublishing via Windsor.ai (changed 2026-12-22). Facebook pages: Koda via Graph API (Baron Vieux today; Bayoubeaux1070 once Koda holds its token). YouTube: Claude via Metricool. TikTok baronvieux: Claude via Buffer. TikTok futur.iq: Koda stages, Lejohn attaches and publishes. Whoever posts adds the CSV row in the same step. Full rules: `references/agent-standing-rules.md`.
