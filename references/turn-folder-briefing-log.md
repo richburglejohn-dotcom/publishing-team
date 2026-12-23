@@ -4125,3 +4125,7 @@ Turn folder: nothing modified since 19:08 UTC.
 - Not checkable without an Instagram login: AI labels on Instagram Reels, and the full link list on the baron.vieux profile.
 - Windsor.ai data reads are paused: 3 accounts connected on a 1-account Free plan.
 - VA checklist v3 swap: no completion report from Peekabeaux yet on the Relay assignment.
+
+## 2026-12-22 (Central, evening) — Social accounts assigned one source each, at Lejohn's request
+
+Windsor.ai was over its Free plan (3 accounts, limit 1), which paused its data. Facebook Ads, TikTok baronvieux and Instagram baron.vieux were deselected there; Instagram futuriqpublishing was reconnected and is now the only Windsor account. Meta Ads connector signed in again. Full map: top of `references/pipeline-tool-capabilities.md`; rule 3 updated to match. Nothing posted.

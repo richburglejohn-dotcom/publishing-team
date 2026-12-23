@@ -29,11 +29,14 @@ Two agents posting to the same Instagram account on different rails caused the S
 
 | Account | Owner | Rail |
 |---|---|---|
-| Instagram: Baron.Vieux, FuturIQ | Claude | Windsor.ai |
+| Instagram: baron.vieux | Claude | Buffer (moved from Windsor.ai 2026-12-22) |
+| Instagram: futuriqpublishing | Claude | Windsor.ai |
 | Facebook pages (Baron Vieux; Bayoubeaux1070 once Koda holds its token) | Koda | Graph API |
 | YouTube | Claude | Metricool |
 | TikTok baronvieux | Claude | Buffer |
 | TikTok futur.iq | Koda stages, Lejohn attaches the file and publishes | Browser |
+
+LinkedIn (Lejohn's personal profile) is connected in Buffer. Lejohn posts there himself; no agent owner is named, so agents do not post to it without his go-ahead.
 
 A non-owner does not post to an account. If the owner is unavailable, the task waits or goes to Lejohn.
 
