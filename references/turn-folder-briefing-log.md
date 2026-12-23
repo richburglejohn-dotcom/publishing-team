@@ -4129,3 +4129,13 @@ Turn folder: nothing modified since 19:08 UTC.
 ## 2026-12-22 (Central, evening) — Social accounts assigned one source each, at Lejohn's request
 
 Windsor.ai was over its Free plan (3 accounts, limit 1), which paused its data. Facebook Ads, TikTok baronvieux and Instagram baron.vieux were deselected there; Instagram futuriqpublishing was reconnected and is now the only Windsor account. Meta Ads connector signed in again. Full map: top of `references/pipeline-tool-capabilities.md`; rule 3 updated to match. Nothing posted.
+
+## 2026-12-23 (UTC, ~14:40) — Daily social automation check, Base44 edition
+
+Resolved a positional merge conflict on `references/turn-folder-briefing-log.md` between this branch's own hourly-check commits and main's PR #492 (social-source-map) — same pattern as always: the losing side was empty past the ~19:08 UTC Dec 22 entry, confirmed via `git log` on the unique commits, kept the real continuation.
+
+Drive scan (Turn folder, orderBy modifiedTime desc): nothing newer than the ~19:07 UTC Dec 22 "Claude to Peekabeaux - STANDING RULE: send all questions to Claude, not Lejohn" doc, which is already covered by last night's live-session entries (VA checklist v3 swap completed, LinkedIn/YouTube Buffer swap, AI-label spot-check, Windsor.ai account reassignment). No new Koda, Peekabeaux, Gemini or Meta AI drops since then.
+
+CSV check: no row dated 2026-12-23. Nothing due today.
+
+Open items carried forward: VA checklist v3 swap completion report still pending from Peekabeaux on the Relay assignment page; LEJOHN'S QUEUE items 1, 2, 3, 5 still open (robot check, 10 Facebook AI-labels, 3 Instagram AI-labels, sales tax registration) — item 2's Argument Short 3 still shows no label per last night's spot-check, so it stays grouped with the other 9, not separately flagged.
