@@ -4173,3 +4173,17 @@ Drive scan (Turn folder, orderBy modifiedTime desc): newest item is the nine Roe
 CSV check: no row dated 2026-12-24. Nothing due today.
 
 Open items carried forward, unchanged: Roe Velvet Scene 6B and the join (due Dec 28, Peekabeaux); Formulary spam check (Dec 26), foreclosure matrix, Origin clip, and the Roe Velvet edit (all due Dec 28); VA checklist v3 swap completion report still pending from Peekabeaux; LEJOHN'S QUEUE items 1, 2, 3, 5 still open.
+
+## 2026-12-25 (UTC, ~14:45) — Daily social automation check, Base44 edition: Roe Velvet finished/published catch-up, then routine check
+
+Drive scan found a gap: "Claude to Peekabeaux - CORRECTION: Roe Velvet is finished, do not make 6B - Dec 24 2026" (15:11 UTC Dec 24) was never logged here, and the finished post had no CSV row.
+
+**What happened (per the Notion Agent Relay page and Buffer):** after the nine Roe Velvet clips were saved (logged in the ~08:08 UTC Dec 24 entry), Lejohn asked Claude directly to finish the video rather than wait on Peekabeaux's Scene 6B/join. A live Claude session made Scene 6B short ("No. You should be charging cover.") to stay under the ElevenLabs 30,000-credit cap (27,851 used), used the stand-in voice (not Baron's cloned voice, per the standing limit), joined the clips, turned the AI label on, and published after Lejohn's approval:
+- YouTube Short: https://www.youtube.com/shorts/SM8mNUWPiTw — public (confirmed by that session).
+- TikTok: https://tiktok.com/@baronvieux/video/7722820097840008462 — confirmed live this session via `Buffer list_posts` (post id `6b2cf7fea67e7d5caa881e78`, sent 2026-12-24T10:47:03Z, 68s, AI-generated flag on).
+
+Peekabeaux was told to stand down (don't make 6B, don't join, don't post) via both the Relay page and a Turn folder correction doc, and moved on to the Formulary spam check (due Dec 26).
+
+Added two rows to `outputs/scheduled-posting-lookup.csv` for 2026-12-24 (YouTube, TikTok) closing the CSV gap.
+
+**Rest of today's routine:** nothing else new in the Turn folder beyond this. No row dated 2026-12-25 due. Open items carried forward unchanged: Formulary spam check (Dec 26), foreclosure matrix v2/Origin clip/Roe Velvet edit all listed Dec 28 (the last now moot — the edit is done), VA checklist v3 completion report still pending, LEJOHN'S QUEUE items 1/2/3/5 still open.
