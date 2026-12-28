@@ -4187,3 +4187,11 @@ Peekabeaux was told to stand down (don't make 6B, don't join, don't post) via bo
 Added two rows to `outputs/scheduled-posting-lookup.csv` for 2026-12-24 (YouTube, TikTok) closing the CSV gap.
 
 **Rest of today's routine:** nothing else new in the Turn folder beyond this. No row dated 2026-12-25 due. Open items carried forward unchanged: Formulary spam check (Dec 26), foreclosure matrix v2/Origin clip/Roe Velvet edit all listed Dec 28 (the last now moot — the edit is done), VA checklist v3 completion report still pending, LEJOHN'S QUEUE items 1/2/3/5 still open.
+
+## 2026-12-28 (UTC, ~00:50) — Amazon tag corrected on bayoubeauxllc.com; Bayou Beaux launch moved to Claude
+
+Turn folder checked: newest item is Claude's "Formulary gate closed (Dec 25)" doc. Nothing new from Gemini, Meta AI, Koda or Peekabeaux.
+
+Lejohn closed the duplicate Associates store `bayoubeauxllc-20` on Dec 27. Four live book links still used it (`docs/js/store-config.js` x2, `docs/formulary.html` x2). He approved the change in chat; all four now use `bayoubeauxl0c-20`. This supersedes the 2026-11-14 decision.
+
+Bayou Beaux storefront: 12 of 12 Amazon links carry the correct tag, with a disclosure beside each. Day 1 post and Pin are drafted and not published.
