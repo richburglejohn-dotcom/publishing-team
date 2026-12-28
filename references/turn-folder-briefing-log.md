@@ -4195,3 +4195,7 @@ Turn folder checked: newest item is Claude's "Formulary gate closed (Dec 25)" do
 Lejohn closed the duplicate Associates store `bayoubeauxllc-20` on Dec 27. Four live book links still used it (`docs/js/store-config.js` x2, `docs/formulary.html` x2). He approved the change in chat; all four now use `bayoubeauxl0c-20`. This supersedes the 2026-11-14 decision.
 
 Bayou Beaux storefront: 12 of 12 Amazon links carry the correct tag, with a disclosure beside each. Day 1 post and Pin are drafted and not published.
+
+## 2026-12-28 (UTC, ~01:00) — Bayou Beaux Day 1 published
+
+Lejohn approved publishing Day 1 in chat and settled on the Bayoubeaux1070 Facebook Page. Facebook post and Pin are both live and checked; two CSV rows added. Days 2-7 are not approved or posted, and need graphics.
