@@ -4199,3 +4199,15 @@ Bayou Beaux storefront: 12 of 12 Amazon links carry the correct tag, with a disc
 ## 2026-12-28 (UTC, ~01:00) — Bayou Beaux Day 1 published
 
 Lejohn approved publishing Day 1 in chat and settled on the Bayoubeaux1070 Facebook Page. Facebook post and Pin are both live and checked; two CSV rows added. Days 2-7 are not approved or posted, and need graphics.
+
+## 2026-12-28 (UTC, ~15:00) — Daily social automation check, Base44 edition: Dec 26-27 routine-check gap closed, then today's check
+
+**Process gap found:** no hourly or daily check ran at all between the ~14:45 UTC Dec 25 entry and the ~00:50 UTC Dec 28 entry — two full days with no commits from this routine, confirmed via `git log` on this file for that window. Everything that happened in that window was logged directly by live Claude sessions working with Lejohn (Formulary gate closure, the Amazon Associates tag fix, the Bayou Beaux launch handoff and Day 1 publish) — nothing was missed operationally, but the routine itself went silent. Worth flagging since this is the second time this kind of gap has shown up (the Dec 19-20 double-fire was the first); noting it here rather than trying to diagnose the trigger from inside this session.
+
+**Dec 26 CSV rows corrected:** the three "P1 Shipping Container" rows (Instagram, LinkedIn, Facebook) sat as "SCHEDULED" past their due date. Checked Buffer directly: Instagram (post `6b2c0c6dbec2c2a8542f269b`, sent 2026-12-26T16:04:55Z) and LinkedIn (post `6b2c0f695909003be494aa76`, sent 2026-12-26T20:02:54Z) both confirmed PUBLISHED — rows updated. The Facebook row (Koda, Graph API, post id `1207746922420628_122138263389399443`) could not be independently re-verified this session (no direct Graph API read tool here); left as previously recorded, flagged for the next check to confirm via Koda's own report if one exists in the Turn folder.
+
+**Drive scan:** nothing newer than the "Approvals log addition - 2026-12-27 - Bayou Beaux Day 1 published" doc (~00:54 UTC Dec 28), already covered in the two entries above this one. No new Koda, Peekabeaux, Gemini or Meta AI drops since.
+
+**CSV rows due today (2026-12-28):** two, both already scheduled via Buffer and requiring no action — P2 "Real Kaldi's" Reel to Instagram (12:00 CST) and the same clip to TikTok baronvieux (17:00 CST), both `isAiGenerated=true`. Buffer fires these automatically; next check should confirm they sent.
+
+Open items carried forward: Bayou Beaux Days 2-7 not yet approved, need graphics; VA checklist v3 completion report still pending from Peekabeaux; Formulary Email 4 spam-deliverability check assigned to Peekabeaux (read-only); foreclosure matrix v2 and Origin clip due today (Dec 28); LEJOHN'S QUEUE items 1/2/3/5 still open.
