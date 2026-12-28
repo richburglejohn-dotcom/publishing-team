@@ -1,6 +1,8 @@
 # Amazon Associates
 
-**DECIDED 2026-11-14 by Claude (Lejohn delegated): use `bayoubeauxllc-20` (letters).** Both welcome emails went to richburg.lejohn@gmail.com: 02:20 UTC says bayoubeauxllc-20, 04:13 UTC says bayoubeauxl0c-20. Payment/tax is account-level and one login email normally means one account with two tracking IDs, so both likely pay to the same place; not confirmed (Associates Central not visible to Claude). If they turn out to be separate accounts, change the tag in Koda's site files and any posts. The older lines below record the zero version and are superseded.
+**CURRENT (2026-12-27): use `bayoubeauxl0c-20` (letter L, zero, letter C) everywhere.** The two IDs were separate Associates stores. Lejohn had `bayoubeauxllc-20` closed on 2026-12-27; never use it. Amazon's Link Checker credited `bayoubeauxl0c-20` to him the same day (per Peekabeaux's Agent Relay item). He approved replacing the closed ID on bayoubeauxllc.com on 2026-12-27.
+
+*Superseded:* the 2026-11-14 decision to use `bayoubeauxllc-20`, and every older log or output that repeats it.
 
 - Associate Store ID (tracking ID): bayoubeauxl0c-20 (given by Lejohn 2026-11-13; note the zero in "l0c")
 - Account signed up by Lejohn 2026-11-13; payment/tax info entered by Lejohn 2026-11-13 ("All done"). Tag cleared for use.
@@ -8,3 +10,4 @@
 - Link format: append `?tag=bayoubeauxl0c-20` to Amazon product URLs.
 - Disclosure required wherever links appear: "As an Amazon Associate I earn from qualifying purchases."
 - Owner: Claude for social/posts; Koda for site (bayoubeauxllc.com). Tag cleared for use as of 2026-11-13.
+- Pages using the tag: `docs/js/store-config.js` (2 links), `docs/formulary.html` (2 links), and the Bayou Beaux storefront on Base44 (12 links).
