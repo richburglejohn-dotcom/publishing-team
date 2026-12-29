@@ -4211,3 +4211,11 @@ Lejohn approved publishing Day 1 in chat and settled on the Bayoubeaux1070 Faceb
 **CSV rows due today (2026-12-28):** two, both already scheduled via Buffer and requiring no action — P2 "Real Kaldi's" Reel to Instagram (12:00 CST) and the same clip to TikTok baronvieux (17:00 CST), both `isAiGenerated=true`. Buffer fires these automatically; next check should confirm they sent.
 
 Open items carried forward: Bayou Beaux Days 2-7 not yet approved, need graphics; VA checklist v3 completion report still pending from Peekabeaux; Formulary Email 4 spam-deliverability check assigned to Peekabeaux (read-only); foreclosure matrix v2 and Origin clip due today (Dec 28); LEJOHN'S QUEUE items 1/2/3/5 still open.
+
+## 2026-12-29 (UTC, ~14:40) — Daily social automation check, Base44 edition
+
+Drive scan: newest item is Claude's own "Claude to Koda - Facebook Post 1 link needed before Dec 30, 10 AM CT - Dec 28 2026" (22:11 UTC Dec 28) — a repeat chase for the still-unconfirmed Bayou Beaux Facebook Post 1 (Koda, Bayoubeaux1070, post id `1207746922420628_122138263389399443`), since Koda's Notion write access was still unconfirmed working as of Dec 23. No reply yet. No new Koda, Peekabeaux, Gemini or Meta AI drops otherwise.
+
+CSV check and correction: confirmed via Buffer `list_posts` that both Dec 28 "P2 Real Kaldi's" posts (Instagram Reel, TikTok) actually sent — Instagram post `6b2c0c9966616fbece8daa88` at 18:19:44Z, TikTok post `6b2c0c9e66616fbece8dad49` at 23:05:07Z — and updated both CSV rows from stale SCHEDULED to PUBLISHED. No row dated 2026-12-29; nothing due today.
+
+Open items carried forward: Bayou Beaux Facebook Post 1 still needs Koda's confirmation before Post 2 fires Dec 30, 10 AM CT; Blueprint buyer-follow-up code review due Dec 30; Bayou Beaux Days 2-7 not yet approved; VA checklist v3 completion report still pending from Peekabeaux; Formulary Email 4 spam-deliverability check (read-only, Peekabeaux); foreclosure matrix v2 and Origin clip (both were due Dec 28, not yet confirmed complete); LEJOHN'S QUEUE items 1/2/3/5 still open.
