@@ -4219,3 +4219,16 @@ Drive scan: newest item is Claude's own "Claude to Koda - Facebook Post 1 link n
 CSV check and correction: confirmed via Buffer `list_posts` that both Dec 28 "P2 Real Kaldi's" posts (Instagram Reel, TikTok) actually sent — Instagram post `6b2c0c9966616fbece8daa88` at 18:19:44Z, TikTok post `6b2c0c9e66616fbece8dad49` at 23:05:07Z — and updated both CSV rows from stale SCHEDULED to PUBLISHED. No row dated 2026-12-29; nothing due today.
 
 Open items carried forward: Bayou Beaux Facebook Post 1 still needs Koda's confirmation before Post 2 fires Dec 30, 10 AM CT; Blueprint buyer-follow-up code review due Dec 30; Bayou Beaux Days 2-7 not yet approved; VA checklist v3 completion report still pending from Peekabeaux; Formulary Email 4 spam-deliverability check (read-only, Peekabeaux); foreclosure matrix v2 and Origin clip (both were due Dec 28, not yet confirmed complete); LEJOHN'S QUEUE items 1/2/3/5 still open.
+
+## 2026-12-30 (UTC, ~14:40) — Daily social automation check, Base44 edition
+
+Drive scan: nothing newer than the Dec 28 ~22:11 UTC "Facebook Post 1 link needed" doc already logged yesterday. Koda has not replied yet. No new Koda, Peekabeaux, Gemini or Meta AI drops.
+
+CSV rows due today (2026-12-30): three, all for "P4 Podcast" and none fired yet at this check (current time ~8:40 AM CST, all scheduled for 10:00 AM/2:00 PM CST) —
+- Instagram: scheduled via Buffer for 10:00 CST, `isAiGenerated=true`.
+- LinkedIn: scheduled via Buffer for 14:00 CST, AI disclosure line in caption.
+- Facebook: scheduled by Koda via Graph API on Bayoubeaux1070 for 10:00 CT (post id `1207746922420628_122138263437399443`), same as the still-unconfirmed Post 1/Post 2 thread — this is Post 2 itself, so it lands squarely in the open question to Koda about whether Post 1 actually published and whether this one is still on schedule.
+
+No action needed from this check; next check should confirm all three sent, and chase Koda again if Post 1/2 remain unconfirmed.
+
+Open items carried forward: Bayou Beaux Facebook Posts 1 and 2 unconfirmed; Blueprint buyer-follow-up code review due today (Claude's review only, no deploy); Bayou Beaux Days 2-7 not yet approved; VA checklist v3 completion report still pending from Peekabeaux; Formulary Email 4 spam check (read-only, Peekabeaux); foreclosure matrix v2 and Origin clip (due Dec 28, not yet confirmed complete); LEJOHN'S QUEUE items 1/2/3/5 still open.
