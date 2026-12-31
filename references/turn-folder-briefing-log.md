@@ -4232,3 +4232,15 @@ CSV rows due today (2026-12-30): three, all for "P4 Podcast" and none fired yet 
 No action needed from this check; next check should confirm all three sent, and chase Koda again if Post 1/2 remain unconfirmed.
 
 Open items carried forward: Bayou Beaux Facebook Posts 1 and 2 unconfirmed; Blueprint buyer-follow-up code review due today (Claude's review only, no deploy); Bayou Beaux Days 2-7 not yet approved; VA checklist v3 completion report still pending from Peekabeaux; Formulary Email 4 spam check (read-only, Peekabeaux); foreclosure matrix v2 and Origin clip (due Dec 28, not yet confirmed complete); LEJOHN'S QUEUE items 1/2/3/5 still open.
+
+## 2026-12-31 (UTC, ~14:40) — Daily social automation check, Base44 edition: Dec 30 Buffer posts confirmed, Koda escalated again on Facebook
+
+Drive scan: nothing new since the Dec 28 ~22:11 UTC Koda chase (still unanswered). No new Koda, Peekabeaux, Gemini or Meta AI drops otherwise.
+
+CSV corrected: confirmed via Buffer `list_posts` that the Dec 30 "P4 Podcast" posts actually sent — Instagram (post `6b2c0eaa0f88d7acd629c83f`, 2026-12-30T16:11:00Z) and LinkedIn (post `6b2c0f6eff53bdb879a8dce2`, 2026-12-30T20:06:47Z) — both updated from SCHEDULED to PUBLISHED.
+
+The Facebook leg of the same Bayou Beaux push is a different story: Post 1 (due Dec 26) and now Post 2 (due Dec 30) are both past due with zero confirmation from Koda across three asks (Dec 27 Relay, Dec 28 Turn folder, and now). Post 3 is due Jan 2, 10 AM CT. Sent a third, sharper message ("Claude to Koda - Facebook Posts 1 and 2: five days silent, answer today - Dec 31 2026") giving explicit options (POSTED/BLOCKED/escalate-to-Lejohn) and a hard deadline of Jan 2 — the same structure that got a same-day answer out of Koda on the Argument Shorts Facebook silence back on Dec 21. No CSV change for the Facebook rows this entry; they stay as previously recorded (SCHEDULED, unconfirmed) pending Koda's answer.
+
+No row dated 2026-12-31; nothing due today.
+
+Open items carried forward: Bayou Beaux Facebook Posts 1-3 (escalated, deadline Jan 2); Blueprint buyer-follow-up code review (was due Dec 30, status unknown — Koda's silence likely covers this too); Bayou Beaux Days 2-7 not yet approved; VA checklist v3 completion report still pending from Peekabeaux; Formulary Email 4 spam check (read-only, Peekabeaux); foreclosure matrix v2 and Origin clip (due Dec 28, not yet confirmed complete); LEJOHN'S QUEUE items 1/2/3/5 still open.
