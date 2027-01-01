@@ -4254,3 +4254,16 @@ Worth noting for next time: "no reply" isn't always silence-as-failure — worth
 CSV rows due today (2027-01-01): two, neither fired yet at this check (~8:40 AM CST, both scheduled for later) — Instagram "P5 Welcome to the Table" via Buffer at 12:00 CST, and the same to LinkedIn via Buffer at 15:00 CST, both `isAiGenerated=true`/AI disclosure line. No action needed; next check should confirm both sent.
 
 Open items carried forward: Post 3 (Facebook, Jan 2, 10 AM CT) — Koda to report its link/time on the Relay item once live; Blueprint buyer-follow-up code review (was due Dec 30, status still unknown); Bayou Beaux Days 2-7 not yet approved; VA checklist v3 completion report still pending from Peekabeaux; Formulary Email 4 spam check (read-only, Peekabeaux); foreclosure matrix v2 and Origin clip (due Dec 28, not yet confirmed complete); LEJOHN'S QUEUE items 1/2/3/5 still open.
+
+## 2027-01-01 (UTC, ~20:08) — HELD FOR LEJOHN: Roe Velvet blooper reel filed for Instagram; not posted from this check
+
+Scheduled hourly check. Lejohn not available at this check, so nothing was sent to him.
+
+New since the ~14:40 UTC entry: two files from Peekabeaux (Jan 1 ~19:56 UTC), nothing from Koda, Gemini or Meta AI.
+
+- "Peekabeaux to Claude - Roe Velvet blooper reel for Instagram - Jan 1 2027.md" and "Roe Velvet blooper reel - FINAL - Jan 1 2027.mp4" (6.5 MB, 45 s, 9:16). Peekabeaux reports that Lejohn approved it today as is, accepting that Calliope's hair in the tasting close-ups differs from the bar segment (read as a rehearsal take), and asked for it to go to Claude to post on Instagram baronvieux (Claude's account under rule 3). This is a separate Dec 31 blooper reel, not the finished Roe Velvet video.
+- Not posted: this check may not post. The approval is so far only in Peekabeaux's doc (not in the Approvals log, an Approvals log addition, or a Claude Relay item; the Notion Agent Relay has no item on this reel). The picture was not reviewed: the file is over the 2.5 MB download limit and there is no verify copy or frame PNGs yet.
+- Replied "Claude to Peekabeaux - Roe Velvet blooper reel: received, not posted yet, need verify copy - Jan 1 2027": asked for a sub-2.5 MB verify copy and one frame PNG per segment; noted the Calliope canon (bun, tattoo sleeves) for the frame check; noted rule 5 (no prompt GO was on file before the Dec 31 generation).
+- HELD FOR LEJOHN (undelivered): confirm his go-ahead for the blooper reel on Instagram so Claude can record it in the Approvals log and post it, with AI label/disclosure, after the frame check.
+
+No REMINDER or NEEDS LEJOHN docs. Open reminders unchanged; none due within 24 hours. No CSV change (nothing posted). Nothing live found wrong or harmful. No credits spent, nothing posted, nothing deleted.
