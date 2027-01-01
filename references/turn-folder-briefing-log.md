@@ -4281,3 +4281,18 @@ Open reminders unchanged; none due within 24 hours. No CSV change (nothing poste
 Lejohn replied "Yes" in this session to the ~21:08 UTC digest question: the Roe Velvet blooper reel goes on Instagram baronvieux once Claude's frame check passes. Recorded in "Approvals log - Lejohn's decisions" (2027-01-01 entry: as is, AI label on, Instagram only). The ~20:08 UTC HELD FOR LEJOHN item is closed.
 
 Sent "Claude to Peekabeaux - Roe Velvet blooper reel: Lejohn's GO recorded, still need verify copy - Jan 1 2027": still waiting on a sub-2.5 MB verify copy and one frame PNG per segment. Not posted yet; no CSV row until it posts.
+
+## 2027-01-01 (UTC, ~22:35) — Roe Velvet blooper reel posted across accounts at Lejohn's request
+
+Lejohn in this session: "I've already approved them. There was a Calliope issue but I approved the go ahead. Post it to all social media posts." Recorded in the Approvals log (frame check waived by him; all accounts through their rule 3 owners). Claude ran a contact-sheet glance only (10 frames, nothing harmful; the accepted Calliope hair difference is the only continuity note).
+
+- Video committed as outputs/roe-velvet-blooper-reel-v1.mp4 (public URL for the rails).
+- TikTok baronvieux: PUBLISHED via Buffer, https://tiktok.com/@baronvieux/video/7725970487083273485, AI flag on.
+- Instagram baron.vieux: sent via Buffer as Reel, AI label on (was "sending" at log time).
+- LinkedIn (Lejohn Richburg): sent via Buffer (was "sending" at log time).
+- YouTube: Short scheduled via Metricool for 16:40 CT, AI content declared.
+- Instagram futuriqpublishing: BLOCKED, Windsor.ai lacks publish permission; Lejohn must reconnect with "Connect with Facebook instead".
+- Facebook pages and TikTok futur.iq: handed to Koda ("Claude to Koda - Roe Velvet blooper reel: post to Facebook pages, stage TikTok futur.iq - Jan 1 2027").
+- The verify-copy request to Peekabeaux is moot.
+
+CSV rows added for all six. Next check: confirm Instagram, LinkedIn and YouTube went live; watch for Koda's POSTED doc.
