@@ -4264,6 +4264,14 @@ New since the ~14:40 UTC entry: two files from Peekabeaux (Jan 1 ~19:56 UTC), no
 - "Peekabeaux to Claude - Roe Velvet blooper reel for Instagram - Jan 1 2027.md" and "Roe Velvet blooper reel - FINAL - Jan 1 2027.mp4" (6.5 MB, 45 s, 9:16). Peekabeaux reports that Lejohn approved it today as is, accepting that Calliope's hair in the tasting close-ups differs from the bar segment (read as a rehearsal take), and asked for it to go to Claude to post on Instagram baronvieux (Claude's account under rule 3). This is a separate Dec 31 blooper reel, not the finished Roe Velvet video.
 - Not posted: this check may not post. The approval is so far only in Peekabeaux's doc (not in the Approvals log, an Approvals log addition, or a Claude Relay item; the Notion Agent Relay has no item on this reel). The picture was not reviewed: the file is over the 2.5 MB download limit and there is no verify copy or frame PNGs yet.
 - Replied "Claude to Peekabeaux - Roe Velvet blooper reel: received, not posted yet, need verify copy - Jan 1 2027": asked for a sub-2.5 MB verify copy and one frame PNG per segment; noted the Calliope canon (bun, tattoo sleeves) for the frame check; noted rule 5 (no prompt GO was on file before the Dec 31 generation).
-- HELD FOR LEJOHN (undelivered): confirm his go-ahead for the blooper reel on Instagram so Claude can record it in the Approvals log and post it, with AI label/disclosure, after the frame check.
+- HELD FOR LEJOHN (delivered ~21:08 UTC Jan 1): confirm his go-ahead for the blooper reel on Instagram so Claude can record it in the Approvals log and post it, with AI label/disclosure, after the frame check.
 
 No REMINDER or NEEDS LEJOHN docs. Open reminders unchanged; none due within 24 hours. No CSV change (nothing posted). Nothing live found wrong or harmful. No credits spent, nothing posted, nothing deleted.
+
+## 2027-01-01 (UTC, ~21:08) — Hourly check: nothing new; blooper-reel item delivered to Lejohn
+
+Scheduled hourly check. Nothing new in the Turn folder since the ~20:08 UTC entry (only Claude's own reply to Peekabeaux); no Koda, Peekabeaux, Gemini or Meta AI drops, no Approvals log addition, no REMINDER or NEEDS LEJOHN docs.
+
+Lejohn available at this check, so the ~20:08 UTC HELD FOR LEJOHN item (confirm go-ahead for the Roe Velvet blooper reel on Instagram baronvieux) was delivered in this check's digest and marked delivered. Still waiting on Peekabeaux's sub-2.5 MB verify copy and frame PNGs before any post.
+
+Open reminders unchanged; none due within 24 hours. No CSV change (nothing posted). No credits spent, nothing posted, nothing deleted.
