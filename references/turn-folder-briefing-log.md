@@ -4275,3 +4275,9 @@ Scheduled hourly check. Nothing new in the Turn folder since the ~20:08 UTC entr
 Lejohn available at this check, so the ~20:08 UTC HELD FOR LEJOHN item (confirm go-ahead for the Roe Velvet blooper reel on Instagram baronvieux) was delivered in this check's digest and marked delivered. Still waiting on Peekabeaux's sub-2.5 MB verify copy and frame PNGs before any post.
 
 Open reminders unchanged; none due within 24 hours. No CSV change (nothing posted). No credits spent, nothing posted, nothing deleted.
+
+## 2027-01-01 (UTC, ~21:25) — Lejohn approved the Roe Velvet blooper reel for Instagram
+
+Lejohn replied "Yes" in this session to the ~21:08 UTC digest question: the Roe Velvet blooper reel goes on Instagram baronvieux once Claude's frame check passes. Recorded in "Approvals log - Lejohn's decisions" (2027-01-01 entry: as is, AI label on, Instagram only). The ~20:08 UTC HELD FOR LEJOHN item is closed.
+
+Sent "Claude to Peekabeaux - Roe Velvet blooper reel: Lejohn's GO recorded, still need verify copy - Jan 1 2027": still waiting on a sub-2.5 MB verify copy and one frame PNG per segment. Not posted yet; no CSV row until it posts.
