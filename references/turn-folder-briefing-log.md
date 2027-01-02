@@ -4296,3 +4296,13 @@ Lejohn in this session: "I've already approved them. There was a Calliope issue 
 - The verify-copy request to Peekabeaux is moot.
 
 CSV rows added for all six. Next check: confirm Instagram, LinkedIn and YouTube went live; watch for Koda's POSTED doc.
+
+## 2027-01-02 (UTC, ~14:45) — Daily social automation check, Base44 edition
+
+Drive scan: newest item is "Claude to Koda - Blueprint buyer code ready for your review, do not deploy - Jan 1 2027" (22:53 UTC Jan 1) — the stripeBlueprintBuyer webhook code was rewritten (the Dec 30 files couldn't be found) and handed to Koda for review-only on the Relay page; no deploy, no Stripe change, no journey 202 edit. Everything else from Jan 1 (Roe Velvet blooper reel posted across accounts) is already fully logged by concurrent sessions through the ~22:35 UTC entry.
+
+CSV corrections: confirmed via Buffer `list_posts` that all three Jan 1 posts left as "sending" at the time of the last log entry actually sent — Instagram P5 "Welcome to the Table" (post `6b2c0cd95909003be49373d8`, 18:12:57Z), LinkedIn P5 (post `6b2c0f735909003be494aafd`, 21:05:09Z), Instagram blooper reel and LinkedIn blooper reel were already correctly marked PUBLISHED. Updated the two P5 rows accordingly. (Caught and corrected my own mistake mid-check: first misread the LinkedIn P5 post as Instagram P5 by channel id — fixed before committing.)
+
+CSV rows due today (2027-01-02): one — Facebook "P7 The Books" (Bayoubeaux1070, post id `1207746922420628_122138263605399443`), scheduled by Koda for 10:00 CT, not yet fired at this check (~8:45 AM CT). This is also "Post 3" in the earlier Facebook thread Koda confirmed was on schedule; no action needed yet, next check should confirm it sent and that Koda filed the promised Relay report.
+
+Open items carried forward: Blueprint buyer code awaiting Koda's review (5 questions on the Relay page); Bayou Beaux Days 2-7 beyond what's scheduled not yet approved; VA checklist v3 completion report still pending from Peekabeaux; Formulary Email 4 spam check (read-only, Peekabeaux); foreclosure matrix v2 and Origin clip (due Dec 28, status still unconfirmed); Instagram futuriqpublishing blocked on Windsor.ai reconnection (Lejohn's queue); LEJOHN'S QUEUE items 1/2/3/5 still open.
